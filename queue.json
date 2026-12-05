@@ -8,7 +8,7 @@
    "msg_id": null,
    "created": "2026-12-05T04:30:32.594668+00:00",
    "media_url": "https://media.zernio.com/temp/1796445105010_1b632132ee4255a0_clip1.mp4",
-   "ig_via": null,
+   "ig_via": "zernio",
    "tiktok_day": "2026-12-05",
    "tt_via": "telegram",
    "asset": {
@@ -16,7 +16,8 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-05-1.mp4"
    },
    "track": "t373014194",
-   "ig_pending": "2026-12-05T10:00:00+03:00"
+   "instagram_post": "6b13acd19e3fdab31c0cde04",
+   "instagram_at": "2026-12-05T10:00:00+03:00"
   },
   {
    "id": "a-vsepodryat-2026-12-05-2",
@@ -26,7 +27,7 @@
    "msg_id": null,
    "created": "2026-12-05T04:30:32.594668+00:00",
    "media_url": "https://media.zernio.com/temp/1796445120354_9e74b475fe2db168_clip2.mp4",
-   "ig_via": null,
+   "ig_via": "zernio",
    "tiktok_day": "2026-12-05",
    "tt_via": "telegram",
    "asset": {
@@ -34,7 +35,8 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-05-2.mp4"
    },
    "track": "t373014194",
-   "ig_pending": "2026-12-05T15:00:00+03:00"
+   "instagram_post": "6b13acd2c3e173d60e26dd5d",
+   "instagram_at": "2026-12-05T15:00:00+03:00"
   },
   {
    "id": "a-vsepodryat-2026-12-05-3",
@@ -44,7 +46,7 @@
    "msg_id": null,
    "created": "2026-12-05T04:30:32.594668+00:00",
    "media_url": "https://media.zernio.com/temp/1796445136024_2d71e2d0732e9b4f_clip3.mp4",
-   "ig_via": null,
+   "ig_via": "zernio",
    "tiktok_day": "2026-12-05",
    "tt_via": "telegram",
    "asset": {
@@ -52,7 +54,65 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-05-3.mp4"
    },
    "track": "t373014194",
-   "ig_pending": "2026-12-05T20:00:00+03:00"
+   "instagram_post": "6b13acd3c3e173d60e26dd66",
+   "instagram_at": "2026-12-05T20:00:00+03:00"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-06-1",
+   "project": "vsepodryat",
+   "hook": "А мне с тобою больно,",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-05T06:20:04.234381+00:00",
+   "media_url": "https://media.zernio.com/temp/1796451656688_eac02ffcf0b9e10e_clip1.mp4",
+   "instagram_post": "6b13ad49df127be61db8f6d0",
+   "instagram_at": "2026-12-06T10:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-06",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 835524234,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-06-1.mp4"
+   },
+   "track": "t373014195"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-06-2",
+   "project": "vsepodryat",
+   "hook": "А мне с тобою больно,",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-05T06:20:04.234381+00:00",
+   "media_url": "https://media.zernio.com/temp/1796451673117_018469249fcdee25_clip2.mp4",
+   "instagram_post": "6b13ad5a7e46aaf46d212a74",
+   "instagram_at": "2026-12-06T15:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-06",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 835524953,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-06-2.mp4"
+   },
+   "track": "t373014195"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-06-3",
+   "project": "vsepodryat",
+   "hook": "А мне с тобою больно,",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-05T06:20:04.234381+00:00",
+   "media_url": "https://media.zernio.com/temp/1796451690043_797d87f6d5adc1b4_clip3.mp4",
+   "instagram_post": "6b13ad6b7e46aaf46d212ad9",
+   "instagram_at": "2026-12-06T20:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-06",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 835525578,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-06-3.mp4"
+   },
+   "track": "t373014195"
   }
  ],
  "tracks": [],
@@ -60,7 +120,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-11-29",
  "reminded_at": "2026-11-29T14:37:40.425227+00:00",
- "accounts_checked": "2026-12-05T04:29:40.398535+00:00",
+ "accounts_checked": "2026-12-05T06:18:57.046041+00:00",
  "alerts": {
   "ig-missing-wvlgari": "2026-12-05T04:29:40.398535+00:00",
   "lib-empty-wvlgari": "2026-12-05T04:29:40.398535+00:00"
@@ -75,8 +135,17 @@
    "attempts": 0,
    "tried": [],
    "built_at": "2026-12-05T04:30:32.594668+00:00"
+  },
+  {
+   "project": "vsepodryat",
+   "day": "2026-12-06",
+   "track": "t373014195",
+   "status": "built",
+   "attempts": 0,
+   "tried": [],
+   "built_at": "2026-12-05T06:20:04.234381+00:00"
   }
  ],
- "wake_at": "2026-12-05T04:42:17+00:00",
+ "wake_at": "2026-12-05T07:20:00+00:00",
  "started": "2026-12-05"
 }
