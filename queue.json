@@ -1,8 +1,82 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "a-vsepodryat-2026-12-05-1",
+   "project": "vsepodryat",
+   "hook": "А ты горячая, желанная",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-05T04:30:32.594668+00:00",
+   "media_url": "https://media.zernio.com/temp/1796445105010_1b632132ee4255a0_clip1.mp4",
+   "ig_via": null,
+   "tiktok_day": "2026-12-05",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 835253170,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-05-1.mp4"
+   },
+   "track": "t373014194",
+   "ig_pending": "2026-12-05T10:00:00+03:00"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-05-2",
+   "project": "vsepodryat",
+   "hook": "А ты горячая, желанная",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-05T04:30:32.594668+00:00",
+   "media_url": "https://media.zernio.com/temp/1796445120354_9e74b475fe2db168_clip2.mp4",
+   "ig_via": null,
+   "tiktok_day": "2026-12-05",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 835253840,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-05-2.mp4"
+   },
+   "track": "t373014194",
+   "ig_pending": "2026-12-05T15:00:00+03:00"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-05-3",
+   "project": "vsepodryat",
+   "hook": "А ты горячая, желанная",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-05T04:30:32.594668+00:00",
+   "media_url": "https://media.zernio.com/temp/1796445136024_2d71e2d0732e9b4f_clip3.mp4",
+   "ig_via": null,
+   "tiktok_day": "2026-12-05",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 835254603,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-05-3.mp4"
+   },
+   "track": "t373014194",
+   "ig_pending": "2026-12-05T20:00:00+03:00"
+  }
+ ],
  "tracks": [],
  "chat": 899857391,
  "short_alert": "2026-12-05",
  "reminded": "2026-11-29",
- "reminded_at": "2026-11-29T14:37:40.425227+00:00"
+ "reminded_at": "2026-11-29T14:37:40.425227+00:00",
+ "accounts_checked": "2026-12-05T04:29:40.398535+00:00",
+ "alerts": {
+  "ig-missing-wvlgari": "2026-12-05T04:29:40.398535+00:00",
+  "lib-empty-wvlgari": "2026-12-05T04:29:40.398535+00:00"
+ },
+ "swept": "2026-12-05T04:29:41.486824+00:00",
+ "slots": [
+  {
+   "project": "vsepodryat",
+   "day": "2026-12-05",
+   "track": "t373014194",
+   "status": "built",
+   "attempts": 0,
+   "tried": [],
+   "built_at": "2026-12-05T04:30:32.594668+00:00"
+  }
+ ],
+ "wake_at": "2026-12-05T04:42:17+00:00",
+ "started": "2026-12-05"
 }
