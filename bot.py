@@ -1,0 +1,1846 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+bot.py — Telegram-бот, который собирает клипы в GitHub Actions.
+
+Пишешь боту:
+  • трек (mp3/m4a) с текстом припева в подписи  → получаешь клип
+  • видео                                     → добавляется в фоны
+  • первая строка подписи «3»                 → три клипа с разными фонами
+  • в подписи только таймкод «1:05»          → клип без текста
+  • фраза в кавычках «…» + эффект             → фраза красивым шрифтом поверх клипа
+  • /bg — сколько фонов, /clearbg — удалить фоны, /help — подсказка
+  • автопилот: каждый трек попадает в библиотеку (library.py) и выходит каждый день сам —
+    сначала новинки, потом по кругу с новыми фонами. Instagram выходит сам (Zernio),
+    для TikTok вечером приходят готовые видео с подписями. Аккаунтов несколько —
+    после трека бот спрашивает кнопками, чей он.
+  • «отмена» в ответ на трек — убрать из библиотеки; /plan — что выйдет
+
+Запуск (делает workflow):
+  python bot.py poll   лёгкие сообщения + проверка, есть ли треки
+  python bot.py run    собрать клипы и ответить
+
+Секреты: TG_TOKEN (обязательно), TG_ALLOWED (твой ник в Telegram),
+GROQ_API_KEY (необязательно; без него распознаёт локальный Whisper).
+"""
+
+import os
+import sys
+import re
+import json
+import time
+import random
+import shutil
+import hashlib
+import traceback
+import urllib.request
+import urllib.error
+import uuid
+import datetime as dt
+from collections import OrderedDict
+from types import SimpleNamespace
+from pathlib import Path
+
+import clip
+import library
+import plan
+import publish
+import storage
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TOKEN = os.environ.get("TG_TOKEN", "").strip()
+API = os.environ.get("TG_API", "https://api.telegram.org").rstrip("/")
+ALLOWED = [x.strip().lstrip("@").lower()
+           for x in os.environ.get("TG_ALLOWED", "").split(",") if x.strip()]
+BG_PATH = os.path.join(HERE, "backgrounds.json")
+SETTINGS_PATH = os.path.join(HERE, "settings.json")
+JOBS = os.path.join(HERE, "jobs")
+DEFER_SEC = 180            # ждём текст к треку без подписи (и трек к тексту)
+PAIR_SEC = 300             # трек и отдельный текст считаем парой в этом окне
+TG_DOWNLOAD_LIMIT = 20 * 1024 * 1024
+TG_UPLOAD_LIMIT = 49 * 1024 * 1024
+MAX_VARIANTS = 5
+
+HELP = (
+    "Привет! Я сам каждый день выкладываю клипы на твои треки.\n\n"
+    "1) Присылай треки (mp3), в подписи — текст припева. Я спрошу кнопками, для какого аккаунта. "
+    "Трек попадёт в библиотеку: сначала выйдет как новинка (3 клипа в день), "
+    "а потом будет выходить снова, по кругу, с новыми фонами. Дней без клипов не будет.\n"
+    "2) Instagram выходит сам. Для TikTok вечером пришлю видео с готовыми подписями — "
+    "сохрани → TikTok «+» → вставь подпись → «Опубликовать».\n"
+    "3) Видео (не трек) — это новый фон, фоны общие.\n\n"
+    "• Аккаунт можно указать сразу: первая строка подписи — его название (например: валгари)\n"
+    "• Перенести трек к другому аккаунту — ответь на трек названием аккаунта\n"
+    "• Убрать трек из библиотеки — ответь на него словом: отмена\n"
+    "• Новинку нужно пораньше — добавь в подпись строку: сразу (встанет первой в очередь)\n"
+    "• Припев я нахожу сам. Взял не тот — первой строкой подписи таймкод: 1:05 (или 1:05-1:25)\n"
+    "• Фраза поверх клипа — в кавычках «», рядом эффект: глитч, мерцание, пульс, печать, плавно\n\n"
+    "/plan — что выйдет сегодня и завтра, /library — библиотека треков, "
+    "/bg — сколько фонов, /clearbg — удалить фоны"
+)
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+# ------------------------------------------------------------- Telegram API
+
+class TgError(Exception):
+    pass
+
+
+def _multipart(fields, files):
+    boundary = "----bot" + uuid.uuid4().hex
+    out = []
+    for k, v in fields.items():
+        if v is None:
+            continue
+        out.append(("--%s\r\nContent-Disposition: form-data; name=\"%s\"\r\n\r\n%s\r\n"
+                    % (boundary, k, v)).encode("utf-8"))
+    for k, path in files.items():
+        with open(path, "rb") as f:
+            data = f.read()
+        out.append(("--%s\r\nContent-Disposition: form-data; name=\"%s\"; filename=\"%s\"\r\n"
+                    "Content-Type: application/octet-stream\r\n\r\n"
+                    % (boundary, k, os.path.basename(path))).encode("utf-8"))
+        out.append(data)
+        out.append(b"\r\n")
+    out.append(("--%s--\r\n" % boundary).encode("utf-8"))
+    return boundary, b"".join(out)
+
+
+def tg(method, params=None, files=None, timeout=60):
+    url = "%s/bot%s/%s" % (API, TOKEN, method)
+    if files:
+        boundary, body = _multipart(params or {}, files)
+        headers = {"Content-Type": "multipart/form-data; boundary=" + boundary}
+    else:
+        body = json.dumps(params or {}).encode("utf-8")
+        headers = {"Content-Type": "application/json"}
+    req = urllib.request.Request(url, data=body, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            res = json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        try:
+            res = json.loads(e.read().decode("utf-8"))
+        except Exception:
+            raise TgError("HTTP %s" % e.code)
+    except Exception as e:
+        raise TgError(str(e))
+    if not res.get("ok"):
+        raise TgError(res.get("description", "ошибка Telegram"))
+    return res["result"]
+
+
+def say(chat_id, text, html=False):
+    p = {"chat_id": chat_id, "text": text, "disable_web_page_preview": True}
+    if html:
+        p["parse_mode"] = "HTML"
+    try:
+        tg("sendMessage", p)
+    except TgError as e:
+        log("! sendMessage: %s" % e)
+
+
+def download(file_id, dest):
+    info = tg("getFile", {"file_id": file_id})
+    url = "%s/file/bot%s/%s" % (API, TOKEN, info["file_path"])
+    with urllib.request.urlopen(url, timeout=180) as r, open(dest, "wb") as f:
+        shutil.copyfileobj(r, f)
+    return dest
+
+
+def confirm(update_id):
+    """Telegram больше не пришлёт это и все более ранние обновления."""
+    try:
+        tg("getUpdates", {"offset": update_id + 1, "limit": 1, "timeout": 0})
+    except TgError as e:
+        log("! confirm: %s" % e)
+
+
+# ------------------------------------------------------------- state
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def save_backgrounds(bgs):
+    with open(BG_PATH, "w", encoding="utf-8") as f:
+        json.dump(bgs, f, ensure_ascii=False, indent=1)
+
+
+def settings():
+    cfg = dict(clip.DEFAULTS)
+    cfg["video_bitrate"] = "5M"      # чтобы клип влез в лимит Telegram (50 МБ)
+    cfg["whisper_model"] = "large-v3-turbo"
+    cfg["max_len"] = 30              # по умолчанию: один припев, не больше 30 с
+    cfg["bg_pool"] = 4               # сколько разных фонов чередовать в одном клипе
+    cfg.update(load_json(SETTINGS_PATH, {}))
+    ps = cfg.get("projects") or {}
+    plan.DEFAULT_PROJECT = cfg.get("default_project") or (next(iter(ps)) if ps else "main")
+    if os.environ.get("GROQ_API_KEY"):
+        cfg["groq_api_key"] = os.environ["GROQ_API_KEY"]
+    return cfg
+
+
+# ------------------------------------------------------------- messages
+
+class Item:
+    def __init__(self, u):
+        self.uid = u["update_id"]
+        cq = u.get("callback_query")
+        m = (cq or {}).get("message") or u.get("message") or u.get("edited_message") or {}
+        self.msg = m
+        self.cb = cq
+        self.chat = (m.get("chat") or {}).get("id")
+        frm = (cq or {}).get("from") or m.get("from") or {}
+        self.user = (frm.get("username") or "").lower()
+        self.user_id = str(frm.get("id", ""))
+        self.date = m.get("date", 0)
+        if cq:
+            self.kind, self.file, self.text, self.caption = "pick", None, "", ""
+            self.post, self.reply_id = None, None
+            return
+        self.text = m.get("text") or ""
+        self.caption = m.get("caption") or ""
+        self.kind, self.file = self._classify(m)
+        self.post = None            # (сети, подпись) для команды «пост»
+        self.reply_id = (m.get("reply_to_message") or {}).get("message_id")
+        if self.kind == "text" and CANCEL_RE.match(self.text):
+            self.kind = "cancel"
+        elif self.kind == "text" and PLAN_RE.match(self.text):
+            self.kind, self.text = "cmd", "/plan"
+        own = message_video(m)
+        cmd = parse_post(self.caption if own else self.text)
+        if cmd is not None:
+            reply = m.get("reply_to_message") or {}
+            src = own or message_video(reply)
+            only, text = cmd
+            if own:
+                self.kind, self.file = "post", own
+                self.post = (only, text)
+            elif src or "\n" not in (self.text or "").strip():
+                # ответ на клип; без ответа файла нет — бот подскажет, как надо.
+                # Многострочный текст без ответа — это текст песни со строкой «пост», его заберёт трек.
+                self.kind, self.file = "post", src
+                self.post = (only, text or stored_hook(reply.get("caption")))
+
+    @staticmethod
+    def _classify(m):
+        if not m:
+            return "skip", None
+        doc = m.get("document")
+        if m.get("audio"):
+            return "audio", m["audio"]
+        if m.get("voice"):
+            return "audio", m["voice"]
+        if m.get("video"):
+            return "video", m["video"]
+        if doc:
+            name = (doc.get("file_name") or "").lower()
+            mime = (doc.get("mime_type") or "").lower()
+            if mime.startswith("audio/") or name.endswith(clip.AUDIO_EXT):
+                return "audio", doc
+            if mime.startswith("video/") or name.endswith(clip.VIDEO_EXT):
+                return "video", doc
+        if m.get("text", "").startswith("/"):
+            return "cmd", None
+        if m.get("text"):
+            return "text", None
+        return "other", None
+
+    def allowed(self):
+        return not ALLOWED or self.user in ALLOWED or self.user_id in ALLOWED
+
+
+POST_RE = re.compile(r"^\s*/?(пост|выложи|опубликуй|post)(?![\w])[\s:,.!—-]*(.*)$", re.I | re.S)
+NET_RE = re.compile(r"^(тт|тикток|тик-ток|tiktok|tt|инст|инста|инстаграм|instagram|ig|reels|рилс)(?![\w])[\s:,.!—-]*(.*)$",
+                    re.I | re.S)
+HOOK_MARK = "📝 "
+CANCEL_RE = re.compile(r"^\s*/?(отмена|отменить|отмени|убрать|убери|не надо|не выкладывай|cancel)\s*[.!]*\s*$", re.I)
+PLAN_RE = re.compile(r"^\s*(план|расписание)\s*[?.!]*\s*$", re.I)
+
+
+def message_video(m):
+    """Видео из сообщения (обычное или файлом) либо None."""
+    if not m:
+        return None
+    if m.get("video"):
+        return m["video"]
+    doc = m.get("document")
+    if doc:
+        name = (doc.get("file_name") or "").lower()
+        mime = (doc.get("mime_type") or "").lower()
+        if mime.startswith("video/") or name.endswith(clip.VIDEO_EXT):
+            return doc
+    return None
+
+
+def parse_post(text):
+    """«пост инст моя подпись» → (["instagram"], "моя подпись"); не команда → None."""
+    m = POST_RE.match(text or "")
+    if not m:
+        return None
+    rest = m.group(2).strip()
+    only = None
+    n = NET_RE.match(rest)
+    if n:
+        word = n.group(1).lower()
+        only = ["tiktok"] if word in ("тт", "тикток", "тик-ток", "tiktok", "tt") else ["instagram"]
+        rest = n.group(2).strip()
+    return only, rest
+
+
+FLAG_RE = re.compile(r"^\s*/?(пост|выложи|опубликуй|post)(?:\s+(тт|тикток|тик-ток|tiktok|tt|инст|инста|инстаграм|"
+                     r"instagram|ig|reels|рилс))?\s*[.!]*\s*$", re.I)
+
+
+def split_post_flag(text):
+    """Ищет в подписи к треку отдельную строку «пост» (или «пост тт» / «пост инст»).
+    -> (нужна ли публикация, сети или None, подпись без этой строки)"""
+    lines = (text or "").replace("\r", "\n").split("\n")
+    for i, l in enumerate(lines):
+        m = FLAG_RE.match(l)
+        if m:
+            only = None
+            if m.group(2):
+                word = m.group(2).lower()
+                only = ["tiktok"] if word in ("тт", "тикток", "тик-ток", "tiktok", "tt") else ["instagram"]
+            return True, only, "\n".join(lines[:i] + lines[i + 1:])
+    return False, None, text or ""
+
+
+NOW_RE = re.compile(r"^\s*(сразу|сейчас|срочно|now)\s*[.!]*\s*$", re.I)
+
+
+def split_now_flag(text):
+    """Строка «сразу» в подписи к треку: собрать клипы сейчас, а не по недельному плану."""
+    lines = (text or "").replace("\r", "\n").split("\n")
+    for i, l in enumerate(lines):
+        if NOW_RE.match(l):
+            return True, "\n".join(lines[:i] + lines[i + 1:])
+    return False, text or ""
+
+
+def track_title(lyrics, phrase, file):
+    for line in (lyrics or "").split("\n"):
+        line = re.sub(r"\[[^\]]*\]", "", line)
+        line = re.sub(r"^\s*\d{1,2}:\d{2}(\s*[-–]\s*\d{1,2}:\d{2})?\s*", "", line).strip()
+        if re.search(r"[A-Za-zА-Яа-яЁё]", line):
+            return line[:40]
+    if phrase and phrase.get("text"):
+        return phrase["text"][:40]
+    return os.path.splitext((file or {}).get("file_name") or "трек")[0][:40]
+
+
+def stored_hook(caption):
+    """Подпись, которую бот сам приписал к клипу строкой «📝 …»."""
+    for line in (caption or "").split("\n"):
+        if line.startswith(HOOK_MARK):
+            return line[len(HOOK_MARK):].strip()
+    return ""
+
+
+COUNT_RE = re.compile(r"^\s*[xх×]?\s*([1-9])\s*[xх×]?\s*(клип\w*)?\s*$", re.I)
+
+
+def parse_count(caption):
+    """«3\\nтекст» → (3, «текст»). Число может стоять в первой или второй строке
+    (например, после строки со временем «1:05»)."""
+    lines = (caption or "").replace("\r", "\n").split("\n")
+    seen = 0
+    for i, l in enumerate(lines):
+        if not l.strip():
+            continue
+        m = COUNT_RE.match(l)
+        if m:
+            return min(int(m.group(1)), MAX_VARIANTS), "\n".join(lines[:i] + lines[i + 1:])
+        seen += 1
+        if seen >= 2:
+            break
+    return 1, caption or ""
+
+
+def parse_caption(text):
+    """-> (сколько клипов, фраза «…» или None, текст/таймкод)"""
+    phrase, rest = clip.split_phrase(text or "")
+    count, rest = parse_count(rest)
+    return count, phrase, rest
+
+
+def nearby(items, i, kind, consumed):
+    """Ближайшее сообщение нужного типа из того же чата: сначала после, потом до."""
+    it = items[i]
+    order = list(range(i + 1, len(items))) + list(range(i - 1, -1, -1))
+    for j in order:
+        o = items[j]
+        if o.uid in consumed or o.chat != it.chat or o.kind != kind:
+            continue
+        if abs(o.date - it.date) <= PAIR_SEC:
+            return o
+    return None
+
+
+# ------------------------------------------------------------- speech
+
+_MODEL = None
+
+
+def load_audio_16k(path):
+    """16 кГц моно float32 — ровно то, что ждёт Whisper."""
+    import numpy as np
+    raw = path + ".f32"
+    clip.run(["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "error",
+              "-i", path, "-ac", "1", "-ar", "16000", "-f", "f32le", raw])
+    if not os.path.exists(raw):
+        return None
+    try:
+        return np.fromfile(raw, dtype="<f4")
+    finally:
+        os.remove(raw)
+
+
+def local_whisper(audio_path, cfg, prompt):
+    """Распознавание прямо на сервере GitHub (faster-whisper), без ключей."""
+    global _MODEL
+    try:
+        from faster_whisper import WhisperModel
+        if _MODEL is None:
+            name = cfg.get("whisper_model") or "large-v3-turbo"
+            log("  загружаю модель Whisper %s…" % name)
+            try:
+                _MODEL = WhisperModel(name, device="cpu", compute_type="int8")
+            except Exception as e:
+                log("  ! %s — беру medium" % e)
+                _MODEL = WhisperModel("medium", device="cpu", compute_type="int8")
+        # звук раскодируем сами (ffmpeg -> numpy): чтение файла внутри faster-whisper
+        # ломается на новых версиях PyAV (TypeError: ... 'metadata_errors')
+        audio = load_audio_16k(audio_path)
+        if audio is None or len(audio) < 1600:
+            raise RuntimeError("ffmpeg не смог прочитать звук для распознавания")
+
+        def run_once(vad):
+            segments, _info = _MODEL.transcribe(
+                audio, language=cfg.get("language") or None, beam_size=5,
+                word_timestamps=True, initial_prompt=prompt or None,
+                condition_on_previous_text=False, vad_filter=vad,
+                vad_parameters={"min_silence_duration_ms": 300, "speech_pad_ms": 200} if vad else None)
+            out = []
+            for seg in segments:
+                for w in (seg.words or []):
+                    out.append((w.word, float(w.start), float(w.end)))
+            return out
+
+        # фильтр тишины только для выделенного голоса; если он «съел» пение — пробуем без него
+        words = run_once(bool(cfg.get("_vad")))
+        if cfg.get("_vad") and len(words) < 3:
+            log("  мало слов с фильтром тишины — пробую без него")
+            words = run_once(False)
+        return words
+    except Exception as e:
+        raise clip.Fail("Whisper: %s: %s" % (type(e).__name__, str(e)[:200]))
+
+
+def make_stt(cfg):
+    base = clip.transcribe if cfg.get("groq_api_key") else local_whisper
+    memo = {}
+
+    def stt(audio_path, c, prompt):
+        with open(audio_path, "rb") as f:
+            key = (hashlib.md5(f.read()).hexdigest(), prompt, bool(c.get("_vad")))
+        if key not in memo:
+            memo[key] = base(audio_path, c, prompt)
+        return memo[key]
+    return stt
+
+
+# ------------------------------------------------------------- vocals
+
+_SEP = None
+_SEP_FAILED = False
+
+
+def separate_vocals(audio_path, out_path):
+    """Выделяет голос из музыки (Demucs). Если не получилось — None, и всё работает по миксу."""
+    global _SEP, _SEP_FAILED
+    if _SEP_FAILED:
+        return None
+    try:
+        import torch
+        torch.set_num_threads(max(1, os.cpu_count() or 2))
+        from demucs.api import Separator
+        from demucs.audio import save_audio
+        if _SEP is None:
+            log("  загружаю модель выделения голоса…")
+            _SEP = Separator(model="htdemucs", device="cpu", progress=False)
+        t0 = time.time()
+        _, stems = _SEP.separate_audio_file(Path(audio_path))
+        save_audio(stems["vocals"], out_path, samplerate=_SEP.samplerate)
+        log("  голос выделен за %.0f c" % (time.time() - t0))
+        return out_path
+    except Exception as e:
+        _SEP_FAILED = True
+        clip.note("выделение голоса не сработало: %s: %s" % (type(e).__name__, str(e)[:200]))
+        return None
+
+
+# ------------------------------------------------------------- jobs
+
+def gradient_bg(path):
+    clip.run(["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "error",
+              "-f", "lavfi", "-i",
+              "gradients=s=1080x1920:c0=0x1a1033:c1=0x5b2a86:c2=0x0f3d5c:speed=0.015:d=20:r=30",
+              "-c:v", "libx264", "-pix_fmt", "yuv420p", "-t", "20", path])
+    if not os.path.exists(path):
+        clip.run(["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "error",
+                  "-f", "lavfi", "-i", "color=c=0x24123d:s=1080x1920:d=20:r=30",
+                  "-c:v", "libx264", "-pix_fmt", "yuv420p", path])
+    return path
+
+
+def phrase_variants(phrase, count, cfg):
+    """Фраза для каждого клипа: эффект из подписи, иначе из настроек; «случайно» — разные."""
+    if not phrase:
+        return [None] * count
+    eff = clip.norm_effect(phrase.get("effect")) or clip.norm_effect(cfg.get("phrase_effect")) or "glitch"
+    font = phrase.get("font") or clip.norm_font(cfg.get("phrase_font"))
+    if eff == "random":
+        pool = list(clip.FX_ALL)
+        random.shuffle(pool)
+        effs = [pool[k % len(pool)] for k in range(count)]
+    else:
+        effs = [eff] * count
+    return [dict(phrase, effect=e, font=font, seed=k) for k, e in enumerate(effs)]
+
+
+def do_job(it, lyrics, count, cfg, stt, phrase=None, autopost=None, slot=None):
+    """Собирает клипы. slot = {day, index, tracks, clips, project} — место трека в недельном плане.
+    Возвращает True, если клипы получились."""
+    chat = it.chat
+    f = it.file
+    made = []
+    if phrase:
+        hint, rest = clip.split_window_hint(lyrics)
+        if not hint and not clip.parse_lyrics(rest):
+            say(chat, "Фразу вижу, но не знаю, откуда резать трек. Пришли трек ещё раз и добавь "
+                      "в подпись таймкод, например:\n1:05\n«%s»" % phrase["text"])
+            return False
+    if (f.get("file_size") or 0) > TG_DOWNLOAD_LIMIT:
+        say(chat, "Трек больше 20 МБ — Telegram не даёт боту его скачать. Пришли mp3 поменьше.")
+        return False
+    jdir = os.path.join(JOBS, str(it.uid))
+    shutil.rmtree(jdir, ignore_errors=True)
+    os.makedirs(jdir)
+    try:
+        tg("sendChatAction", {"chat_id": chat, "action": "upload_video"})
+    except TgError:
+        pass
+    say(chat, "🎬 Собираю %s…" % ("клип" if count == 1 else "%d клипа" % count
+                                  if count < 5 else "%d клипов" % count))
+    try:
+        name = f.get("file_name") or ("track" + (".ogg" if it.msg.get("voice") else ".mp3"))
+        ext = os.path.splitext(name)[1].lower() or ".mp3"
+        audio = download(f["file_id"], os.path.join(jdir, "audio" + ext))
+        t0 = time.time()
+        timing = clip.analyze(audio, lyrics, cfg, stt=stt, separate=separate_vocals)
+        log("тайминг за %.0f c: %s" % (time.time() - t0, timing["mode"]))
+        where = "%s–%s" % (clip.fmt_time(timing["start"]), clip.fmt_time(timing["end"]))
+
+        # несколько фонов на клип: кадры меняются под бит, чередуя ролики
+        bgs = load_json(BG_PATH, [])
+        random.shuffle(bgs)
+        want = max(1, int(cfg.get("bg_pool", 4)))
+        pool, failed = [], 0
+        for b in bgs:
+            if len(pool) >= max(want, count):
+                break
+            p = os.path.join(jdir, "bg%d%s" % (len(pool), b.get("ext", ".mp4")))
+            try:
+                pool.append(download(b["file_id"], p))
+            except TgError as e:
+                failed += 1
+                log("! фон не скачался: %s" % e)
+        if failed:
+            say(chat, "Не смог скачать %d фон(а) — использую остальные." % failed)
+        if not pool:
+            pool = [gradient_bg(os.path.join(jdir, "grad.mp4"))]
+        hook = None
+        phrases = phrase_variants(phrase, count, cfg)
+        for k in range(count):
+            first = pool[k % len(pool)]                  # каждый вариант начинается с другого фона
+            rest = [v for v in pool if v != first]
+            random.shuffle(rest)
+            videos = [first] + rest[:want - 1]
+            out = os.path.join(jdir, "clip%d.mp4" % (k + 1))
+            res = clip.make_clip(cfg, audio, videos, lyrics, out, timing=timing, phrase=phrases[k])
+            hook = res["hook"]
+            if os.path.getsize(out) > TG_UPLOAD_LIMIT:
+                say(chat, "Клип вышел больше 50 МБ — уменьши max_len или video_bitrate в settings.json.")
+                continue
+            cap = "Отрывок %s · %s · смена кадров %s" % (where, timing["mode"], res.get("cuts", ""))
+            if res.get("phrase_fx"):
+                cap += " · фраза: %s" % res["phrase_fx"]
+            if count > 1:
+                cap = "Клип %d/%d · %s" % (k + 1, count, cap)
+            if hook:
+                cap += "\n" + HOOK_MARK + hook
+            sent = tg("sendVideo", {"chat_id": chat, "caption": cap, "supports_streaming": "true",
+                                    "width": cfg["width"], "height": cfg["height"]},
+                      files={"video": out}, timeout=300)
+            made.append({"n": k + 1, "path": out, "hook": hook, "msg_id": (sent or {}).get("message_id"),
+                         "file_id": sent_file_id(sent), "file_size": sent_file_size(sent)})
+        if made and (cfg.get("auto_schedule", True) or autopost is not None or slot):
+            schedule_clips(chat, it.uid, made, cfg, only=autopost or None, total=count, slot=slot)
+        elif hook:
+            say(chat, "Подпись для TikTok (нажми, чтобы скопировать):\n<code>%s</code>"
+                % esc(plan.caption(hook, cfg, "tiktok")), html=True)
+        if not bgs:
+            say(chat, "Фонов пока нет, поэтому фон — градиент. Пришли мне несколько видео.")
+        weak = timing["mode"].startswith("равномерно") or timing["mode"].startswith("строки по паузам")
+        if timing["mode"].startswith("равномерно"):
+            say(chat, "⚠️ Не смог найти этот текст в треке, поэтому строки стоят примерно. "
+                      "Проверь, что текст совпадает с тем, что поётся, или пришли трек ещё раз "
+                      "и первой строкой подписи напиши, где начинается припев, например: 0:45")
+        if weak and timing.get("notes"):
+            say(chat, "🔧 Подробности (перешли их в чат с Claude, если клип не тот):\n"
+                + "\n".join("• " + n for n in timing["notes"])[:3500])
+    except clip.Fail as e:
+        say(chat, "Не получилось: %s" % e)
+        return False
+    except Exception as e:
+        traceback.print_exc()
+        say(chat, "Ошибка: %s" % str(e)[:300])
+        return False
+    finally:
+        shutil.rmtree(jdir, ignore_errors=True)
+    return bool(made)
+
+
+def esc(text):
+    return (text or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def plural(n, one, few, many):
+    if n % 10 == 1 and n % 100 != 11:
+        return one
+    if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14:
+        return few
+    return many
+
+
+def utcnow():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def sent_file_size(msg):
+    msg = msg or {}
+    for k in ("video", "document", "animation"):
+        if isinstance(msg.get(k), dict):
+            return msg[k].get("file_size")
+    return None
+
+
+def sent_file_id(msg):
+    msg = msg or {}
+    for k in ("video", "document", "animation"):
+        if isinstance(msg.get(k), dict) and msg[k].get("file_id"):
+            return msg[k]["file_id"]
+    return None
+
+
+def schedule_clips(chat, uid, made, cfg, only=None, total=1, slot=None, project=None):
+    """Ставит готовые клипы в расписание и пишет, когда что выйдет.
+    slot = {day, index, tracks, clips, project}: клипы недельного трека встают в слоты своего дня
+    (клипы треков дня чередуются: 1-й клип каждого трека, потом 2-й…)."""
+    q = plan.load()
+    now = utcnow()
+    key = (slot or {}).get("project") or project or plan.DEFAULT_PROJECT
+    pc = plan.project_cfg(cfg, key)
+    route = route_for(cfg, key)
+    lines, problems, placed = [], [], []
+    for c in made:
+        label = ("Клип %d" % c["n"]) if total > 1 else "Клип"
+        if not c["hook"]:
+            lines.append("%s — без подписи, в план не поставил. Ответь на него: пост текст подписи" % label)
+            continue
+        cid = "%s-%d" % (uid, c["n"])
+        day = slot["day"] if slot else None
+        idx = (c["n"] - 1) * slot["tracks"] + slot["index"] if slot else None
+        item, probs = plan.add_clip(q, cfg, now, cid=cid, hook=c["hook"], path=c["path"],
+                                    file_id=c["file_id"], msg_id=c["msg_id"], chat=chat, only=only,
+                                    day=day, slot=idx,
+                                    total=slot["tracks"] * slot["clips"] if slot else 0,
+                                    tracks=slot["tracks"] if slot else 0,
+                                    project=key, route=route, file_size=c.get("file_size"))
+        problems += [p for p in probs if p not in problems]
+        lines.append("%s: %s" % (label, plan.describe(item, cfg)))
+        if item in q["items"]:
+            placed.append(item)
+    name = pc.get("name") if cfg.get("projects") else ""
+    if slot:
+        head = "🗓 %s %s — в расписании:\n" % (("«%s» · клипы на" % name) if name else "Клипы на",
+                                               plan.day_label(slot["day"]))
+    else:
+        head = "🗓 %sВ расписании:\n" % (("«%s» · " % name) if name else "")
+    text = esc(head) + esc("\n".join(lines))
+    if problems:
+        text += "\n\n⚠️ " + esc("\n⚠️ ".join(problems))
+    hooks = [c["hook"] for c in made if c["hook"]]
+    if hooks:
+        text += "\n\nПодпись для TikTok:\n<code>%s</code>" % esc(plan.caption(hooks[0], pc, "tiktok"))
+    text += "\n\nУбрать клип — ответь на него словом: отмена. Всё расписание — /plan"
+    try:
+        msg = tg("sendMessage", {"chat_id": chat, "text": text,
+                                 "parse_mode": "HTML", "disable_web_page_preview": True})
+        for item in placed:
+            item["plan_msg_id"] = msg.get("message_id")
+    except TgError as e:
+        log("! план: %s" % e)
+    plan.save(q, now)
+
+
+def do_post(it):
+    """«пост» в ответ на клип (или видео с подписью «пост …») — ставит его в расписание."""
+    chat = it.chat
+    f = it.file
+    only, caption = it.post
+    if not f:
+        say(chat, "Не вижу, какой клип поставить в план — я понимаю это только по ответу на сообщение.\n\n"
+                  "Смахни сообщение с клипом влево (или нажми на него → «Ответить») и напиши: пост")
+        return
+    own = message_video(it.msg)
+    msg_id = it.msg.get("message_id") if own else it.reply_id
+    q = plan.load()
+    if any(x.get("msg_id") == msg_id for x in q["items"]):
+        say(chat, "Этот клип уже в расписании. Посмотреть — /plan")
+        return
+    cfg = settings()
+    key, caption = split_project_word(cfg, caption)
+    if not key and len(plan.projects(cfg)) == 1:
+        key = next(iter(plan.projects(cfg)))
+    if not key:
+        say(chat, "Для какого аккаунта? Напиши так: пост %s текст подписи (аккаунты: %s)" % (
+            first_alias(cfg, plan.DEFAULT_PROJECT), ", ".join(
+                first_alias(cfg, k) for k in plan.projects(cfg))))
+        return
+    if not caption:
+        say(chat, "У этого видео нет подписи. Ответь на него так: пост текст подписи")
+        return
+    if (f.get("file_size") or 0) > TG_DOWNLOAD_LIMIT:
+        say(chat, "Видео больше 20 МБ — Telegram не даёт боту его скачать. Пришли ролик поменьше.")
+        return
+    jdir = os.path.join(JOBS, "post%s" % it.uid)
+    shutil.rmtree(jdir, ignore_errors=True)
+    os.makedirs(jdir)
+    try:
+        path = download(f["file_id"], os.path.join(jdir, "clip.mp4"))
+        made = [{"n": 1, "path": path, "hook": caption, "msg_id": msg_id, "file_id": f["file_id"]}]
+        schedule_clips(chat, "p%s" % it.uid, made, cfg, only=only, project=key)
+    except TgError as e:
+        say(chat, "Не смог скачать видео из Telegram: %s" % e)
+    except Exception as e:
+        traceback.print_exc()
+        say(chat, "Ошибка при постановке в план: %s" % str(e)[:300])
+    finally:
+        shutil.rmtree(jdir, ignore_errors=True)
+
+
+def do_cancel(it):
+    if not it.reply_id:
+        say(it.chat, "Чтобы убрать клип из расписания, ответь словом «отмена» прямо на сообщение с клипом "
+                     "(смахни его влево). Всё расписание — /plan")
+        return
+    if lib_cancel(it):
+        return
+    q = plan.load()
+    t = plan.cancel_track(q, it.reply_id)
+    if t:
+        plan.save(q)
+        where = (" (%s)" % plan.day_label(dt.date.fromisoformat(t["day"]))) if t.get("day") else ""
+        say(it.chat, "Убрал из очереди трек «%s»%s." % (t["title"], where))
+        return
+    n, notes = plan.cancel(q, it.reply_id, on_remove=drop_asset)
+    plan.save(q)
+    if n:
+        text = "Убрал из расписания: %d %s." % (n, plural(n, "клип", "клипа", "клипов"))
+    else:
+        text = "Этого клипа нет в расписании. Всё расписание — /plan"
+    if notes:
+        text += "\n" + "\n".join(notes)
+    say(it.chat, text)
+
+
+# ------------------------------------------------------------- проекты (аккаунты)
+
+def project_buttons(cfg, tid):
+    row = [{"text": pc.get("name") or key, "callback_data": "pj|%s|%s" % (tid, key)}
+           for key, pc in plan.projects(cfg).items()]
+    return [row[i:i + 3] for i in range(0, len(row), 3)]
+
+
+def _norm(text):
+    return re.sub(r"[^\w ]+", " ", (text or "").lower().replace("ё", "е")).split()
+
+
+def aliases(cfg, key):
+    pc = plan.project_cfg(cfg, key)
+    out = [key, pc.get("name") or ""] + list(pc.get("aliases") or [])
+    return [" ".join(_norm(a)) for a in out if _norm(a)]
+
+
+def first_alias(cfg, key):
+    al = list(plan.project_cfg(cfg, key).get("aliases") or [])
+    return al[0] if al else (plan.pname(cfg, key) or key).lower()
+
+
+def project_alias(cfg, text):
+    """Название аккаунта целиком («валгари», «все подряд») -> ключ проекта или None."""
+    if not cfg.get("projects"):
+        return None
+    words = " ".join(_norm(text))
+    for key in plan.projects(cfg):
+        if words and words in aliases(cfg, key):
+            return key
+    return None
+
+
+def split_project_word(cfg, text):
+    """«валгари моя подпись» -> ("wvlgari", "моя подпись"); без названия -> (None, text)."""
+    if not cfg.get("projects"):
+        return None, text
+    raw = (text or "").strip()
+    low = raw.lower().replace("ё", "е")
+    best = None
+    for key in plan.projects(cfg):
+        for a in aliases(cfg, key):
+            if low == a or low.startswith(a + " ") or low.startswith(a + ",") or low.startswith(a + ":") \
+                    or low.startswith(a + "\n"):
+                if not best or len(a) > len(best[1]):
+                    best = (key, a)
+    if not best:
+        return None, text
+    return best[0], raw[len(best[1]):].lstrip(" ,:—-\n")
+
+
+def pname(cfg, key):
+    return plan.pname(cfg, key) or key
+
+
+# ------------------------------------------------------------- аккаунты в Zernio
+
+_IG = {}
+
+
+def ig_account(cfg, key):
+    """Instagram проекта в Zernio -> (id или None, состояние: ok | missing | unknown).
+    Аккаунт ищется по id, по нику, а если в настройках ничего нет — берётся единственный
+    Instagram в Zernio, который не занят другим проектом."""
+    if key in _IG:
+        return _IG[key]
+    pc = plan.project_cfg(cfg, key)
+    igc = pc.get("instagram") or {}
+    res = (None, "missing")
+    if igc.get("off") or not plan._times(pc):
+        res = (None, "off")
+    elif not publish.enabled():
+        res = (None, "nokey")
+    else:
+        try:
+            accs = [a for a in publish.list_accounts() if (a.get("platform") or "").lower() == "instagram"]
+        except publish.PublishError as e:
+            log("! Zernio: %s" % e)
+            res = (igc.get("zernio_account"), "unknown") if igc.get("zernio_account") else (None, "unknown")
+            accs = None
+        if accs is not None:
+            def aid(a):
+                return str(a.get("_id") or a.get("id") or a.get("accountId") or "")
+
+            def names(a):
+                return {str(a.get(k) or "").lower().lstrip("@") for k in
+                        ("username", "handle", "displayName", "name", "platformUsername")}
+
+            def claims(c, a):
+                want = (c.get("zernio_username") or "").lower().lstrip("@")
+                return (c.get("zernio_account") and aid(a) == str(c["zernio_account"])) or (want and want in names(a))
+
+            mine = [a for a in accs if claims(igc, a)]
+            if not mine and not igc.get("zernio_account") and not igc.get("zernio_username"):
+                others = [(plan.project_cfg(cfg, k).get("instagram") or {}) for k in plan.projects(cfg) if k != key]
+                mine = [a for a in accs if not any(claims(c, a) for c in others)]
+                if len(mine) > 1:
+                    mine = []
+            res = (aid(mine[0]), "ok") if mine else (None, "missing")
+            if mine:
+                h = publish.health().get(aid(mine[0])) or {}
+                if h.get("needsReconnect") or h.get("canPost") is False or h.get("status") == "error" \
+                        or mine[0].get("isActive") is False:
+                    res = (aid(mine[0]), "broken")         # подключён, но Instagram сбросил доступ
+    _IG[key] = res
+    return res
+
+
+def route_for(cfg, key):
+    """Как выкладывать клипы проекта: Instagram — Zernio (если аккаунт подключён), TikTok — видео в Telegram."""
+    if not cfg.get("projects"):
+        return plan.legacy_route(cfg)
+    aid, state = ig_account(cfg, key)
+    tt = "telegram" if (plan.project_cfg(cfg, key).get("tiktok") or {}).get("via", "telegram") != "off" else None
+    return {"ig": "zernio" if aid else None, "ig_account": aid, "tt": tt}
+
+
+# ------------------------------------------------------------- тревоги (одна на проблему)
+
+def alert(q, key, text, every_hours=None, now=None):
+    """Пишет о проблеме один раз (или раз в every_hours), пока её не снимут clear_alert."""
+    now = now or utcnow()
+    al = q.setdefault("alerts", {})
+    last = al.get(key)
+    if last and (not every_hours or now - dt.datetime.fromisoformat(last) < dt.timedelta(hours=every_hours)):
+        return False
+    al[key] = now.isoformat()
+    if q.get("chat"):
+        say(q["chat"], text)
+    return True
+
+
+def clear_alert(q, key):
+    return q.setdefault("alerts", {}).pop(key, None) is not None
+
+
+# ------------------------------------------------------------- автопилот: план на день
+
+def autopilot(cfg):
+    return bool(cfg.get("autopilot", True)) and bool(cfg.get("projects"))
+
+
+def per_day(pc):
+    return max(1, int(pc.get("clips_per_day", 3)))
+
+
+def get_slot(q, project, day_iso):
+    for s in q.setdefault("slots", []):
+        if s["project"] == project and s["day"] == day_iso:
+            return s
+    return None
+
+
+def planned_ids(q, project, from_day):
+    return {s["track"] for s in q.setdefault("slots", [])
+            if s["project"] == project and s.get("track") and s["day"] >= from_day}
+
+
+def days_to_build(q, cfg, now):
+    """Какие дни пора собрать: завтра (после build_time), а сегодня — если бот только начал
+    или пропустил день и до вечера ещё есть время."""
+    today = plan.today_local(cfg, now)
+    out = []
+    if now < plan.remind_at(cfg, today) - dt.timedelta(minutes=40):
+        out.append(today)
+    tomorrow = today + dt.timedelta(days=1)
+    if now >= plan.build_at(cfg, tomorrow):
+        out.append(tomorrow)
+    return out
+
+
+def build_queue(q, lib, cfg, now):
+    """[(проект, день)] — что собрать прямо сейчас."""
+    out = []
+    today = plan.today_local(cfg, now).isoformat()
+    for day in days_to_build(q, cfg, now):
+        d = day.isoformat()
+        for key in plan.projects(cfg):
+            if not library.active(lib, key):
+                continue
+            s = get_slot(q, key, d)
+            if s is None:
+                out.append((key, d))
+            elif s.get("status") in ("planned", "retry") and \
+                    (not s.get("next_try") or dt.datetime.fromisoformat(s["next_try"]) <= now):
+                out.append((key, d))
+    return out
+
+
+def ensure_slot(q, lib, cfg, key, day_iso):
+    """План на день: трек уже выбран — он, нет — новинка или самый давний из библиотеки."""
+    s = get_slot(q, key, day_iso)
+    if s is None:
+        s = {"project": key, "day": day_iso, "track": None, "status": "planned", "attempts": 0, "tried": []}
+        q.setdefault("slots", []).append(s)
+    if s.get("track") and library.find(lib, s["track"]) and library.find(lib, s["track"]).get("status") == "active":
+        return s
+    prev = get_slot(q, key, (dt.date.fromisoformat(day_iso) - dt.timedelta(days=1)).isoformat())
+    avoid = set(s.get("tried") or [])
+    if prev and prev.get("track") and len(library.active(lib, key)) > 1:
+        avoid.add(prev["track"])
+    t = library.pick(lib, key, planned=planned_ids(q, key, day_iso) - {s.get("track")}, avoid=avoid)
+    if t is None and avoid:
+        t = library.pick(lib, key, avoid=set(s.get("tried") or []))
+    s["track"] = t["id"] if t else None
+    return s if t else None
+
+
+def build_slot(q, lib, cfg, s, stt, now):
+    """Собирает клипы дня одного аккаунта: рендер, Instagram в Zernio на время дня,
+    ролики для TikTok — в хранилище до вечера. Ничего не пишет в чат, если всё хорошо."""
+    key, day = s["project"], dt.date.fromisoformat(s["day"])
+    t = library.find(lib, s["track"])
+    pc = plan.project_cfg(cfg, key)
+    n = per_day(pc)
+    route = route_for(cfg, key)
+    lead = dt.timedelta(minutes=int(pc.get("min_lead_minutes", 60)))
+    jdir = os.path.join(JOBS, "auto-%s-%s" % (key, s["day"]))
+    shutil.rmtree(jdir, ignore_errors=True)
+    os.makedirs(jdir)
+    log("автопилот: %s %s — «%s»" % (key, s["day"], t["title"]))
+    try:
+        if (t.get("file_size") or 0) > TG_DOWNLOAD_LIMIT:
+            raise clip.Fail("трек больше 20 МБ — Telegram не даёт его скачать")
+        name = t.get("file_name") or ("track" + (".ogg" if t.get("voice") else ".mp3"))
+        audio = download(t["file_id"], os.path.join(jdir, "audio" + (os.path.splitext(name)[1].lower() or ".mp3")))
+        lyrics = t.get("lyrics") or ""
+        timing = clip.analyze(audio, lyrics, cfg, stt=stt, separate=separate_vocals)
+        log("тайминг: %s" % timing["mode"])
+        bgs = load_json(BG_PATH, [])
+        random.shuffle(bgs)
+        want = max(1, int(cfg.get("bg_pool", 4)))
+        pool = []
+        for b in bgs:
+            if len(pool) >= max(want, n):
+                break
+            try:
+                pool.append(download(b["file_id"], os.path.join(jdir, "bg%d%s" % (len(pool), b.get("ext", ".mp4")))))
+            except TgError as e:
+                log("! фон не скачался: %s" % e)
+        if not pool:
+            pool = [gradient_bg(os.path.join(jdir, "grad.mp4"))]
+            alert(q, "no-bg", "⚠️ Нет фонов — клипы идут на градиенте. Пришли боту несколько видео для фона.",
+                  every_hours=72, now=now)
+        phrase = t.get("phrase")
+        phrases = phrase_variants(phrase, n, cfg)
+        grid = plan.ig_grid(pc, day, n)
+        for k in range(n):
+            cid = "a-%s-%s-%d" % (key, s["day"], k + 1)
+            if plan.find(q, cid):
+                continue
+            first = pool[k % len(pool)]
+            rest = [v for v in pool if v != first]
+            random.shuffle(rest)
+            out = os.path.join(jdir, "clip%d.mp4" % (k + 1))
+            res = clip.make_clip(cfg, audio, [first] + rest[:want - 1], lyrics, out, timing=timing, phrase=phrases[k])
+            hook = res.get("hook") or t["title"]
+            asset = storage.put(out, "%s.mp4" % cid)
+            r = dict(route)
+            if r.get("ig") and (k >= len(grid) or grid[k] < now + lead):
+                r["ig"] = None                       # время этого поста уже прошло
+            item, probs = plan.add_clip(q, cfg, now, cid=cid, hook=hook, path=out, file_id=None, msg_id=None,
+                                        chat=q.get("chat"), day=day, slot=k, total=n, project=key, route=r)
+            item["asset"] = asset
+            item["track"] = t["id"]
+            if r.get("ig") == "zernio" and plan.ig_via(item) != "zernio":
+                # Zernio не принял — попробуем ещё раз позже, вручную выкладывать не нужно
+                item.pop("ig_day", None)
+                item["ig_via"] = None
+                item["ig_pending"] = grid[k].isoformat()
+                log("! Instagram не встал в план: %s" % "; ".join(probs))
+        s["status"] = "built"
+        s["built_at"] = now.isoformat()
+        s.pop("error", None)
+        library.mark_used(t, s["day"])
+        clear_alert(q, "build-%s" % key)
+        if timing["mode"].startswith("равномерно") and not t.get("weak_said"):
+            t["weak_said"] = True
+            say(q.get("chat"), "⚠️ «%s» (%s): не нашёл текст припева в треке, строки стоят примерно. "
+                               "Если клипы выглядят не так — ответь на трек словом «отмена» и пришли его заново "
+                               "с таймкодом начала припева первой строкой (например 0:45)." % (t["title"], pname(cfg, key)))
+        return True
+    except Exception as e:
+        traceback.print_exc()
+        s["attempts"] = s.get("attempts", 0) + 1
+        s["status"] = "retry"
+        s["error"] = str(e)[:200]
+        s["next_try"] = (now + dt.timedelta(minutes=15)).isoformat()
+        if s["attempts"] % 2 == 0:                   # этот трек дважды не собрался — берём другой
+            s.setdefault("tried", []).append(t["id"])
+            s["track"] = None
+        if s["attempts"] >= 4:
+            alert(q, "build-%s" % key, "⚠️ %s: не получается собрать клипы на %s (%s). Пробую другие треки — "
+                                       "если не пройдёт до вечера, пришли свежий трек."
+                  % (pname(cfg, key), plan.day_label(day), s["error"]), every_hours=12, now=now)
+        return False
+    finally:
+        shutil.rmtree(jdir, ignore_errors=True)
+
+
+def build_due(deadline):
+    """Тяжёлый запуск: собрать всё, что пора (завтрашний день, пропущенный сегодняшний)."""
+    cfg = settings()
+    if not autopilot(cfg):
+        return
+    stt = None
+    while time.time() < deadline:
+        now = utcnow()
+        q, lib = plan.load(), library.load()
+        q.setdefault("started", plan.today_local(cfg, now).isoformat())
+        todo = build_queue(q, lib, cfg, now)
+        if not todo:
+            plan.save(q, now)
+            library.save(lib)
+            return
+        key, d = todo[0]
+        s = ensure_slot(q, lib, cfg, key, d)
+        if not s:
+            plan.save(q, now)
+            library.save(lib)
+            return
+        if stt is None:
+            stt = make_stt(cfg)
+        build_slot(q, lib, cfg, s, stt, now)
+        plan.save(q, now)
+        library.save(lib)
+        if s.get("status") == "retry" and s.get("next_try") and dt.datetime.fromisoformat(s["next_try"]) > utcnow() \
+                and all(x == (key, d) for x in todo):
+            return
+
+
+def need_build(cfg, now=None):
+    if not autopilot(cfg):
+        return False
+    q, lib = plan.load(), library.load()
+    return bool(build_queue(q, lib, cfg, now or utcnow()))
+
+
+# ------------------------------------------------------------- треки: приём, кнопки, перенос
+
+def expected_day(q, lib, cfg, t, now):
+    """Когда трек выйдет впервые: день из плана или по очереди новинок."""
+    for s in q.get("slots", []):
+        if s.get("track") == t["id"] and s["day"] >= plan.today_local(cfg, now).isoformat():
+            return dt.date.fromisoformat(s["day"])
+    if not library.is_fresh(t) or not t.get("project"):
+        return None
+    key = t["project"]
+    queue = library.fresh_queue(lib, key, planned_ids(q, key, plan.today_local(cfg, now).isoformat()))
+    pos = next((i for i, x in enumerate(queue) if x["id"] == t["id"]), 0)
+    days = days_to_build(q, cfg, now)
+    day = days[0] if days and days[0] == plan.today_local(cfg, now) else plan.today_local(cfg, now) + dt.timedelta(days=1)
+    free = []
+    while len(free) <= pos:
+        s = get_slot(q, key, day.isoformat())
+        if not s or s.get("status") != "built":
+            free.append(day)
+        day += dt.timedelta(days=1)
+    return free[pos]
+
+
+def lib_note(t, cfg, now, q=None, lib=None):
+    q = q or plan.load()
+    lib = lib or library.load()
+    pc = plan.project_cfg(cfg, t["project"])
+    n = per_day(pc)
+    when = expected_day(q, lib, cfg, t, now)
+    text = "🎵 «%s» → %s. " % (t["title"], pc.get("name") or t["project"])
+    if when:
+        text += "Выйдет %s: %d %s — Instagram сам, TikTok пришлю вечером." % (
+            plan.day_label(when), n, plural(n, "клип", "клипа", "клипов"))
+    else:
+        text += "Он в библиотеке."
+    text += "\nПотом трек будет выходить снова, по кругу, с новыми фонами. Убрать из библиотеки — ответь на трек словом: отмена"
+    return text
+
+
+def lib_track(it, lyrics, phrase, cfg, now_flag=False, project=None):
+    """Трек — в библиотеку. Аккаунт не назван в подписи — спрашиваем кнопками."""
+    q, lib = plan.load(), library.load()
+    now = utcnow()
+    title = track_title(lyrics, phrase, it.file)
+    key = None
+    ps = plan.projects(cfg)
+    if len(ps) == 1:
+        key = next(iter(ps))
+    t = library.add(lib, tid="t%s" % it.uid, file=it.file, voice=bool(it.msg.get("voice")), lyrics=lyrics,
+                    phrase=phrase, title=title, msg_id=it.msg.get("message_id"),
+                    added=("0-" if now_flag else "") + now.isoformat(), project=key or project)
+    if t.get("status") == "choose":
+        params = {"chat_id": it.chat, "text": "🎵 «%s» — для какого аккаунта?" % title,
+                  "reply_to_message_id": it.msg.get("message_id"),
+                  "reply_markup": {"inline_keyboard": project_buttons(cfg, t["id"])}}
+    else:
+        params = {"chat_id": it.chat, "text": lib_note(t, cfg, now, q, lib)}
+    q["chat"] = it.chat
+    try:
+        t["note_id"] = tg("sendMessage", dict(params, disable_web_page_preview=True)).get("message_id")
+    except TgError as e:
+        log("! трек: %s" % e)
+        params.pop("reply_to_message_id", None)
+        try:
+            t["note_id"] = tg("sendMessage", params).get("message_id")
+        except TgError:
+            pass
+    library.save(lib)
+    plan.save(q, now)
+
+
+def do_pick(it):
+    """Нажата кнопка «чей трек»."""
+    data = (it.cb.get("data") or "").split("|")
+    lib = library.load()
+    cfg = settings()
+    now = utcnow()
+    answer = ""
+    if len(data) == 3 and data[0] == "pj":
+        t = library.find(lib, data[1])
+        key = data[2] if data[2] in plan.projects(cfg) else None
+        if not t or not key:
+            answer = "Этого трека уже нет в библиотеке"
+        else:
+            library.assign(t, key)
+            library.save(lib)
+            answer = "%s ✓" % pname(cfg, key)
+            note = lib_note(t, cfg, now, lib=lib)
+            try:
+                tg("editMessageText", {"chat_id": it.chat, "message_id": it.msg.get("message_id"),
+                                       "text": note, "disable_web_page_preview": True})
+            except TgError as e:
+                log("! кнопка: %s" % e)
+                say(it.chat, note)
+    try:
+        tg("answerCallbackQuery", {"callback_query_id": it.cb.get("id"), "text": answer[:190]})
+    except TgError:
+        pass
+
+
+def do_reproject(it, key, cfg):
+    """Ответ названием аккаунта на трек — трек переезжает к этому аккаунту."""
+    lib = library.load()
+    t = library.by_msg(lib, it.reply_id)
+    if not t:
+        say(it.chat, "Это не трек из библиотеки. Чтобы перенести трек к другому аккаунту, ответь его названием "
+                     "прямо на сообщение с треком.")
+        return
+    q = plan.load()
+    today = plan.today_local(cfg, utcnow()).isoformat()
+    for s in q.get("slots", []):
+        if s.get("track") == t["id"] and s["day"] >= today and s.get("status") != "built":
+            s["track"] = None
+    library.assign(t, key)
+    library.save(lib)
+    plan.save(q)
+    say(it.chat, lib_note(t, cfg, utcnow(), q, lib))
+
+
+def lib_cancel(it):
+    """«отмена» в ответ на трек — убрать его из библиотеки. -> True, если это был трек."""
+    lib = library.load()
+    t = library.by_msg(lib, it.reply_id)
+    if not t:
+        return False
+    q = plan.load()
+    today = plan.today_local(settings(), utcnow()).isoformat()
+    built = [s for s in q.get("slots", []) if s.get("track") == t["id"] and s["day"] >= today
+             and s.get("status") == "built"]
+    for s in q.get("slots", []):
+        if s.get("track") == t["id"] and s["day"] >= today and s.get("status") != "built":
+            s["track"] = None
+    library.remove(lib, t)
+    library.save(lib)
+    plan.save(q)
+    text = "Убрал «%s» из библиотеки — больше выходить не будет." % t["title"]
+    if built:
+        text += " Клипы на %s уже собраны и выйдут по плану; убрать их — /clearday %s" % (
+            ", ".join(plan.day_label(dt.date.fromisoformat(s["day"])) for s in built), built[0]["day"])
+    say(it.chat, text)
+    return True
+
+
+# ------------------------------------------------------------- Instagram: проверка и повтор
+
+def drop_asset(item):
+    a = item.get("asset") or {}
+    if a.get("id"):
+        storage.drop(a["id"])
+        item.pop("asset", None)
+
+
+def _reschedule_ig(q, cfg, item, at):
+    """Ставит пост Instagram заново (видео — из Zernio или из хранилища)."""
+    key = plan._pk(item)
+    pc = plan.project_cfg(cfg, key)
+    aid, _ = ig_account(cfg, key)
+    if not aid:
+        return False
+    media = item.get("media_url")
+    if not media and item.get("asset"):
+        jdir = os.path.join(JOBS, "re-%s" % item["id"])
+        os.makedirs(jdir, exist_ok=True)
+        try:
+            media = publish.upload(storage.get(item["asset"], os.path.join(jdir, "clip.mp4")))
+            item["media_url"] = media
+        finally:
+            shutil.rmtree(jdir, ignore_errors=True)
+    if not media:
+        return False
+    try:
+        item["instagram_post"] = publish.schedule("instagram", media, plan.caption(item.get("hook"), pc, "instagram",
+                                                                                   item["id"]), at, pc,
+                                                  key="ig-%s-r%d-%s" % (item["id"], item.get("ig_tries", 0),
+                                                                        at.strftime("%H%M")), account_id=aid)
+    except publish.PublishError:
+        item.pop("media_url", None)             # в следующий раз загрузим ролик заново
+        raise
+    item["instagram_at"] = at.isoformat()
+    item["ig_via"] = "zernio"
+    return True
+
+
+def check_instagram(now=None):
+    """Проверяет, вышли ли посты Instagram; упавший ставит заново (один раз), и только если
+    повтор тоже не прошёл — пишет."""
+    if not publish.enabled():
+        return
+    cfg = settings()
+    q = plan.load()
+    now = now or utcnow()
+    changed = False
+    for item in q["items"]:
+        key = plan._pk(item)
+        if item.get("ig_pending"):                        # не встал в план при сборке
+            want = dt.datetime.fromisoformat(item["ig_pending"])
+            at = max(want, now + dt.timedelta(minutes=15))
+            if at.astimezone(plan.ig_tz(cfg)).date() != want.astimezone(plan.ig_tz(cfg)).date():
+                item.pop("ig_pending")
+                item["ig_failed"] = True
+                stat(q, item, "ig_fail")
+                changed = True
+                continue
+            item.pop("media_url", None)                  # ролик в Zernio мог устареть — загрузим заново
+            try:
+                if _reschedule_ig(q, cfg, item, at):
+                    item.pop("ig_pending")
+                    changed = True
+            except (publish.PublishError, storage.StorageError) as e:
+                log("! Instagram повтор: %s" % e)
+            continue
+        if not item.get("instagram_post") or item.get("ig_checked"):
+            continue
+        at = dt.datetime.fromisoformat(item["instagram_at"])
+        if not (now - dt.timedelta(days=2) < at <= now - dt.timedelta(minutes=15)):
+            continue
+        st = publish.status(item["instagram_post"])
+        if st == "published":
+            item["ig_checked"] = changed = True
+            stat(q, item, "ig_ok")
+        elif st == "deleted":                             # пост убрали из Zernio — не повторяем
+            item["ig_checked"] = changed = True
+        elif st in ("failed", "partial") or (at <= now - dt.timedelta(hours=3) and st):
+            changed = True
+            stuck = st not in ("failed", "partial")     # висит — повтор дал бы дубль
+            if not stuck and item.get("ig_tries", 0) < 1 and now - at < dt.timedelta(hours=6):
+                item["ig_tries"] = item.get("ig_tries", 0) + 1
+                item.pop("media_url", None)
+                try:
+                    if _reschedule_ig(q, cfg, item, now + dt.timedelta(minutes=10)):
+                        continue
+                except (publish.PublishError, storage.StorageError) as e:
+                    log("! Instagram повтор: %s" % e)
+            item["ig_checked"] = item["ig_failed"] = True
+            stat(q, item, "ig_fail")
+            why = ("завис в Zernio больше 3 часов (статус «%s»)" % st) if stuck else "не вышел и со второй попытки"
+            alert(q, "ig-fail-%s" % key, "⚠️ Instagram %s: пост «%s» %s. Обычно это значит, что Zernio потерял "
+                                         "доступ к аккаунту — открой zernio.com → Accounts и переподключи Instagram."
+                  % (pname(cfg, key), nice(item.get("hook")), why), every_hours=24, now=now)
+    if changed:
+        plan.save(q, now)
+
+
+def nice(hook):
+    h = " ".join((hook or "").split()).rstrip(" ,.")
+    return h[:1].upper() + h[1:]
+
+
+def stat(q, item, field):
+    day = item.get("tiktok_day") or (item.get("instagram_at") or "")[:10] or "?"
+    st = q.setdefault("stats", {}).setdefault(day, {}).setdefault(plan._pk(item), {})
+    st[field] = st.get(field, 0) + 1
+
+
+def accounts_check(now=None):
+    """Раз в час: подключён ли Instagram каждого аккаунта и есть ли треки. Пишет только при изменениях."""
+    cfg = settings()
+    if not autopilot(cfg):
+        return
+    q, lib = plan.load(), library.load()
+    now = now or utcnow()
+    try:
+        last = dt.datetime.fromisoformat(q.get("accounts_checked"))
+    except Exception:
+        last = None
+    if last and now - last < dt.timedelta(hours=1):
+        return
+    q["accounts_checked"] = now.isoformat()
+    for key, pc in plan.projects(cfg).items():
+        name = pc.get("name") or key
+        aid, state = ig_account(cfg, key)
+        if state == "missing":
+            alert(q, "ig-missing-%s" % key,
+                  "ℹ️ Instagram %s не подключён в Zernio — клипы этого аккаунта пока идут только в TikTok. "
+                  "Как подключишь (zernio.com → Accounts → Instagram, аккаунт должен быть профессиональным), "
+                  "бот подхватит его сам." % name, now=now)
+        elif state == "ok" and clear_alert(q, "ig-missing-%s" % key):
+            say(q.get("chat"), "✅ Instagram %s подключён — дальше клипы выходят туда сами." % name)
+        if state == "broken":
+            alert(q, "ig-broken-%s" % key,
+                  "⚠️ Instagram %s отвалился в Zernio: Instagram сбросил доступ (так бывает после смены пароля "
+                  "или проверки безопасности). Пока не переподключишь, посты Instagram не выходят — бот держит их "
+                  "и выложит, как только доступ вернётся. Напиши в чат Claude «переподключи инсту», "
+                  "он пришлёт ссылку." % name, every_hours=12, now=now)
+        elif state == "ok" and clear_alert(q, "ig-broken-%s" % key):
+            say(q.get("chat"), "✅ Instagram %s снова работает — отложенные посты выйдут сегодня." % name)
+        elif state == "nokey":
+            alert(q, "zernio-key", "⚠️ Нет ключа Zernio (секрет ZERNIO_API_KEY) — Instagram не выходит.", now=now)
+        if not library.active(lib, key):
+            alert(q, "lib-empty-%s" % key, "ℹ️ Для %s в библиотеке нет треков. Пришли хотя бы один (mp3, текст "
+                                           "припева в подписи) и выбери %s — дальше бот будет выкладывать каждый день "
+                                           "сам." % (name, name), every_hours=72, now=now)
+        else:
+            clear_alert(q, "lib-empty-%s" % key)
+    pend = library.pending(lib)
+    if pend:
+        alert(q, "pending", "❔ %d трек(а) ждут выбора аккаунта — нажми кнопку под треком, иначе они не выйдут."
+              % len(pend), every_hours=24, now=now)
+    else:
+        clear_alert(q, "pending")
+    plan.save(q, now)
+
+
+# ------------------------------------------------------------- вечер: TikTok + отчёт
+
+def remind(now=None):
+    """Вечером одно сообщение: видео для TikTok каждого аккаунта с готовыми подписями.
+    По воскресеньям — короткий отчёт за неделю. Нечего выкладывать — молчит."""
+    cfg = settings()
+    q = plan.load()
+    now = now or utcnow()
+    res = plan.due(q, cfg, now)
+    if res is None:
+        return
+    today, items = res
+    chat = q.get("chat")
+    ps = plan.projects(cfg)
+    multi = bool(cfg.get("projects")) and len(ps) > 1
+    todo, stale = [], []
+    for x in items:
+        if x.get("tiktok_day") and not x.get("tiktok_done"):
+            (todo if x["tiktok_day"] == today else stale).append(x)
+        elif plan.ig_via(x) == "telegram" and not x.get("ig_done"):
+            todo.append(x)
+    for x in stale:                                   # вчерашние не копим: они уже вышли в Instagram
+        x["tiktok_done"] = True
+        drop_asset(x) if (x.get("ig_checked") or not x.get("instagram_post")) else None
+    lines, videos = [], []
+    for key, pc in ps.items():
+        mine = [x for x in todo if plan._pk(x) == key or not multi]
+        tt = [x for x in mine if x.get("tiktok_day") == today and not x.get("tiktok_done")]
+        ig_manual = [x for x in mine if plan.ig_via(x) == "telegram" and not x.get("ig_done")]
+        name = pc.get("name") or key
+        if tt:
+            lines.append("▪️ %s — %d %s для TikTok" % (esc(name), len(tt), plural(len(tt), "видео", "видео", "видео")))
+        if ig_manual:
+            lines.append("▪️ %s — ещё %d для Instagram (сам он не принял)" % (esc(name), len(ig_manual)))
+        for x in tt:
+            videos.append((name, "TikTok", x, plan.caption(x.get("hook"), pc, "tiktok", x["id"])))
+        for x in ig_manual:
+            videos.append((name, "Instagram", x, plan.caption(x.get("hook"), pc, "instagram", x["id"])))
+    weekly = plan.today_local(cfg, now).weekday() == int(cfg.get("report_weekday", 6))
+    if chat and (videos or weekly):
+        parts = ["🌙 %s" % plan.day_label(dt.date.fromisoformat(today))]
+        if videos:
+            parts.append("\n".join(lines))
+            parts.append("Сохрани видео → TikTok «+» → вставь подпись (нажми на неё — скопируется) → «Опубликовать».")
+        if stale:
+            parts.append("(Ещё %d видео для TikTok за прошлые дни не дошли — бот не запускался. Их не присылаю, "
+                         "чтобы не копилось; в Instagram они вышли.)" % len(stale))
+        if weekly:
+            parts.append(week_report(q, cfg, now))
+        text = "\n\n".join(parts)
+        try:
+            tg("sendMessage", {"chat_id": chat, "text": text[:4000], "parse_mode": "HTML",
+                               "disable_web_page_preview": True})
+        except TgError as e:
+            log("! сводка: %s" % e)
+            say(chat, re.sub(r"</?(code|b)>", "", text)[:4000])
+        for name, net, x, cap_text in videos:
+            cap = "%s<code>%s</code>" % (("<b>%s · %s</b>\n" % (esc(name), net)) if multi else "", esc(cap_text))
+            if send_clip(chat, x, cap[:1024]):
+                if net == "TikTok":
+                    x["tiktok_done"] = True
+                    stat(q, x, "tt")
+                else:
+                    x["ig_done"] = True
+                if x.get("ig_checked") or not x.get("instagram_post") or x.get("ig_failed"):
+                    if not x.get("ig_pending"):
+                        drop_asset(x)
+    for x in todo:
+        if x.get("tiktok_day") == today:
+            x["tiktok_done"] = True
+        if plan.ig_via(x) == "telegram":
+            x["ig_done"] = True
+    q["reminded"] = today
+    q["reminded_at"] = now.isoformat()
+    plan.save(q, now)
+
+
+def send_clip(chat, x, cap):
+    """Видео клипа в чат: по file_id, а если его нет — из хранилища."""
+    if x.get("file_id"):
+        for method, field in (("sendVideo", "video"), ("sendDocument", "document")):
+            try:
+                tg(method, {"chat_id": chat, field: x["file_id"], "caption": cap, "parse_mode": "HTML"})
+                return True
+            except TgError as e:
+                log("! %s: %s" % (method, e))
+    if x.get("asset"):
+        jdir = os.path.join(JOBS, "send-%s" % x["id"])
+        os.makedirs(jdir, exist_ok=True)
+        try:
+            path = storage.get(x["asset"], os.path.join(jdir, "clip.mp4"))
+            msg = tg("sendVideo", {"chat_id": chat, "caption": cap, "parse_mode": "HTML", "supports_streaming": "true"},
+                     files={"video": path}, timeout=300)
+            x["file_id"] = sent_file_id(msg)
+            return True
+        except (TgError, storage.StorageError) as e:
+            log("! видео из хранилища: %s" % e)
+        finally:
+            shutil.rmtree(jdir, ignore_errors=True)
+    say(chat, "⚠️ Не смог прислать видео: %s" % re.sub(r"</?(code|b)>", "", cap))
+    return False
+
+
+def sweep(now=None):
+    """Раз в сутки: удаляет из хранилища ролики, которые уже не нужны."""
+    q = plan.load()
+    now = now or utcnow()
+    try:
+        last = dt.datetime.fromisoformat(q.get("swept"))
+    except Exception:
+        last = None
+    if last and now - last < dt.timedelta(hours=20):
+        return
+    keep = {(x.get("asset") or {}).get("id") for x in q["items"] if x.get("asset")}
+    try:
+        storage.sweep(keep, older_than_days=2)
+    except storage.StorageError as e:
+        log("! уборка: %s" % e)
+    q["swept"] = now.isoformat()
+    plan.save(q, now)
+
+
+def week_report(q, cfg, now):
+    lib = library.load()
+    today = plan.today_local(cfg, now)
+    days = [(today - dt.timedelta(days=i)).isoformat() for i in range(7)]
+    lines = ["📊 <b>Неделя</b>"]
+    for key, pc in plan.projects(cfg).items():
+        ok = fail = tt = 0
+        for d in days:
+            st = (q.get("stats", {}).get(d) or {}).get(key) or {}
+            ok += st.get("ig_ok", 0)
+            fail += st.get("ig_fail", 0)
+            tt += st.get("tt", 0)
+        ls = library.stats(lib, key)
+        aid, state = ig_account(cfg, key)
+        ig = ("Instagram %d ✅%s" % (ok, (" · не вышло %d" % fail) if fail else "")) if state in ("ok", "unknown") \
+            else ("Instagram ⚠️ нужно переподключить" if state == "broken" else "Instagram не подключён")
+        fresh = ("новинок в очереди %d" % ls["fresh"]) if ls["fresh"] else "новинок нет — крутятся по кругу"
+        lines.append("▪️ %s: %s · TikTok отправил %d\n   Библиотека: %d %s, %s" % (
+            esc(pc.get("name") or key), ig, tt, ls["total"], plural(ls["total"], "трек", "трека", "треков"), fresh))
+    lines.append("Новые треки присылай, когда будут, — встанут в очередь сами.")
+    return "\n".join(lines)
+
+
+def overview(cfg, now):
+    """/plan — что выйдет сегодня и завтра и что в очереди."""
+    q, lib = plan.load(), library.load()
+    today = plan.today_local(cfg, now)
+    out = ["🗓 Автопилот"]
+    for key, pc in plan.projects(cfg).items():
+        out.append("\n▪️ %s" % (pc.get("name") or key))
+        if not library.active(lib, key):
+            out.append("в библиотеке нет треков — пришли хотя бы один")
+            continue
+        for d, label in ((today, "сегодня"), (today + dt.timedelta(days=1), "завтра")):
+            s = get_slot(q, key, d.isoformat())
+            t = library.find(lib, s["track"]) if s and s.get("track") else None
+            if s and s.get("status") == "built":
+                out.append("• %s (%s): «%s» — собрано ✅" % (label, plan.day_label(d), t["title"] if t else "?"))
+            elif d > today:
+                b = plan.build_at(cfg, d)
+                out.append("• %s (%s): соберу %s в %s" % (label, plan.day_label(d),
+                                                       "сегодня" if b.date() == today else plan.day_label(b.date()),
+                                                       b.strftime("%H:%M")))
+            else:
+                out.append("• %s: клипов нет" % label)
+        fresh = library.fresh_queue(lib, key, planned_ids(q, key, today.isoformat()))
+        if fresh:
+            out.append("• Новинки в очереди: %s" % ", ".join("«%s»" % t["title"] for t in fresh[:8]))
+        ls = library.stats(lib, key)
+        aid, state = ig_account(cfg, key)
+        out.append("• Библиотека: %d %s · Instagram: %s · TikTok: видео вечером в %s" % (
+            ls["total"], plural(ls["total"], "трек", "трека", "треков"),
+            {"ok": "сам", "unknown": "сам", "missing": "не подключён", "off": "выключен",
+             "nokey": "нет ключа Zernio", "broken": "⚠️ нужно переподключить в Zernio"}.get(state, state), pc.get("tiktok_time") or cfg.get("tiktok_time")))
+    return "\n".join(out)
+
+
+def library_text(cfg):
+    lib = library.load()
+    out = ["📚 Библиотека"]
+    for key, pc in plan.projects(cfg).items():
+        ts = sorted(library.active(lib, key), key=lambda t: (t["uses"][-1] if t["uses"] else "", t.get("added") or ""))
+        out.append("\n▪️ %s — %d" % (pc.get("name") or key, len(ts)))
+        for t in ts[:40]:
+            n = len(t["uses"])
+            out.append("• «%s» — %s" % (t["title"], ("выходил %d %s, последний %s" % (
+                n, plural(n, "раз", "раза", "раз"), plan.day_label(dt.date.fromisoformat(t["uses"][-1])))) if n else "новинка"))
+    out.append("\nУбрать трек — ответь на сообщение с ним словом: отмена")
+    return "\n".join(out)
+
+
+def add_background(it):
+    f = it.file
+    size = f.get("file_size") or 0
+    if size > TG_DOWNLOAD_LIMIT:
+        say(it.chat, "Видео больше 20 МБ — бот не сможет его скачать. "
+                     "Отправь его как обычное видео (не файлом) или покороче.")
+        return
+    bgs = load_json(BG_PATH, [])
+    if any(b.get("file_unique_id") == f.get("file_unique_id") for b in bgs):
+        say(it.chat, "Этот фон уже есть (всего %d)." % len(bgs))
+        return
+    name = (f.get("file_name") or "bg.mp4").lower()
+    ext = os.path.splitext(name)[1] or ".mp4"
+    bgs.append({"file_id": f["file_id"], "file_unique_id": f.get("file_unique_id"),
+                "ext": ext, "added": it.date})
+    save_backgrounds(bgs)
+    say(it.chat, "Фон добавлен ✅ (всего %d)" % len(bgs))
+
+
+def command(it):
+    parts = it.text.split()
+    cmd = parts[0].split("@")[0].lower()
+    cfg = settings()
+    if cmd in ("/bg", "/фоны"):
+        say(it.chat, "Фонов: %d" % len(load_json(BG_PATH, [])))
+    elif cmd in ("/clearbg",):
+        save_backgrounds([])
+        say(it.chat, "Все фоны удалены. Пришли новые видео.")
+    elif cmd in ("/plan", "/план", "/week", "/неделя", "/status", "/статус", "/schedule"):
+        say(it.chat, overview(cfg, utcnow()) if autopilot(cfg) else plan.overview(plan.load(), cfg, utcnow()))
+    elif cmd in ("/library", "/библиотека", "/lib"):
+        say(it.chat, library_text(cfg)[:4000])
+    elif cmd in ("/clearday",) and len(parts) > 1:
+        q = plan.load()
+        hit = [x for x in q["items"] if x.get("tiktok_day") == parts[1] or (x.get("instagram_at") or "")[:10] == parts[1]]
+        n, notes = plan.cancel_items(q, hit, on_remove=drop_asset)
+        plan.save(q)
+        say(it.chat, "Убрал клипы на %s: %d. %s" % (parts[1], n, " ".join(notes)))
+    elif cmd in ("/clearplan",):
+        q = plan.load()
+        n, _ = plan.cancel_items(q, list(q["items"]), on_remove=drop_asset)
+        plan.save(q)
+        say(it.chat, "Расписание очищено (%d %s). Библиотека осталась — завтра автопилот соберёт новые клипы."
+            % (n, plural(n, "клип", "клипа", "клипов")))
+    else:
+        say(it.chat, HELP)
+
+
+# ------------------------------------------------------------- main loop
+
+def process(mode):
+    """mode='poll': обработать лёгкое, вернуть True при первом треке.
+    mode='run': обработать всё."""
+    try:
+        updates = tg("getUpdates", {"timeout": 0, "allowed_updates": ["message", "callback_query"]})
+    except TgError as e:
+        log("! Telegram недоступен: %s" % e)
+        return False
+    items = [Item(u) for u in updates]
+    log("обновлений: %d" % len(items))
+    now = time.time()
+    consumed = set()
+    cfg = stt = None
+    for i, it in enumerate(items):
+        if it.uid in consumed or it.kind == "skip":
+            confirm(it.uid)
+            continue
+        if not it.allowed():
+            if it.chat and it.kind != "pick":
+                say(it.chat, "Это личный бот.")
+            confirm(it.uid)
+            continue
+        if it.kind == "pick":
+            do_pick(it)
+            confirm(it.uid)
+            continue
+        if it.kind == "text" and it.reply_id:
+            if cfg is None:
+                cfg = settings()
+            key = project_alias(cfg, it.text)
+            if key:
+                do_reproject(it, key, cfg)
+                confirm(it.uid)
+                continue
+        if it.kind == "audio":
+            if cfg is None:
+                cfg = settings()
+            flag, only, cap_text = split_post_flag(it.caption)
+            now_flag, cap_text = split_now_flag(cap_text)
+            pkey, cap_text = split_project_word(cfg, cap_text)
+            count, phrase, lyrics = parse_caption(cap_text)
+            pair = None
+            if not lyrics.strip():
+                pair = nearby(items, i, "text", consumed)
+                if pair is None and phrase is None and now - it.date < DEFER_SEC:
+                    log("трек без текста — подождём следующего запуска")
+                    return False
+                if pair is not None:
+                    f2, o2, pair_text = split_post_flag(pair.text)
+                    flag, only = flag or f2, only or o2
+                    n2, pair_text = split_now_flag(pair_text)
+                    k2, pair_text = split_project_word(cfg, pair_text)
+                    pkey = pkey or k2
+                    now_flag = now_flag or n2
+                    c2, p2, lyrics = parse_caption(pair_text)
+                    count = max(count, c2)
+                    phrase = phrase or p2
+            if cfg is None:
+                cfg = settings()
+            if autopilot(cfg):
+                if pair is not None:
+                    consumed.add(pair.uid)
+                if not lyrics.strip() and phrase is None:
+                    say(it.chat, "К треку нет текста. Пришли трек ещё раз, а текст припева — в подписи. "
+                                 "Нужен клип без текста — напиши в подписи только таймкод, например 1:05.")
+                else:
+                    lib_track(it, lyrics, phrase, cfg, now_flag=now_flag, project=pkey)
+                confirm(it.uid)
+                continue
+            if mode == "poll":
+                return True
+            if pair is not None:
+                consumed.add(pair.uid)
+            if not lyrics.strip() and phrase is None:
+                say(it.chat, "К треку нет текста. Пришли трек ещё раз, а текст припева — в подписи. "
+                             "Нужен клип без текста — напиши в подписи только таймкод, например 1:05.")
+                confirm(it.uid)
+                continue
+            if stt is None:
+                stt = make_stt(cfg)
+            log("трек от %s, клипов: %d" % (it.user or it.user_id, count))
+            do_job(it, lyrics, count, cfg, stt, phrase, autopost=(only or []) if flag else None)
+            confirm(it.uid)
+        elif it.kind == "text":
+            if nearby(items, i, "audio", consumed) is not None:
+                continue            # это текст к треку — его заберёт трек
+            if now - it.date < DEFER_SEC:
+                return False        # вдруг трек ещё в пути
+            say(it.chat, "Это похоже на текст. Пришли трек (mp3), а текст припева — в подписи к нему. /help")
+            confirm(it.uid)
+        elif it.kind == "post":
+            do_post(it)
+            confirm(it.uid)
+        elif it.kind == "cancel":
+            do_cancel(it)
+            confirm(it.uid)
+        elif it.kind == "video":
+            add_background(it)
+            confirm(it.uid)
+        elif it.kind == "cmd":
+            command(it)
+            confirm(it.uid)
+        else:
+            confirm(it.uid)
+    return False
+
+
+def set_wake(now=None):
+    """Когда боту снова нужно проснуться: сборка, проверка Instagram, вечер.
+    Будильник в Cloudflare читает wake_at из queue.json и запускает бота вовремя."""
+    cfg = settings()
+    q, lib = plan.load(), library.load()
+    now = now or utcnow()
+    soon = now + dt.timedelta(minutes=10)
+    cands = [now + dt.timedelta(hours=6)]
+    if autopilot(cfg):
+        if build_queue(q, lib, cfg, now):
+            cands.append(now + dt.timedelta(minutes=2))
+        for x in q.get("slots", []):
+            if x.get("status") == "retry" and x.get("next_try"):
+                cands.append(dt.datetime.fromisoformat(x["next_try"]))
+        tomorrow = plan.today_local(cfg, now) + dt.timedelta(days=1)
+        if any(library.active(lib, k) and (get_slot(q, k, tomorrow.isoformat()) or {}).get("status") != "built"
+               for k in plan.projects(cfg)):
+            cands.append(plan.build_at(cfg, tomorrow))
+    today = plan.today_local(cfg, now)
+    cands.append(plan.remind_at(cfg, today + dt.timedelta(days=1 if q.get("reminded") == today.isoformat() else 0)))
+    for x in q["items"]:
+        if x.get("ig_pending"):
+            cands.append(soon)
+        elif x.get("instagram_post") and not x.get("ig_checked") and x.get("instagram_at"):
+            at = dt.datetime.fromisoformat(x["instagram_at"]) + dt.timedelta(minutes=20)
+            if at > now - dt.timedelta(hours=4):
+                cands.append(max(at, soon))
+    wake = min(cands).astimezone(dt.timezone.utc).replace(microsecond=0).isoformat()
+    if q.get("wake_at") != wake:
+        q["wake_at"] = wake
+        plan.save(q, now)
+
+
+def main(argv):
+    mode = argv[0] if argv else "run"
+    if not TOKEN:
+        log("TG_TOKEN не задан — добавь секрет в Settings → Secrets and variables → Actions")
+        return 0
+    started = time.time()
+    try:
+        has_jobs = process(mode)
+    except Exception:
+        traceback.print_exc()
+        has_jobs = False
+    if mode == "poll":
+        for step in (accounts_check, check_instagram, remind, sweep):
+            try:
+                step()
+            except Exception:
+                traceback.print_exc()
+        try:
+            if need_build(settings()):
+                has_jobs = True
+        except Exception:
+            traceback.print_exc()
+    else:
+        try:
+            build_due(started + 25 * 60)
+        except Exception:
+            traceback.print_exc()
+    try:
+        set_wake()
+    except Exception:
+        traceback.print_exc()
+    if mode == "poll":
+        out = os.environ.get("GITHUB_OUTPUT")
+        line = "jobs=%s\n" % ("true" if has_jobs else "false")
+        if out:
+            with open(out, "a") as f:
+                f.write(line)
+        log(line.strip())
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
