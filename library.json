@@ -1,26 +1,6 @@
 {
  "tracks": [
   {
-   "id": "t373014194",
-   "file_id": "CQACAgIAAxkBAAIFD2r97oQ15eFESJ4inTDlzhBtrH7fAAKNsQACFMrxSxDZHBg4EuVhPQQ",
-   "file_unique_id": null,
-   "file_name": "ScreenRecording_11-19-2026-01-14-04_1.mp3",
-   "file_size": 2235637,
-   "voice": false,
-   "lyrics": "0:43\nА ты горячая, желанная\nОпасная, прекрасная\nТебя от сердца отрываю\nТы боль моя, рай мой, ты — моя родная",
-   "phrase": null,
-   "title": "А ты горячая, желанная",
-   "msg_id": 1295,
-   "note_id": 1300,
-   "added": "2026-11-18T18:30:32.923666+00:00",
-   "project": "vsepodryat",
-   "status": "active",
-   "uses": [
-    "2026-11-20",
-    "2026-12-05"
-   ]
-  },
-  {
    "id": "t373014195",
    "file_id": "CQACAgIAAxkBAAIFEGr97oRrmfAzkw7Wg3dPLTT36yrfAAKWsQACFMrxS696O1sURyaRPQQ",
    "file_unique_id": null,
@@ -38,7 +18,12 @@
    "uses": [
     "2026-11-20",
     "2026-12-06"
-   ]
+   ],
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014196",
@@ -57,7 +42,12 @@
    "status": "active",
    "uses": [
     "2026-11-20"
-   ]
+   ],
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014197",
@@ -76,7 +66,12 @@
    "status": "active",
    "uses": [
     "2026-11-20"
-   ]
+   ],
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014198",
@@ -95,7 +90,12 @@
    "status": "active",
    "uses": [
     "2026-11-20"
-   ]
+   ],
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014202",
@@ -114,7 +114,12 @@
    "uses": [
     "2026-12-05"
    ],
-   "note_id": 1375
+   "note_id": 1375,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014203",
@@ -131,7 +136,12 @@
    "project": "vsepodryat",
    "status": "active",
    "uses": [],
-   "note_id": 1376
+   "note_id": 1376,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014204",
@@ -150,7 +160,12 @@
    "uses": [
     "2026-12-06"
    ],
-   "note_id": 1377
+   "note_id": 1377,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014205",
@@ -167,7 +182,12 @@
    "project": "vsepodryat",
    "status": "active",
    "uses": [],
-   "note_id": 1378
+   "note_id": 1378,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014206",
@@ -184,7 +204,12 @@
    "project": "vsepodryat",
    "status": "active",
    "uses": [],
-   "note_id": 1379
+   "note_id": 1379,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014207",
@@ -201,7 +226,12 @@
    "project": "vsepodryat",
    "status": "active",
    "uses": [],
-   "note_id": 1380
+   "note_id": 1380,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014208",
@@ -218,7 +248,12 @@
    "project": "wvlgari",
    "status": "active",
    "uses": [],
-   "note_id": 1381
+   "note_id": 1381,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014209",
@@ -235,7 +270,13 @@
    "project": "wvlgari",
    "status": "active",
    "uses": [],
-   "note_id": 1382
+   "note_id": 1382,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   }
- ]
+ ],
+ "posts": {}
 }
