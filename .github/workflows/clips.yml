@@ -2,7 +2,7 @@ name: clip-bot
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/10 * * * *"   # запасной таймер; точное время даёт будильник в Cloudflare
   workflow_dispatch:
 
 concurrency:
@@ -21,6 +21,7 @@ jobs:
       TG_ALLOWED: ${{ secrets.TG_ALLOWED }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
       HF_HOME: ${{ github.workspace }}/.models/hf
       TORCH_HOME: ${{ github.workspace }}/.models/torch
     steps:
@@ -61,12 +62,13 @@ jobs:
       - name: Save backgrounds and schedule
         if: always()
         run: |
-          if [ -n "$(git status --porcelain -- backgrounds.json queue.json)" ]; then
+          if [ -n "$(git status --porcelain -- backgrounds.json queue.json library.json)" ]; then
             git config user.name "clip-bot"
             git config user.email "clip-bot@users.noreply.github.com"
             git add backgrounds.json
             [ -f queue.json ] && git add queue.json
+            [ -f library.json ] && git add library.json
             git commit -q -m "update backgrounds and schedule"
             git pull -q --rebase || true
-            git push -q
+            git push -q || (sleep 5 && git pull -q --rebase && git push -q)
           fi
