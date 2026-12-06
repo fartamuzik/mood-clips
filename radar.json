@@ -2,38 +2,2375 @@
  "accounts": [
   {
    "net": "tiktok",
-   "user": "musik_vtg"
+   "user": "musik_vtg",
+   "added": "2026-12-06",
+   "fetched": "2026-12-06"
   },
   {
    "net": "tiktok",
-   "user": "voblago_music"
+   "user": "voblago_music",
+   "added": "2026-12-06",
+   "fetched": "2026-12-06"
   },
   {
    "net": "tiktok",
-   "user": "_meloman_ia"
+   "user": "_meloman_ia",
+   "added": "2026-12-06",
+   "fetched": "2026-12-06"
   },
   {
    "net": "tiktok",
-   "user": "yamia.music"
+   "user": "yamia.music",
+   "added": "2026-12-06",
+   "fetched": "2026-12-06"
   },
   {
    "net": "tiktok",
-   "user": "light.mus1c_"
+   "user": "light.mus1c_",
+   "added": "2026-12-06",
+   "fetched": "2026-12-06"
   },
   {
    "net": "tiktok",
-   "user": "muzykaua3"
+   "user": "muzykaua3",
+   "added": "2026-12-06",
+   "fetched": "2026-12-06"
   },
   {
    "net": "tiktok",
-   "user": "muza_top1"
+   "user": "muza_top1",
+   "added": "2026-12-06",
+   "fetched": "2026-12-06"
   },
   {
    "net": "tiktok",
-   "user": "tvoiamusica"
+   "user": "tvoiamusica",
+   "added": "2026-12-06",
+   "fetched": "2026-12-06"
   }
  ],
- "videos": {},
- "alerted": [],
- "seeded": true
+ "videos": {
+  "tiktok:musik_vtg:7715846298166889729": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2771
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7715846298166889729",
+   "sound_id": "7710996814186826497",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 2771,
+   "likes": 243,
+   "shares": 25,
+   "saves": 28,
+   "comments": 5,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7715846298166889729",
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+  },
+  "tiktok:musik_vtg:7715443458697186612": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1287
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7715443458697186612",
+   "sound_id": "7709526509412879105",
+   "sound": "оригинальный звук",
+   "song": "Морозы",
+   "artists": "3-ий Январь & IL'GIZ",
+   "views": 1287,
+   "likes": 145,
+   "shares": 2,
+   "saves": 9,
+   "comments": 1,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7715443458697186612",
+   "sound_url": "https://www.tiktok.com/music/x-7709526509412879105"
+  },
+  "tiktok:musik_vtg:7715039801698782516": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1417
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7715039801698782516",
+   "sound_id": "7712104485108386561",
+   "sound": "оригинальный звук",
+   "song": "Я тебя жду",
+   "artists": "VUDOO & GUBANOVA",
+   "views": 1417,
+   "likes": 170,
+   "shares": 3,
+   "saves": 19,
+   "comments": 2,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7715039801698782516",
+   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561"
+  },
+  "tiktok:musik_vtg:7715008663227829505": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2523
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7715008663227829505",
+   "sound_id": "7715008194598243079",
+   "sound": "оригинальный звук",
+   "song": "Холостячка",
+   "artists": "AmiLka",
+   "views": 2523,
+   "likes": 314,
+   "shares": 9,
+   "saves": 47,
+   "comments": 5,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7715008663227829505",
+   "sound_url": "https://www.tiktok.com/music/x-7715008194598243079"
+  },
+  "tiktok:musik_vtg:7714761934377061633": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 7114
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7714761934377061633",
+   "sound_id": "7708433583821081362",
+   "sound": "оригинальный звук",
+   "song": "Кареглазая воровка",
+   "artists": "VORSKIY",
+   "views": 7114,
+   "likes": 554,
+   "shares": 21,
+   "saves": 57,
+   "comments": 24,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7714761934377061633",
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+  },
+  "tiktok:musik_vtg:7714377477698751750": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1445
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7714377477698751750",
+   "sound_id": "7712104485108386561",
+   "sound": "оригинальный звук",
+   "song": "Я тебя жду",
+   "artists": "VUDOO & GUBANOVA",
+   "views": 1445,
+   "likes": 182,
+   "shares": 5,
+   "saves": 26,
+   "comments": 5,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7714377477698751750",
+   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561"
+  },
+  "tiktok:musik_vtg:7714336438338293044": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2997
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7714336438338293044",
+   "sound_id": "7690951970654604052",
+   "sound": "Atello X атаманка",
+   "song": "Атаманка",
+   "artists": "Atello X",
+   "views": 2997,
+   "likes": 291,
+   "shares": 7,
+   "saves": 41,
+   "comments": 6,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7714336438338293044",
+   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052"
+  },
+  "tiktok:musik_vtg:7714311295411195142": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 3470
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7714311295411195142",
+   "sound_id": "7706915265070107425",
+   "sound": "оригинальный звук",
+   "song": "Зимушка",
+   "artists": "MAX DUSHEVNIY",
+   "views": 3470,
+   "likes": 336,
+   "shares": 14,
+   "saves": 35,
+   "comments": 2,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7714311295411195142",
+   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425"
+  },
+  "tiktok:musik_vtg:7714277062382488838": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 6526
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7714277062382488838",
+   "sound_id": "7708458263851485973",
+   "sound": "оригинальный звук",
+   "song": "Холостячка",
+   "artists": "AmiLka",
+   "views": 6526,
+   "likes": 440,
+   "shares": 52,
+   "saves": 81,
+   "comments": 11,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7714277062382488838",
+   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973"
+  },
+  "tiktok:musik_vtg:7714244098747649332": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1508
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7714244098747649332",
+   "sound_id": "7711417271016508178",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 1508,
+   "likes": 129,
+   "shares": 5,
+   "saves": 21,
+   "comments": 4,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7714244098747649332",
+   "sound_url": "https://www.tiktok.com/music/x-7711417271016508178"
+  },
+  "tiktok:musik_vtg:7713959556174318849": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1050
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7713959556174318849",
+   "sound_id": "7712104485108386561",
+   "sound": "оригинальный звук",
+   "song": "Я тебя жду",
+   "artists": "VUDOO & GUBANOVA",
+   "views": 1050,
+   "likes": 152,
+   "shares": 4,
+   "saves": 12,
+   "comments": 1,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7713959556174318849",
+   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561"
+  },
+  "tiktok:musik_vtg:7713928374934195462": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 5131
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7713928374934195462",
+   "sound_id": "7708433583821081362",
+   "sound": "оригинальный звук",
+   "song": "Кареглазая воровка",
+   "artists": "VORSKIY",
+   "views": 5131,
+   "likes": 370,
+   "shares": 10,
+   "saves": 44,
+   "comments": 8,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7713928374934195462",
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+  },
+  "tiktok:musik_vtg:7713589512986774785": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 3258
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7713589512986774785",
+   "sound_id": "7706915265070107425",
+   "sound": "оригинальный звук",
+   "song": "Зимушка",
+   "artists": "MAX DUSHEVNIY",
+   "views": 3258,
+   "likes": 361,
+   "shares": 14,
+   "saves": 43,
+   "comments": 2,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7713589512986774785",
+   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425"
+  },
+  "tiktok:musik_vtg:7713561140965559553": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 8348
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7713561140965559553",
+   "sound_id": "7708458263851485973",
+   "sound": "оригинальный звук",
+   "song": "Холостячка",
+   "artists": "AmiLka",
+   "views": 8348,
+   "likes": 768,
+   "shares": 67,
+   "saves": 136,
+   "comments": 18,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7713561140965559553",
+   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973"
+  },
+  "tiktok:musik_vtg:7713194313118747905": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 5346
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7713194313118747905",
+   "sound_id": "7708433583821081362",
+   "sound": "оригинальный звук",
+   "song": "Кареглазая воровка",
+   "artists": "VORSKIY",
+   "views": 5346,
+   "likes": 412,
+   "shares": 13,
+   "saves": 46,
+   "comments": 7,
+   "created": "2026-11-28",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7713194313118747905",
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+  },
+  "tiktok:musik_vtg:7712901814257011969": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 25534
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712901814257011969",
+   "sound_id": "7706915265070107425",
+   "sound": "оригинальный звук",
+   "song": "Зимушка",
+   "artists": "MAX DUSHEVNIY",
+   "views": 25534,
+   "likes": 2237,
+   "shares": 151,
+   "saves": 379,
+   "comments": 15,
+   "created": "2026-11-27",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712901814257011969",
+   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425"
+  },
+  "tiktok:musik_vtg:7712881325681691905": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1255
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712881325681691905",
+   "sound_id": "7705096034086685448",
+   "sound": "оригинальный звук",
+   "song": "Королева",
+   "artists": "Shamo",
+   "views": 1255,
+   "likes": 193,
+   "shares": 10,
+   "saves": 35,
+   "comments": 7,
+   "created": "2026-11-27",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712881325681691905",
+   "sound_url": "https://www.tiktok.com/music/x-7705096034086685448"
+  },
+  "tiktok:musik_vtg:7712823090689903924": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 5845
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712823090689903924",
+   "sound_id": "7707017045875198728",
+   "sound": "оригинальный звук",
+   "song": "Не звони",
+   "artists": "UVAR",
+   "views": 5845,
+   "likes": 799,
+   "shares": 19,
+   "saves": 61,
+   "comments": 8,
+   "created": "2026-11-27",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712823090689903924",
+   "sound_url": "https://www.tiktok.com/music/x-7707017045875198728"
+  },
+  "tiktok:musik_vtg:7712527383617719553": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2983
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712527383617719553",
+   "sound_id": "7710689035970153247",
+   "sound": "оригинальный звук",
+   "song": "Эндорфиновая",
+   "artists": "AxSense & killamonjaro",
+   "views": 2983,
+   "likes": 628,
+   "shares": 26,
+   "saves": 115,
+   "comments": 4,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712527383617719553",
+   "sound_url": "https://www.tiktok.com/music/x-7710689035970153247"
+  },
+  "tiktok:musik_vtg:7712490155235396870": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1480
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712490155235396870",
+   "sound_id": "7706915265070107425",
+   "sound": "оригинальный звук",
+   "song": "Зимушка",
+   "artists": "MAX DUSHEVNIY",
+   "views": 1480,
+   "likes": 235,
+   "shares": 8,
+   "saves": 18,
+   "comments": 1,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712490155235396870",
+   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425"
+  },
+  "tiktok:musik_vtg:7712455510154398982": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 3145
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712455510154398982",
+   "sound_id": "7707754230873950997",
+   "sound": "оригинальный звук",
+   "song": "На тебя тянет",
+   "artists": "Леша СМИ & Zhelik",
+   "views": 3145,
+   "likes": 491,
+   "shares": 17,
+   "saves": 41,
+   "comments": 1,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712455510154398982",
+   "sound_url": "https://www.tiktok.com/music/x-7707754230873950997"
+  },
+  "tiktok:musik_vtg:7712400056556506386": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 12600
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712400056556506386",
+   "sound_id": "7708433583821081362",
+   "sound": "оригинальный звук",
+   "song": "Кареглазая воровка",
+   "artists": "VORSKIY",
+   "views": 12600,
+   "likes": 1035,
+   "shares": 52,
+   "saves": 142,
+   "comments": 38,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712400056556506386",
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+  },
+  "tiktok:musik_vtg:7712369789133540614": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2634
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712369789133540614",
+   "sound_id": "7708458263851485973",
+   "sound": "оригинальный звук",
+   "song": "Холостячка",
+   "artists": "AmiLka",
+   "views": 2634,
+   "likes": 279,
+   "shares": 23,
+   "saves": 32,
+   "comments": 5,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712369789133540614",
+   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973"
+  },
+  "tiktok:musik_vtg:7712036909836487942": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 45300
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7712036909836487942",
+   "sound_id": "7708433583821081362",
+   "sound": "оригинальный звук",
+   "song": "Кареглазая воровка",
+   "artists": "VORSKIY",
+   "views": 45300,
+   "likes": 2919,
+   "shares": 321,
+   "saves": 664,
+   "comments": 59,
+   "created": "2026-11-25",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7712036909836487942",
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+  },
+  "tiktok:musik_vtg:7711747222001503540": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1395
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7711747222001503540",
+   "sound_id": "7702766384895331073",
+   "sound": "NoНейма_Anakira_Bartiz_Имба",
+   "song": "А её демоны имба 2.0",
+   "artists": "NoНейма, Anakira & BartiZ",
+   "views": 1395,
+   "likes": 182,
+   "shares": 1,
+   "saves": 11,
+   "comments": 2,
+   "created": "2026-11-24",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7711747222001503540",
+   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073"
+  },
+  "tiktok:musik_vtg:7711682276316269876": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2206
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7711682276316269876",
+   "sound_id": "7703926423481109268",
+   "sound": "оригинальный звук",
+   "song": "Бог будет с нами",
+   "artists": "Тот Миг",
+   "views": 2206,
+   "likes": 197,
+   "shares": 6,
+   "saves": 13,
+   "comments": 3,
+   "created": "2026-11-24",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7711682276316269876",
+   "sound_url": "https://www.tiktok.com/music/x-7703926423481109268"
+  },
+  "tiktok:musik_vtg:7711650286061767937": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2033
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7711650286061767937",
+   "sound_id": "7708458263851485973",
+   "sound": "оригинальный звук",
+   "song": "Холостячка",
+   "artists": "AmiLka",
+   "views": 2033,
+   "likes": 207,
+   "shares": 4,
+   "saves": 24,
+   "comments": 6,
+   "created": "2026-11-24",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7711650286061767937",
+   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973"
+  },
+  "tiktok:musik_vtg:7711412779609099526": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 4360
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7711412779609099526",
+   "sound_id": "7706211130587564821",
+   "sound": "Кареглазая воровка VORSKIY 20.11",
+   "song": "Кареглазая воровка",
+   "artists": "VORSKIY",
+   "views": 4360,
+   "likes": 452,
+   "shares": 21,
+   "saves": 35,
+   "comments": 6,
+   "created": "2026-11-23",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7711412779609099526",
+   "sound_url": "https://www.tiktok.com/music/x-7706211130587564821"
+  },
+  "tiktok:musik_vtg:7711392917704690996": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1003
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7711392917704690996",
+   "sound_id": "7709528010418309896",
+   "sound": "оригинальный звук",
+   "song": "Я дождусь",
+   "artists": "Yamia",
+   "views": 1003,
+   "likes": 113,
+   "shares": 0,
+   "saves": 12,
+   "comments": 1,
+   "created": "2026-11-23",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7711392917704690996",
+   "sound_url": "https://www.tiktok.com/music/x-7709528010418309896"
+  },
+  "tiktok:musik_vtg:7711018108697251078": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 6311
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7711018108697251078",
+   "sound_id": "7708433583821081362",
+   "sound": "оригинальный звук",
+   "song": "Кареглазая воровка",
+   "artists": "VORSKIY",
+   "views": 6311,
+   "likes": 555,
+   "shares": 32,
+   "saves": 54,
+   "comments": 17,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7711018108697251078",
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+  },
+  "tiktok:musik_vtg:7710984633395006726": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 7948
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7710984633395006726",
+   "sound_id": "7709880663298935559",
+   "sound": "Goshin я у судьбы ее украл",
+   "song": "",
+   "artists": "",
+   "views": 7948,
+   "likes": 880,
+   "shares": 103,
+   "saves": 198,
+   "comments": 15,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7710984633395006726",
+   "sound_url": "https://www.tiktok.com/music/x-7709880663298935559"
+  },
+  "tiktok:_meloman_ia:7715857732066086162": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1145
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7715857732066086162",
+   "sound_id": "7715857801314863880",
+   "sound": "",
+   "song": "",
+   "artists": "",
+   "views": 1145,
+   "likes": 80,
+   "shares": 3,
+   "saves": 10,
+   "comments": 2,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7715857732066086162",
+   "sound_url": "https://www.tiktok.com/music/x-7715857801314863880"
+  },
+  "tiktok:_meloman_ia:7715840698691374343": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 11200
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7715840698691374343",
+   "sound_id": "7688086642557799188",
+   "sound": "оригинальный звук",
+   "song": "Встречи (feat. Анна Воробей)",
+   "artists": "Vladimir Zakharov",
+   "views": 11200,
+   "likes": 657,
+   "shares": 28,
+   "saves": 110,
+   "comments": 5,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7715840698691374343",
+   "sound_url": "https://www.tiktok.com/music/x-7688086642557799188"
+  },
+  "tiktok:_meloman_ia:7715832723398479112": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 5963
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7715832723398479112",
+   "sound_id": "7710359605473250056",
+   "sound": "оригинальный звук",
+   "song": "Разбитая любовь",
+   "artists": "Yulianna Karaulova",
+   "views": 5963,
+   "likes": 539,
+   "shares": 18,
+   "saves": 100,
+   "comments": 2,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7715832723398479112",
+   "sound_url": "https://www.tiktok.com/music/x-7710359605473250056"
+  },
+  "tiktok:_meloman_ia:7715700889222237448": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 5367
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7715700889222237448",
+   "sound_id": "7715700969082325761",
+   "sound": "",
+   "song": "",
+   "artists": "",
+   "views": 5367,
+   "likes": 242,
+   "shares": 7,
+   "saves": 28,
+   "comments": 1,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7715700889222237448",
+   "sound_url": "https://www.tiktok.com/music/x-7715700969082325761"
+  },
+  "tiktok:_meloman_ia:7715481608052329735": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 33200
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7715481608052329735",
+   "sound_id": "7590403265183992587",
+   "sound": "оригинальный звук",
+   "song": "Подари мне дед мороз",
+   "artists": "Anan Music",
+   "views": 33200,
+   "likes": 1788,
+   "shares": 122,
+   "saves": 248,
+   "comments": 8,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7715481608052329735",
+   "sound_url": "https://www.tiktok.com/music/x-7590403265183992587"
+  },
+  "tiktok:_meloman_ia:7715032225615482119": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 5490
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7715032225615482119",
+   "sound_id": "7715032280325983028",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 5490,
+   "likes": 370,
+   "shares": 13,
+   "saves": 73,
+   "comments": 3,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7715032225615482119",
+   "sound_url": "https://www.tiktok.com/music/x-7715032280325983028"
+  },
+  "tiktok:_meloman_ia:7714984626950835474": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 10900
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714984626950835474",
+   "sound_id": "7474839179643947782",
+   "sound": "АБЗАЛОВ САЛАВАТ",
+   "song": "Батарейка",
+   "artists": "Minaji",
+   "views": 10900,
+   "likes": 648,
+   "shares": 22,
+   "saves": 124,
+   "comments": 1,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714984626950835474",
+   "sound_url": "https://www.tiktok.com/music/x-7474839179643947782"
+  },
+  "tiktok:_meloman_ia:7714979054729940232": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 184600
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714979054729940232",
+   "sound_id": "7590403265183992587",
+   "sound": "оригинальный звук",
+   "song": "Подари мне дед мороз",
+   "artists": "Anan Music",
+   "views": 184600,
+   "likes": 9577,
+   "shares": 746,
+   "saves": 1675,
+   "comments": 35,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714979054729940232",
+   "sound_url": "https://www.tiktok.com/music/x-7590403265183992587"
+  },
+  "tiktok:_meloman_ia:7714716955139149063": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 26300
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714716955139149063",
+   "sound_id": "7693139116565334790",
+   "sound": "оригинальный звук",
+   "song": "С козырей зашел",
+   "artists": "Инна Вальтер",
+   "views": 26300,
+   "likes": 1695,
+   "shares": 101,
+   "saves": 349,
+   "comments": 10,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714716955139149063",
+   "sound_url": "https://www.tiktok.com/music/x-7693139116565334790"
+  },
+  "tiktok:_meloman_ia:7714685492834454802": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1041
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714685492834454802",
+   "sound_id": "7712107777335101441",
+   "sound": "Happy End",
+   "song": "Happy End",
+   "artists": "Nebezao & Ивва",
+   "views": 1041,
+   "likes": 72,
+   "shares": 0,
+   "saves": 8,
+   "comments": 1,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714685492834454802",
+   "sound_url": "https://www.tiktok.com/music/x-7712107777335101441"
+  },
+  "tiktok:_meloman_ia:7714603407629143314": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 6823
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714603407629143314",
+   "sound_id": "7658987191401597727",
+   "sound": "оригинальный звук",
+   "song": "Капитан",
+   "artists": "Tatiana Ovsienko",
+   "views": 6823,
+   "likes": 263,
+   "shares": 5,
+   "saves": 33,
+   "comments": 2,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714603407629143314",
+   "sound_url": "https://www.tiktok.com/music/x-7658987191401597727"
+  },
+  "tiktok:_meloman_ia:7714462634623487240": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 25100
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714462634623487240",
+   "sound_id": "7714401872127347463",
+   "sound": "оригинальный звук",
+   "song": "Сиреневый Рай",
+   "artists": "Natasha Koroleva",
+   "views": 25100,
+   "likes": 838,
+   "shares": 46,
+   "saves": 168,
+   "comments": 6,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714462634623487240",
+   "sound_url": "https://www.tiktok.com/music/x-7714401872127347463"
+  },
+  "tiktok:_meloman_ia:7714274779296959752": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 17098
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714274779296959752",
+   "sound_id": "7714274854064655122",
+   "sound": "оригинальный звук",
+   "song": "Пить с ней вино",
+   "artists": "Zheka",
+   "views": 17098,
+   "likes": 1208,
+   "shares": 90,
+   "saves": 132,
+   "comments": 7,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714274779296959752",
+   "sound_url": "https://www.tiktok.com/music/x-7714274854064655122"
+  },
+  "tiktok:_meloman_ia:7714221778607852807": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 28600
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714221778607852807",
+   "sound_id": "7046426829524093697",
+   "sound": "оригинальный звук",
+   "song": "Ponyala, chto ya propala (Поняла, что я пропала)",
+   "artists": "Assia akhat & 69 (Ассия Ахат & 69)",
+   "views": 28600,
+   "likes": 1164,
+   "shares": 53,
+   "saves": 247,
+   "comments": 9,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714221778607852807",
+   "sound_url": "https://www.tiktok.com/music/x-7046426829524093697"
+  },
+  "tiktok:_meloman_ia:7714204302679592210": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 18500
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714204302679592210",
+   "sound_id": "7704620635217005319",
+   "sound": "оригинальный звук",
+   "song": "Первый снег",
+   "artists": "5sta Family",
+   "views": 18500,
+   "likes": 1511,
+   "shares": 128,
+   "saves": 234,
+   "comments": 6,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714204302679592210",
+   "sound_url": "https://www.tiktok.com/music/x-7704620635217005319"
+  },
+  "tiktok:_meloman_ia:7714199166116826375": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 20600
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7714199166116826375",
+   "sound_id": "7575481761087081227",
+   "sound": "оригинальный звук",
+   "song": "Ну как ты там живёшь",
+   "artists": "T1One & DEGTEV",
+   "views": 20600,
+   "likes": 1699,
+   "shares": 78,
+   "saves": 453,
+   "comments": 6,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7714199166116826375",
+   "sound_url": "https://www.tiktok.com/music/x-7575481761087081227"
+  },
+  "tiktok:_meloman_ia:7713944117637664007": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 9105
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713944117637664007",
+   "sound_id": "7702138108450048789",
+   "sound": "оригинальный звук",
+   "song": "Мы с тобой одной крови",
+   "artists": "Denis Maydanov",
+   "views": 9105,
+   "likes": 997,
+   "shares": 45,
+   "saves": 167,
+   "comments": 4,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713944117637664007",
+   "sound_url": "https://www.tiktok.com/music/x-7702138108450048789"
+  },
+  "tiktok:_meloman_ia:7713856193923403026": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1787
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713856193923403026",
+   "sound_id": "7713856257460194054",
+   "sound": "оригинальный звук",
+   "song": "Карамель",
+   "artists": "Te100steron",
+   "views": 1787,
+   "likes": 124,
+   "shares": 2,
+   "saves": 14,
+   "comments": 2,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713856193923403026",
+   "sound_url": "https://www.tiktok.com/music/x-7713856257460194054"
+  },
+  "tiktok:_meloman_ia:7713610875633945862": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 36400
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713610875633945862",
+   "sound_id": "7713610924926274356",
+   "sound": "оригинальный звук",
+   "song": "Люблю и ненавижу",
+   "artists": "Maksim Aprel & Маракеш",
+   "views": 36400,
+   "likes": 3096,
+   "shares": 417,
+   "saves": 802,
+   "comments": 14,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713610875633945862",
+   "sound_url": "https://www.tiktok.com/music/x-7713610924926274356"
+  },
+  "tiktok:_meloman_ia:7713562348975410440": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 11100
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713562348975410440",
+   "sound_id": "7707110550400157697",
+   "sound": "Все сначала",
+   "song": "Все сначала",
+   "artists": "Тера",
+   "views": 11100,
+   "likes": 1063,
+   "shares": 36,
+   "saves": 339,
+   "comments": 3,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713562348975410440",
+   "sound_url": "https://www.tiktok.com/music/x-7707110550400157697"
+  },
+  "tiktok:_meloman_ia:7713537062187699457": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 14900
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713537062187699457",
+   "sound_id": "7706646282663660294",
+   "sound": "оригинальный звук",
+   "song": "Метель",
+   "artists": "Irina Krug",
+   "views": 14900,
+   "likes": 894,
+   "shares": 30,
+   "saves": 146,
+   "comments": 2,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713537062187699457",
+   "sound_url": "https://www.tiktok.com/music/x-7706646282663660294"
+  },
+  "tiktok:_meloman_ia:7713489171582602497": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1103
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713489171582602497",
+   "sound_id": "7713489220962175745",
+   "sound": "оригинальный звук",
+   "song": "Чародейка",
+   "artists": "Elbrus Dzhanmirzoev",
+   "views": 1103,
+   "likes": 91,
+   "shares": 0,
+   "saves": 14,
+   "comments": 2,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713489171582602497",
+   "sound_url": "https://www.tiktok.com/music/x-7713489220962175745"
+  },
+  "tiktok:_meloman_ia:7713483427105852680": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 10700
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713483427105852680",
+   "sound_id": "7681155586586643201",
+   "sound": "оригинальный звук",
+   "song": "Я люблю тебя до Луны",
+   "artists": "Irina Dubtsova",
+   "views": 10700,
+   "likes": 786,
+   "shares": 39,
+   "saves": 97,
+   "comments": 4,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713483427105852680",
+   "sound_url": "https://www.tiktok.com/music/x-7681155586586643201"
+  },
+  "tiktok:_meloman_ia:7713464973749488903": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2224
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713464973749488903",
+   "sound_id": "7711149563553270561",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 2224,
+   "likes": 166,
+   "shares": 2,
+   "saves": 30,
+   "comments": 1,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713464973749488903",
+   "sound_url": "https://www.tiktok.com/music/x-7711149563553270561"
+  },
+  "tiktok:_meloman_ia:7713191993660443911": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 14400
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713191993660443911",
+   "sound_id": "7707987465236499218",
+   "sound": "оригинальный звук",
+   "song": "Чечёточка",
+   "artists": "Butyrka",
+   "views": 14400,
+   "likes": 1258,
+   "shares": 99,
+   "saves": 184,
+   "comments": 1,
+   "created": "2026-11-28",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713191993660443911",
+   "sound_url": "https://www.tiktok.com/music/x-7707987465236499218"
+  },
+  "tiktok:_meloman_ia:7713187414772043014": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 8513
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7713187414772043014",
+   "sound_id": "7704620635217005319",
+   "sound": "оригинальный звук",
+   "song": "Первый снег",
+   "artists": "5sta Family",
+   "views": 8513,
+   "likes": 765,
+   "shares": 46,
+   "saves": 123,
+   "comments": 1,
+   "created": "2026-11-28",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7713187414772043014",
+   "sound_url": "https://www.tiktok.com/music/x-7704620635217005319"
+  },
+  "tiktok:_meloman_ia:7712879397715365127": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1361
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7712879397715365127",
+   "sound_id": "7709873966422166292",
+   "sound": "оригинальный звук",
+   "song": "Глаза Глазки 2.0",
+   "artists": "Mishanya Turi-Ruri & Стёпа Рудницкий",
+   "views": 1361,
+   "likes": 123,
+   "shares": 2,
+   "saves": 31,
+   "comments": 0,
+   "created": "2026-11-27",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7712879397715365127",
+   "sound_url": "https://www.tiktok.com/music/x-7709873966422166292"
+  },
+  "tiktok:_meloman_ia:7712550129261169927": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 41600
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7712550129261169927",
+   "sound_id": "7699867561953495828",
+   "sound": "оригинальный звук",
+   "song": "Сон",
+   "artists": "MakSim",
+   "views": 41600,
+   "likes": 2354,
+   "shares": 165,
+   "saves": 510,
+   "comments": 20,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7712550129261169927",
+   "sound_url": "https://www.tiktok.com/music/x-7699867561953495828"
+  },
+  "tiktok:_meloman_ia:7712430326735310088": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2524
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7712430326735310088",
+   "sound_id": "7712430374311201556",
+   "sound": "оригинальный звук",
+   "song": "Зелёные-зелёные",
+   "artists": "Лисицын",
+   "views": 2524,
+   "likes": 243,
+   "shares": 13,
+   "saves": 33,
+   "comments": 2,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7712430326735310088",
+   "sound_url": "https://www.tiktok.com/music/x-7712430374311201556"
+  },
+  "tiktok:_meloman_ia:7712109293079760135": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 38800
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7712109293079760135",
+   "sound_id": "7679743660900649749",
+   "sound": "оригинальный звук",
+   "song": "Золушка",
+   "artists": "Patsanka",
+   "views": 38800,
+   "likes": 3259,
+   "shares": 247,
+   "saves": 502,
+   "comments": 13,
+   "created": "2026-11-25",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7712109293079760135",
+   "sound_url": "https://www.tiktok.com/music/x-7679743660900649749"
+  },
+  "tiktok:_meloman_ia:7712078862326238471": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 53500
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7712078862326238471",
+   "sound_id": "7443881545802140471",
+   "sound": "оригинальный звук",
+   "song": "Целовала",
+   "artists": "Bakhtin",
+   "views": 53500,
+   "likes": 4864,
+   "shares": 365,
+   "saves": 978,
+   "comments": 14,
+   "created": "2026-11-25",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7712078862326238471",
+   "sound_url": "https://www.tiktok.com/music/x-7443881545802140471"
+  },
+  "tiktok:_meloman_ia:7712026389356072200": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 9010
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7712026389356072200",
+   "sound_id": "7591819333611784981",
+   "sound": "оригинальный звук - Pikachu61",
+   "song": "Туман",
+   "artists": "Роман Сон",
+   "views": 9010,
+   "likes": 503,
+   "shares": 23,
+   "saves": 81,
+   "comments": 4,
+   "created": "2026-11-25",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7712026389356072200",
+   "sound_url": "https://www.tiktok.com/music/x-7591819333611784981"
+  },
+  "tiktok:_meloman_ia:7711816163205876999": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 7880
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711816163205876999",
+   "sound_id": "7711816241837771541",
+   "sound": "оригинальный звук",
+   "song": "Когда не нужно лишних слов",
+   "artists": "Zheka",
+   "views": 7880,
+   "likes": 624,
+   "shares": 33,
+   "saves": 89,
+   "comments": 2,
+   "created": "2026-11-24",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711816163205876999",
+   "sound_url": "https://www.tiktok.com/music/x-7711816241837771541"
+  },
+  "tiktok:_meloman_ia:7711655592057769224": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 133200
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711655592057769224",
+   "sound_id": "7046426829524093697",
+   "sound": "оригинальный звук",
+   "song": "Ponyala, chto ya propala (Поняла, что я пропала)",
+   "artists": "Assia akhat & 69 (Ассия Ахат & 69)",
+   "views": 133200,
+   "likes": 7085,
+   "shares": 595,
+   "saves": 2665,
+   "comments": 55,
+   "created": "2026-11-24",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711655592057769224",
+   "sound_url": "https://www.tiktok.com/music/x-7046426829524093697"
+  },
+  "tiktok:_meloman_ia:7711639238248369416": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 18200
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711639238248369416",
+   "sound_id": "7598817789022161682",
+   "sound": "оригинальный звук",
+   "song": "Мало",
+   "artists": "Oksana Pochepa",
+   "views": 18200,
+   "likes": 1042,
+   "shares": 87,
+   "saves": 186,
+   "comments": 15,
+   "created": "2026-11-24",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711639238248369416",
+   "sound_url": "https://www.tiktok.com/music/x-7598817789022161682"
+  },
+  "tiktok:_meloman_ia:7711329972295683335": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 3364
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711329972295683335",
+   "sound_id": "7711330049073875720",
+   "sound": "оригинальный звук",
+   "song": "Первый снег",
+   "artists": "Mari Sa",
+   "views": 3364,
+   "likes": 243,
+   "shares": 3,
+   "saves": 47,
+   "comments": 1,
+   "created": "2026-11-23",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711329972295683335",
+   "sound_url": "https://www.tiktok.com/music/x-7711330049073875720"
+  },
+  "tiktok:_meloman_ia:7711308417582779666": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 10200
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711308417582779666",
+   "sound_id": "7710359605473250056",
+   "sound": "оригинальный звук",
+   "song": "Разбитая любовь",
+   "artists": "Yulianna Karaulova",
+   "views": 10200,
+   "likes": 1267,
+   "shares": 25,
+   "saves": 195,
+   "comments": 3,
+   "created": "2026-11-23",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711308417582779666",
+   "sound_url": "https://www.tiktok.com/music/x-7710359605473250056"
+  },
+  "tiktok:_meloman_ia:7711295388950613266": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 14000
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711295388950613266",
+   "sound_id": "7697954174042508048",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 14000,
+   "likes": 767,
+   "shares": 20,
+   "saves": 144,
+   "comments": 7,
+   "created": "2026-11-23",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711295388950613266",
+   "sound_url": "https://www.tiktok.com/music/x-7697954174042508048"
+  },
+  "tiktok:_meloman_ia:7711248519511690548": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 13400
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711248519511690548",
+   "sound_id": "7711248584703740724",
+   "sound": "оригинальный звук",
+   "song": "С ним на дно",
+   "artists": "Инна Вальтер",
+   "views": 13400,
+   "likes": 1248,
+   "shares": 79,
+   "saves": 202,
+   "comments": 4,
+   "created": "2026-11-23",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711248519511690548",
+   "sound_url": "https://www.tiktok.com/music/x-7711248584703740724"
+  },
+  "tiktok:_meloman_ia:7711033803476585735": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 6056
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711033803476585735",
+   "sound_id": "7711033950051420948",
+   "sound": "оригинальный звук",
+   "song": "Вода",
+   "artists": "Polina Gagarina",
+   "views": 6056,
+   "likes": 455,
+   "shares": 11,
+   "saves": 85,
+   "comments": 1,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711033803476585735",
+   "sound_url": "https://www.tiktok.com/music/x-7711033950051420948"
+  },
+  "tiktok:_meloman_ia:7711023473992224018": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 9339
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711023473992224018",
+   "sound_id": "7667077324639849224",
+   "sound": "оригинальный звук",
+   "song": "Золотая лестница",
+   "artists": "Yuriy Antonov",
+   "views": 9339,
+   "likes": 418,
+   "shares": 82,
+   "saves": 96,
+   "comments": 10,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711023473992224018",
+   "sound_url": "https://www.tiktok.com/music/x-7667077324639849224"
+  },
+  "tiktok:_meloman_ia:7711013024168971528": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 20269
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7711013024168971528",
+   "sound_id": "7598817789022161682",
+   "sound": "оригинальный звук",
+   "song": "Мало",
+   "artists": "Oksana Pochepa",
+   "views": 20269,
+   "likes": 1219,
+   "shares": 104,
+   "saves": 238,
+   "comments": 16,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7711013024168971528",
+   "sound_url": "https://www.tiktok.com/music/x-7598817789022161682"
+  },
+  "tiktok:_meloman_ia:7710983344174992658": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 6019
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7710983344174992658",
+   "sound_id": "7023576826212304898",
+   "sound": "Я тебя не жду",
+   "song": "Я тебя не жду",
+   "artists": "LYRIQ",
+   "views": 6019,
+   "likes": 430,
+   "shares": 19,
+   "saves": 81,
+   "comments": 2,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7710983344174992658",
+   "sound_url": "https://www.tiktok.com/music/x-7023576826212304898"
+  },
+  "tiktok:_meloman_ia:7710957358075219207": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 10500
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7710957358075219207",
+   "sound_id": "7705004955933477652",
+   "sound": "оригинальный звук",
+   "song": "Последний танец",
+   "artists": "Lx24",
+   "views": 10500,
+   "likes": 631,
+   "shares": 38,
+   "saves": 109,
+   "comments": 5,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7710957358075219207",
+   "sound_url": "https://www.tiktok.com/music/x-7705004955933477652"
+  },
+  "tiktok:yamia.music:7715742241926532359": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 7926
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715742241926532359",
+   "sound_id": "7715512567694773012",
+   "sound": "original sound - yamia.music",
+   "song": "",
+   "artists": "",
+   "views": 7926,
+   "likes": 573,
+   "shares": 51,
+   "saves": 157,
+   "comments": 9,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715742241926532359",
+   "sound_url": "https://www.tiktok.com/music/x-7715512567694773012"
+  },
+  "tiktok:yamia.music:7715720032256281864": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 20700
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715720032256281864",
+   "sound_id": "7710996814186826497",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 20700,
+   "likes": 1583,
+   "shares": 138,
+   "saves": 308,
+   "comments": 22,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715720032256281864",
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+  },
+  "tiktok:yamia.music:7715698890304933127": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 2068
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715698890304933127",
+   "sound_id": "7690951970654604052",
+   "sound": "Atello X атаманка",
+   "song": "Атаманка",
+   "artists": "Atello X",
+   "views": 2068,
+   "likes": 241,
+   "shares": 10,
+   "saves": 23,
+   "comments": 3,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715698890304933127",
+   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052"
+  },
+  "tiktok:yamia.music:7715512417723108615": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 12500
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715512417723108615",
+   "sound_id": "7715512567694773012",
+   "sound": "original sound - yamia.music",
+   "song": "",
+   "artists": "",
+   "views": 12500,
+   "likes": 1017,
+   "shares": 94,
+   "saves": 378,
+   "comments": 16,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715512417723108615",
+   "sound_url": "https://www.tiktok.com/music/x-7715512567694773012"
+  },
+  "tiktok:yamia.music:7715499677910633736": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 65100
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715499677910633736",
+   "sound_id": "7685013713977281300",
+   "sound": "original sound - zanna2403",
+   "song": "По чёрной полосе",
+   "artists": "Zanna",
+   "views": 65100,
+   "likes": 4367,
+   "shares": 219,
+   "saves": 731,
+   "comments": 19,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715499677910633736",
+   "sound_url": "https://www.tiktok.com/music/x-7685013713977281300"
+  },
+  "tiktok:yamia.music:7715469482717678855": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 3030
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715469482717678855",
+   "sound_id": "7690951970654604052",
+   "sound": "Atello X атаманка",
+   "song": "Атаманка",
+   "artists": "Atello X",
+   "views": 3030,
+   "likes": 280,
+   "shares": 12,
+   "saves": 46,
+   "comments": 4,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715469482717678855",
+   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052"
+  },
+  "tiktok:yamia.music:7715261236304186632": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 116300
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715261236304186632",
+   "sound_id": "7714755110064229127",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 116300,
+   "likes": 10100,
+   "shares": 1419,
+   "saves": 1262,
+   "comments": 106,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715261236304186632",
+   "sound_url": "https://www.tiktok.com/music/x-7714755110064229127"
+  },
+  "tiktok:yamia.music:7715128881665084680": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 57200
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715128881665084680",
+   "sound_id": "7580783187078105868",
+   "sound": "original sound - daggadov",
+   "song": "",
+   "artists": "",
+   "views": 57200,
+   "likes": 6873,
+   "shares": 918,
+   "saves": 768,
+   "comments": 30,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715128881665084680",
+   "sound_url": "https://www.tiktok.com/music/x-7580783187078105868"
+  },
+  "tiktok:yamia.music:7714674981560421650": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 8620
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7714674981560421650",
+   "sound_id": "7713509628093025031",
+   "sound": "NoНейма _Anakira_ее_душа",
+   "song": "",
+   "artists": "",
+   "views": 8620,
+   "likes": 759,
+   "shares": 35,
+   "saves": 234,
+   "comments": 8,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@yamia.music/video/7714674981560421650",
+   "sound_url": "https://www.tiktok.com/music/x-7713509628093025031"
+  },
+  "tiktok:yamia.music:7714615949009194246": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 16599
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7714615949009194246",
+   "sound_id": "7710955412354321160",
+   "sound": "оригинальный звук",
+   "song": "Себя винила",
+   "artists": "Unkhown",
+   "views": 16599,
+   "likes": 1113,
+   "shares": 68,
+   "saves": 239,
+   "comments": 11,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@yamia.music/video/7714615949009194246",
+   "sound_url": "https://www.tiktok.com/music/x-7710955412354321160"
+  },
+  "tiktok:yamia.music:7714069941187644690": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 17700
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7714069941187644690",
+   "sound_id": "7712567550818667284",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 17700,
+   "likes": 1427,
+   "shares": 102,
+   "saves": 152,
+   "comments": 10,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@yamia.music/video/7714069941187644690",
+   "sound_url": "https://www.tiktok.com/music/x-7712567550818667284"
+  },
+  "tiktok:yamia.music:7713992242905533714": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 87900
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7713992242905533714",
+   "sound_id": "7701401271697951509",
+   "sound": "original sound - govani179",
+   "song": "Берегите своих жен",
+   "artists": "Govani",
+   "views": 87900,
+   "likes": 5299,
+   "shares": 966,
+   "saves": 632,
+   "comments": 35,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@yamia.music/video/7713992242905533714",
+   "sound_url": "https://www.tiktok.com/music/x-7701401271697951509"
+  },
+  "tiktok:yamia.music:7713962413644582196": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 3747
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7713962413644582196",
+   "sound_id": "7702766384895331073",
+   "sound": "NoНейма_Anakira_Bartiz_Имба",
+   "song": "А её демоны имба 2.0",
+   "artists": "NoНейма, Anakira & BartiZ",
+   "views": 3747,
+   "likes": 368,
+   "shares": 13,
+   "saves": 40,
+   "comments": 4,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@yamia.music/video/7713962413644582196",
+   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073"
+  },
+  "tiktok:yamia.music:7713893123440594184": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 4392
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7713893123440594184",
+   "sound_id": "7712086710033238791",
+   "sound": "оригинальный звук",
+   "song": "Расплата (feat. Lana Music)",
+   "artists": "GST Music",
+   "views": 4392,
+   "likes": 499,
+   "shares": 15,
+   "saves": 96,
+   "comments": 5,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@yamia.music/video/7713893123440594184",
+   "sound_url": "https://www.tiktok.com/music/x-7712086710033238791"
+  },
+  "tiktok:yamia.music:7712136759097789704": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1127
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7712136759097789704",
+   "sound_id": "7709627017478424628",
+   "sound": "Расплата",
+   "song": "Расплата (feat. Lana Music)",
+   "artists": "GST Music",
+   "views": 1127,
+   "likes": 140,
+   "shares": 10,
+   "saves": 23,
+   "comments": 3,
+   "created": "2026-11-25",
+   "url": "https://www.tiktok.com/@yamia.music/video/7712136759097789704",
+   "sound_url": "https://www.tiktok.com/music/x-7709627017478424628"
+  },
+  "tiktok:yamia.music:7712132322992147730": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 1587
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7712132322992147730",
+   "sound_id": "7702766384895331073",
+   "sound": "NoНейма_Anakira_Bartiz_Имба",
+   "song": "А её демоны имба 2.0",
+   "artists": "NoНейма, Anakira & BartiZ",
+   "views": 1587,
+   "likes": 162,
+   "shares": 6,
+   "saves": 22,
+   "comments": 3,
+   "created": "2026-11-25",
+   "url": "https://www.tiktok.com/@yamia.music/video/7712132322992147730",
+   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073"
+  },
+  "tiktok:yamia.music:7710977178741017863": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 20100
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7710977178741017863",
+   "sound_id": "7709528010418309896",
+   "sound": "оригинальный звук",
+   "song": "Я дождусь",
+   "artists": "Yamia",
+   "views": 20100,
+   "likes": 1667,
+   "shares": 266,
+   "saves": 265,
+   "comments": 13,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@yamia.music/video/7710977178741017863",
+   "sound_url": "https://www.tiktok.com/music/x-7709528010418309896"
+  },
+  "tiktok:yamia.music:7710921352080854280": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 78900
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7710921352080854280",
+   "sound_id": "7669872368520596244",
+   "sound": "original sound - ruslan.dobriy.1",
+   "song": "Счастье вокруг",
+   "artists": "Руслан Добрый",
+   "views": 78900,
+   "likes": 7867,
+   "shares": 329,
+   "saves": 607,
+   "comments": 21,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@yamia.music/video/7710921352080854280",
+   "sound_url": "https://www.tiktok.com/music/x-7669872368520596244"
+  },
+  "tiktok:light.mus1c_:7715504913354312978": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 54900
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7715504913354312978",
+   "sound_id": "7699099320783588103",
+   "sound": "оригинальный звук",
+   "song": "В горе и радости",
+   "artists": "Yamia",
+   "views": 54900,
+   "likes": 2647,
+   "shares": 1383,
+   "saves": 496,
+   "comments": 12,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7715504913354312978",
+   "sound_url": "https://www.tiktok.com/music/x-7699099320783588103"
+  },
+  "tiktok:light.mus1c_:7715090379590077703": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 22000
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7715090379590077703",
+   "sound_id": "7710996814186826497",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 22000,
+   "likes": 1294,
+   "shares": 221,
+   "saves": 218,
+   "comments": 22,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7715090379590077703",
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+  },
+  "tiktok:light.mus1c_:7714755069920414994": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 488400
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7714755069920414994",
+   "sound_id": "7714755110064229127",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 488400,
+   "likes": 42400,
+   "shares": 5695,
+   "saves": 6643,
+   "comments": 525,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7714755069920414994",
+   "sound_url": "https://www.tiktok.com/music/x-7714755110064229127"
+  },
+  "tiktok:light.mus1c_:7714392596856163592": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 78700
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7714392596856163592",
+   "sound_id": "7675358663594232577",
+   "sound": "YAMIA.До старости вместе.25.08",
+   "song": "До старости вместе",
+   "artists": "Yamia",
+   "views": 78700,
+   "likes": 3403,
+   "shares": 1318,
+   "saves": 440,
+   "comments": 26,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7714392596856163592",
+   "sound_url": "https://www.tiktok.com/music/x-7675358663594232577"
+  },
+  "tiktok:light.mus1c_:7713916464591408391": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 18300
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7713916464591408391",
+   "sound_id": "7708696939047324468",
+   "sound": "оригинальный звук",
+   "song": "Упрямая",
+   "artists": "ВАШИНГТОН",
+   "views": 18300,
+   "likes": 1275,
+   "shares": 261,
+   "saves": 220,
+   "comments": 28,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7713916464591408391",
+   "sound_url": "https://www.tiktok.com/music/x-7708696939047324468"
+  },
+  "tiktok:light.mus1c_:7713230683807878418": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 35600
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7713230683807878418",
+   "sound_id": "7699865726013704966",
+   "sound": "оригинальный звук",
+   "song": "Кайфую",
+   "artists": "Krutakova",
+   "views": 35600,
+   "likes": 3383,
+   "shares": 373,
+   "saves": 841,
+   "comments": 30,
+   "created": "2026-11-28",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7713230683807878418",
+   "sound_url": "https://www.tiktok.com/music/x-7699865726013704966"
+  },
+  "tiktok:light.mus1c_:7712529339455261960": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 70500
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7712529339455261960",
+   "sound_id": "7675358663594232577",
+   "sound": "YAMIA.До старости вместе.25.08",
+   "song": "До старости вместе",
+   "artists": "Yamia",
+   "views": 70500,
+   "likes": 3660,
+   "shares": 1321,
+   "saves": 438,
+   "comments": 29,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7712529339455261960",
+   "sound_url": "https://www.tiktok.com/music/x-7675358663594232577"
+  },
+  "tiktok:light.mus1c_:7712130535497207058": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 20600
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7712130535497207058",
+   "sound_id": "7710996814186826497",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 20600,
+   "likes": 1716,
+   "shares": 458,
+   "saves": 352,
+   "comments": 21,
+   "created": "2026-11-25",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7712130535497207058",
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+  },
+  "tiktok:light.mus1c_:7711429316311026996": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 107100
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7711429316311026996",
+   "sound_id": "7695772007975242516",
+   "sound": "оригинальный звук",
+   "song": "Красивая беда",
+   "artists": "Krutakov",
+   "views": 107100,
+   "likes": 4556,
+   "shares": 5738,
+   "saves": 956,
+   "comments": 56,
+   "created": "2026-11-23",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7711429316311026996",
+   "sound_url": "https://www.tiktok.com/music/x-7695772007975242516"
+  },
+  "tiktok:light.mus1c_:7711071462035115270": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 74800
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7711071462035115270",
+   "sound_id": "7699099320783588103",
+   "sound": "оригинальный звук",
+   "song": "В горе и радости",
+   "artists": "Yamia",
+   "views": 74800,
+   "likes": 3960,
+   "shares": 1989,
+   "saves": 724,
+   "comments": 22,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7711071462035115270",
+   "sound_url": "https://www.tiktok.com/music/x-7699099320783588103"
+  },
+  "tiktok:light.mus1c_:7711010755063057671": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 4371
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7711010755063057671",
+   "sound_id": "7711010884144171783",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 4371,
+   "likes": 502,
+   "shares": 85,
+   "saves": 96,
+   "comments": 11,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7711010755063057671",
+   "sound_url": "https://www.tiktok.com/music/x-7711010884144171783"
+  },
+  "tiktok:light.mus1c_:7710996782557220114": {
+   "first_seen": "2026-12-06",
+   "hist": {
+    "2026-12-06": 50800
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7710996782557220114",
+   "sound_id": "7710996814186826497",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 50800,
+   "likes": 5314,
+   "shares": 908,
+   "saves": 1614,
+   "comments": 94,
+   "created": "2026-11-22",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7710996782557220114",
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+  }
+ },
+ "alerted": [
+  "tiktok:_meloman_ia:7714979054729940232",
+  "tiktok:light.mus1c_:7714755069920414994",
+  "tiktok:yamia.music:7715261236304186632",
+  "tiktok:yamia.music:7713992242905533714",
+  "tiktok:yamia.music:7715499677910633736",
+  "tiktok:yamia.music:7715128881665084680",
+  "tiktok:_meloman_ia:7713610875633945862",
+  "tiktok:_meloman_ia:7715481608052329735"
+ ],
+ "seeded": true,
+ "charts": {
+  "RU": [
+   {
+    "song": "Salsa in an Unknown Town",
+    "artists": "sawasawamuzik",
+    "creates": 13,
+    "growth": "-7.14",
+    "url": "https://www.tiktok.com/music/i-went-to-salsa-bar-in-the-town-i-visited.(1019797)-7075888786437048321"
+   },
+   {
+    "song": "Международная",
+    "artists": "Weeka",
+    "creates": 12,
+    "growth": "9.09",
+    "url": "https://www.tiktok.com/music/original-sound---weeka_one-7696546874056117025"
+   },
+   {
+    "song": "Не виновен",
+    "artists": "Icegergert & A-THIS 52",
+    "creates": 12,
+    "growth": "-29.41",
+    "url": "https://www.tiktok.com/music/не-виновен-7706787485581559860"
+   },
+   {
+    "song": "Не виновен",
+    "artists": "Icegergert & A-THIS 52",
+    "creates": 10,
+    "growth": "900",
+    "url": "https://www.tiktok.com/music/original-sound---nikitosiiiina-7711657205602290465"
+   },
+   {
+    "song": "оригинальный звук",
+    "artists": "Faily",
+    "creates": 10,
+    "growth": null,
+    "url": "https://www.tiktok.com/music/оригинальный-звук-7714294002649221909"
+   },
+   {
+    "song": "Boom Clap",
+    "artists": "Charli xcx",
+    "creates": 9,
+    "growth": "800",
+    "url": "https://www.tiktok.com/music/boom-clap-7042173834044164869"
+   },
+   {
+    "song": "Сгореть",
+    "artists": "NAVAI",
+    "creates": 9,
+    "growth": "125",
+    "url": "https://www.tiktok.com/music/original-sound---solnce_music-7687644641990740768"
+   }
+  ],
+  "KZ": [
+   {
+    "song": "Recházame",
+    "artists": "Prince Royce",
+    "creates": 213,
+    "growth": "136.67",
+    "url": "https://www.tiktok.com/music/original-sound---jayleenlyricss-7708559402000747278"
+   },
+   {
+    "song": "Voyage voyage",
+    "artists": "Desireless",
+    "creates": 152,
+    "growth": "245.45",
+    "url": "https://www.tiktok.com/music/оригинальный-звук-7709886609830775574"
+   },
+   {
+    "song": "Не виновен",
+    "artists": "Icegergert & A-THIS 52",
+    "creates": 151,
+    "growth": "504",
+    "url": "https://www.tiktok.com/music/original-sound---nikitosiiiina-7711657205602290465"
+   },
+   {
+    "song": "Let It Snow! Let It Snow! Let It Snow!",
+    "artists": "Dean Martin",
+    "creates": 132,
+    "growth": "560",
+    "url": "https://www.tiktok.com/music/джингл-белс-пришёл-7044531778446560001"
+   },
+   {
+    "song": "Teri Meri",
+    "artists": "Rahat Fateh Ali Khan & Shreya Ghoshal",
+    "creates": 116,
+    "growth": "11500",
+    "url": "https://www.tiktok.com/music/оригинальный-звук-7713222617306336008"
+   },
+   {
+    "song": "What Up Gangsta",
+    "artists": "50 Cent",
+    "creates": 101,
+    "growth": "-39.16",
+    "url": "https://www.tiktok.com/music/оригинальный-звук-7698062916121004807"
+   },
+   {
+    "song": "Recházame",
+    "artists": "Prince Royce",
+    "creates": 98,
+    "growth": "96",
+    "url": "https://www.tiktok.com/music/original-sound---01.91.h-7708507787029908245"
+   }
+  ]
+ },
+ "day": "2026-12-06",
+ "left": 1482
 }
