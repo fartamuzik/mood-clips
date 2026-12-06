@@ -1,0 +1,116 @@
+{
+  "font": "OpenSans.ttf",
+  "font_size": 64,
+  "opening": "test",
+  "open_font_size": 64,
+  "slant": 12,
+  "layout": "pairs",
+  "text_color": "#FAFAFA",
+  "second_color": "#F31B28",
+  "uppercase": false,
+  "dim": 0.25,
+  "grayscale": true,
+  "beat_cuts": true,
+  "cut_seconds": 2.0,
+  "bg_pool": 12,
+  "max_len": 30,
+  "pre_roll": 0.6,
+  "post_roll": 1.5,
+  "chorus_pick": "first",
+  "chorus_repeats": 1,
+  "hashtags": "",
+  "language": "",
+  "whisper_model": "large-v3-turbo",
+  "auto_schedule": true,
+  "timezone": "Asia/Krasnoyarsk",
+  "tiktok_time": "20:00",
+  "instagram_timezone": "Europe/Moscow",
+  "instagram_times": [
+    "10:00",
+    "15:00",
+    "20:00"
+  ],
+  "min_lead_minutes": 60,
+  "caption_emoji": "❤️‍🔥",
+  "build_time": "12:00",
+  "autopilot": true,
+  "clips_per_day": 3,
+  "report_weekday": 6,
+  "default_project": "vsepodryat",
+  "projects": {
+    "vsepodryat": {
+      "name": "Все подряд",
+      "aliases": [
+        "все подряд",
+        "вп",
+        "vsepodryat"
+      ],
+      "instagram": {
+        "zernio_account": "6afbea5242573aa70fd31f39",
+        "zernio_username": "vsepodryat_official"
+      },
+      "hashtags_tiktok": [
+        "#кавказскиепесни #песнипролюбовь #трекдлядуши #хитыкавказа #музыка",
+        "#кавказскаямузыка #душевнаяпесня #лирика #новинка #песня"
+      ],
+      "hashtags_instagram": [
+        "#кавказскиепесни #песнипролюбовь #трекдлядуши #хитыкавказа #музыка",
+        "#кавказскаямузыка #душевнаяпесня #лирика #новинка #песня"
+      ]
+    },
+    "wvlgari": {
+      "name": "WVLGARI",
+      "aliases": [
+        "валгари",
+        "вулгари",
+        "wvlgari",
+        "walgari",
+        "булгари"
+      ],
+      "instagram": {},
+      "hashtags_tiktok": [
+        "#душевнаяпесня #лирика #песнипролюбовь #новаямузыка #музыка",
+        "#попхит #хит #трекдлядуши #новинка #песня"
+      ],
+      "hashtags_instagram": [
+        "#душевнаяпесня #лирика #песнипролюбовь #новаямузыка #музыка",
+        "#попхит #хит #трекдлядуши #новинка #песня"
+      ]
+    }
+  },
+  "library_max": 8,
+  "bg_max": 20,
+  "ctas": [
+    "Сохрани, если это про тебя",
+    "Отправь тому, кто поймёт",
+    "Отправь тому, о ком думаешь",
+    "Сохрани на вечер, когда накроет",
+    "Какая строчка про тебя?",
+    "Кому посвятишь этот трек?",
+    "А у тебя так было?",
+    "Для тех, кто до сих пор помнит",
+    "Слушай в наушниках",
+    "Это про нас с тобой",
+    ""
+  ],
+  "radar": {
+    "tiktok": [
+      "musik_vtg",
+      "voblago_music",
+      "_meloman_ia",
+      "yamia.music",
+      "light.mus1c_",
+      "muzykaua3",
+      "muza_top1",
+      "tvoiamusica"
+    ],
+    "instagram": [],
+    "countries": [
+      "RU",
+      "KZ"
+    ],
+    "spike": 3,
+    "min_views": 5000,
+    "hour": 12
+  }
+}
