@@ -4,56 +4,57 @@
    "net": "tiktok",
    "user": "musik_vtg",
    "added": "2026-12-06",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "net": "tiktok",
    "user": "voblago_music",
    "added": "2026-12-06",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "net": "tiktok",
    "user": "_meloman_ia",
    "added": "2026-12-06",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "net": "tiktok",
    "user": "yamia.music",
    "added": "2026-12-06",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "net": "tiktok",
    "user": "light.mus1c_",
    "added": "2026-12-06",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "net": "tiktok",
    "user": "muzykaua3",
    "added": "2026-12-06",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "net": "tiktok",
    "user": "muza_top1",
    "added": "2026-12-06",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   },
   {
    "net": "tiktok",
    "user": "tvoiamusica",
    "added": "2026-12-06",
-   "fetched": "2026-12-06"
+   "fetched": "2026-12-07"
   }
  ],
  "videos": {
   "tiktok:musik_vtg:7715846298166889729": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2771
+    "2026-12-06": 2771,
+    "2026-12-07": 4398
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -62,19 +63,21 @@
    "sound": "оригинальный звук",
    "song": "",
    "artists": "",
-   "views": 2771,
-   "likes": 243,
-   "shares": 25,
-   "saves": 28,
+   "views": 4398,
+   "likes": 365,
+   "shares": 34,
+   "saves": 45,
    "comments": 5,
    "created": "2026-12-05",
    "url": "https://www.tiktok.com/@musik_vtg/video/7715846298166889729",
-   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497",
+   "v48": 4398
   },
   "tiktok:musik_vtg:7715443458697186612": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1287
+    "2026-12-06": 1287,
+    "2026-12-07": 1451
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -83,19 +86,21 @@
    "sound": "оригинальный звук",
    "song": "Морозы",
    "artists": "3-ий Январь & IL'GIZ",
-   "views": 1287,
-   "likes": 145,
+   "views": 1451,
+   "likes": 166,
    "shares": 2,
-   "saves": 9,
+   "saves": 10,
    "comments": 1,
    "created": "2026-12-04",
    "url": "https://www.tiktok.com/@musik_vtg/video/7715443458697186612",
-   "sound_url": "https://www.tiktok.com/music/x-7709526509412879105"
+   "sound_url": "https://www.tiktok.com/music/x-7709526509412879105",
+   "v48": 1287
   },
   "tiktok:musik_vtg:7715039801698782516": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1417
+    "2026-12-06": 1417,
+    "2026-12-07": 1464
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -104,19 +109,21 @@
    "sound": "оригинальный звук",
    "song": "Я тебя жду",
    "artists": "VUDOO & GUBANOVA",
-   "views": 1417,
-   "likes": 170,
+   "views": 1464,
+   "likes": 174,
    "shares": 3,
-   "saves": 19,
+   "saves": 20,
    "comments": 2,
    "created": "2026-12-03",
    "url": "https://www.tiktok.com/@musik_vtg/video/7715039801698782516",
-   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561"
+   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561",
+   "v48": 1417
   },
   "tiktok:musik_vtg:7715008663227829505": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2523
+    "2026-12-06": 2523,
+    "2026-12-07": 2642
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -125,19 +132,21 @@
    "sound": "оригинальный звук",
    "song": "Холостячка",
    "artists": "AmiLka",
-   "views": 2523,
-   "likes": 314,
+   "views": 2642,
+   "likes": 325,
    "shares": 9,
-   "saves": 47,
+   "saves": 49,
    "comments": 5,
    "created": "2026-12-03",
    "url": "https://www.tiktok.com/@musik_vtg/video/7715008663227829505",
-   "sound_url": "https://www.tiktok.com/music/x-7715008194598243079"
+   "sound_url": "https://www.tiktok.com/music/x-7715008194598243079",
+   "v48": 2523
   },
   "tiktok:musik_vtg:7714761934377061633": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 7114
+    "2026-12-06": 7114,
+    "2026-12-07": 7231
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -146,19 +155,21 @@
    "sound": "оригинальный звук",
    "song": "Кареглазая воровка",
    "artists": "VORSKIY",
-   "views": 7114,
-   "likes": 554,
-   "shares": 21,
-   "saves": 57,
+   "views": 7231,
+   "likes": 561,
+   "shares": 22,
+   "saves": 60,
    "comments": 24,
    "created": "2026-12-02",
    "url": "https://www.tiktok.com/@musik_vtg/video/7714761934377061633",
-   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362",
+   "v48": null
   },
   "tiktok:musik_vtg:7714377477698751750": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1445
+    "2026-12-06": 1445,
+    "2026-12-07": 1445
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -174,12 +185,14 @@
    "comments": 5,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@musik_vtg/video/7714377477698751750",
-   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561"
+   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561",
+   "v48": null
   },
   "tiktok:musik_vtg:7714336438338293044": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2997
+    "2026-12-06": 2997,
+    "2026-12-07": 2997
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -195,12 +208,14 @@
    "comments": 6,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@musik_vtg/video/7714336438338293044",
-   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052"
+   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052",
+   "v48": null
   },
   "tiktok:musik_vtg:7714311295411195142": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 3470
+    "2026-12-06": 3470,
+    "2026-12-07": 3470
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -216,12 +231,14 @@
    "comments": 2,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@musik_vtg/video/7714311295411195142",
-   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425"
+   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425",
+   "v48": null
   },
   "tiktok:musik_vtg:7714277062382488838": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 6526
+    "2026-12-06": 6526,
+    "2026-12-07": 6526
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -237,12 +254,14 @@
    "comments": 11,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@musik_vtg/video/7714277062382488838",
-   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973"
+   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973",
+   "v48": null
   },
   "tiktok:musik_vtg:7714244098747649332": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1508
+    "2026-12-06": 1508,
+    "2026-12-07": 1508
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -258,12 +277,14 @@
    "comments": 4,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@musik_vtg/video/7714244098747649332",
-   "sound_url": "https://www.tiktok.com/music/x-7711417271016508178"
+   "sound_url": "https://www.tiktok.com/music/x-7711417271016508178",
+   "v48": null
   },
   "tiktok:musik_vtg:7713959556174318849": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1050
+    "2026-12-06": 1050,
+    "2026-12-07": 1050
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -279,12 +300,14 @@
    "comments": 1,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@musik_vtg/video/7713959556174318849",
-   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561"
+   "sound_url": "https://www.tiktok.com/music/x-7712104485108386561",
+   "v48": null
   },
   "tiktok:musik_vtg:7713928374934195462": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 5131
+    "2026-12-06": 5131,
+    "2026-12-07": 5131
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -300,12 +323,14 @@
    "comments": 8,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@musik_vtg/video/7713928374934195462",
-   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362",
+   "v48": null
   },
   "tiktok:musik_vtg:7713589512986774785": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 3258
+    "2026-12-06": 3258,
+    "2026-12-07": 3258
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -321,12 +346,14 @@
    "comments": 2,
    "created": "2026-11-29",
    "url": "https://www.tiktok.com/@musik_vtg/video/7713589512986774785",
-   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425"
+   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425",
+   "v48": null
   },
   "tiktok:musik_vtg:7713561140965559553": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 8348
+    "2026-12-06": 8348,
+    "2026-12-07": 8348
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -342,12 +369,14 @@
    "comments": 18,
    "created": "2026-11-29",
    "url": "https://www.tiktok.com/@musik_vtg/video/7713561140965559553",
-   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973"
+   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973",
+   "v48": null
   },
   "tiktok:musik_vtg:7713194313118747905": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 5346
+    "2026-12-06": 5346,
+    "2026-12-07": 5346
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -363,12 +392,14 @@
    "comments": 7,
    "created": "2026-11-28",
    "url": "https://www.tiktok.com/@musik_vtg/video/7713194313118747905",
-   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362",
+   "v48": null
   },
   "tiktok:musik_vtg:7712901814257011969": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 25534
+    "2026-12-06": 25534,
+    "2026-12-07": 25534
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -384,12 +415,14 @@
    "comments": 15,
    "created": "2026-11-27",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712901814257011969",
-   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425"
+   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425",
+   "v48": null
   },
   "tiktok:musik_vtg:7712881325681691905": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1255
+    "2026-12-06": 1255,
+    "2026-12-07": 1255
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -405,12 +438,14 @@
    "comments": 7,
    "created": "2026-11-27",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712881325681691905",
-   "sound_url": "https://www.tiktok.com/music/x-7705096034086685448"
+   "sound_url": "https://www.tiktok.com/music/x-7705096034086685448",
+   "v48": null
   },
   "tiktok:musik_vtg:7712823090689903924": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 5845
+    "2026-12-06": 5845,
+    "2026-12-07": 5845
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -426,12 +461,14 @@
    "comments": 8,
    "created": "2026-11-27",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712823090689903924",
-   "sound_url": "https://www.tiktok.com/music/x-7707017045875198728"
+   "sound_url": "https://www.tiktok.com/music/x-7707017045875198728",
+   "v48": null
   },
   "tiktok:musik_vtg:7712527383617719553": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2983
+    "2026-12-06": 2983,
+    "2026-12-07": 2983
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -447,12 +484,14 @@
    "comments": 4,
    "created": "2026-11-26",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712527383617719553",
-   "sound_url": "https://www.tiktok.com/music/x-7710689035970153247"
+   "sound_url": "https://www.tiktok.com/music/x-7710689035970153247",
+   "v48": null
   },
   "tiktok:musik_vtg:7712490155235396870": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1480
+    "2026-12-06": 1480,
+    "2026-12-07": 1480
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -468,12 +507,14 @@
    "comments": 1,
    "created": "2026-11-26",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712490155235396870",
-   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425"
+   "sound_url": "https://www.tiktok.com/music/x-7706915265070107425",
+   "v48": null
   },
   "tiktok:musik_vtg:7712455510154398982": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 3145
+    "2026-12-06": 3145,
+    "2026-12-07": 3145
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -489,12 +530,14 @@
    "comments": 1,
    "created": "2026-11-26",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712455510154398982",
-   "sound_url": "https://www.tiktok.com/music/x-7707754230873950997"
+   "sound_url": "https://www.tiktok.com/music/x-7707754230873950997",
+   "v48": null
   },
   "tiktok:musik_vtg:7712400056556506386": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 12600
+    "2026-12-06": 12600,
+    "2026-12-07": 12600
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -510,12 +553,14 @@
    "comments": 38,
    "created": "2026-11-26",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712400056556506386",
-   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362",
+   "v48": null
   },
   "tiktok:musik_vtg:7712369789133540614": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2634
+    "2026-12-06": 2634,
+    "2026-12-07": 2634
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -531,12 +576,14 @@
    "comments": 5,
    "created": "2026-11-26",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712369789133540614",
-   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973"
+   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973",
+   "v48": null
   },
   "tiktok:musik_vtg:7712036909836487942": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 45300
+    "2026-12-06": 45300,
+    "2026-12-07": 45300
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -552,12 +599,14 @@
    "comments": 59,
    "created": "2026-11-25",
    "url": "https://www.tiktok.com/@musik_vtg/video/7712036909836487942",
-   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362"
+   "sound_url": "https://www.tiktok.com/music/x-7708433583821081362",
+   "v48": null
   },
   "tiktok:musik_vtg:7711747222001503540": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1395
+    "2026-12-06": 1395,
+    "2026-12-07": 1395
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -573,12 +622,14 @@
    "comments": 2,
    "created": "2026-11-24",
    "url": "https://www.tiktok.com/@musik_vtg/video/7711747222001503540",
-   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073"
+   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073",
+   "v48": null
   },
   "tiktok:musik_vtg:7711682276316269876": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2206
+    "2026-12-06": 2206,
+    "2026-12-07": 2206
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -594,12 +645,14 @@
    "comments": 3,
    "created": "2026-11-24",
    "url": "https://www.tiktok.com/@musik_vtg/video/7711682276316269876",
-   "sound_url": "https://www.tiktok.com/music/x-7703926423481109268"
+   "sound_url": "https://www.tiktok.com/music/x-7703926423481109268",
+   "v48": null
   },
   "tiktok:musik_vtg:7711650286061767937": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2033
+    "2026-12-06": 2033,
+    "2026-12-07": 2033
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -615,12 +668,14 @@
    "comments": 6,
    "created": "2026-11-24",
    "url": "https://www.tiktok.com/@musik_vtg/video/7711650286061767937",
-   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973"
+   "sound_url": "https://www.tiktok.com/music/x-7708458263851485973",
+   "v48": null
   },
   "tiktok:musik_vtg:7711412779609099526": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 4360
+    "2026-12-06": 4360,
+    "2026-12-07": 4360
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -636,12 +691,14 @@
    "comments": 6,
    "created": "2026-11-23",
    "url": "https://www.tiktok.com/@musik_vtg/video/7711412779609099526",
-   "sound_url": "https://www.tiktok.com/music/x-7706211130587564821"
+   "sound_url": "https://www.tiktok.com/music/x-7706211130587564821",
+   "v48": null
   },
   "tiktok:musik_vtg:7711392917704690996": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1003
+    "2026-12-06": 1003,
+    "2026-12-07": 1003
    },
    "net": "tiktok",
    "acc": "musik_vtg",
@@ -657,7 +714,8 @@
    "comments": 1,
    "created": "2026-11-23",
    "url": "https://www.tiktok.com/@musik_vtg/video/7711392917704690996",
-   "sound_url": "https://www.tiktok.com/music/x-7709528010418309896"
+   "sound_url": "https://www.tiktok.com/music/x-7709528010418309896",
+   "v48": null
   },
   "tiktok:musik_vtg:7711018108697251078": {
    "first_seen": "2026-12-06",
@@ -704,28 +762,31 @@
   "tiktok:_meloman_ia:7715857732066086162": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1145
+    "2026-12-06": 1145,
+    "2026-12-07": 2101
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
    "id": "7715857732066086162",
    "sound_id": "7715857801314863880",
-   "sound": "",
-   "song": "",
-   "artists": "",
-   "views": 1145,
-   "likes": 80,
+   "sound": "оригинальный звук",
+   "song": "Подари мне, Зима",
+   "artists": "VILANIKA",
+   "views": 2101,
+   "likes": 151,
    "shares": 3,
-   "saves": 10,
+   "saves": 25,
    "comments": 2,
    "created": "2026-12-05",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7715857732066086162",
-   "sound_url": "https://www.tiktok.com/music/x-7715857801314863880"
+   "sound_url": "https://www.tiktok.com/music/x-7715857801314863880",
+   "v48": 2101
   },
   "tiktok:_meloman_ia:7715840698691374343": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 11200
+    "2026-12-06": 11200,
+    "2026-12-07": 19200
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -734,19 +795,21 @@
    "sound": "оригинальный звук",
    "song": "Встречи (feat. Анна Воробей)",
    "artists": "Vladimir Zakharov",
-   "views": 11200,
-   "likes": 657,
-   "shares": 28,
-   "saves": 110,
-   "comments": 5,
+   "views": 19200,
+   "likes": 1081,
+   "shares": 44,
+   "saves": 175,
+   "comments": 10,
    "created": "2026-12-05",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7715840698691374343",
-   "sound_url": "https://www.tiktok.com/music/x-7688086642557799188"
+   "sound_url": "https://www.tiktok.com/music/x-7688086642557799188",
+   "v48": 19200
   },
   "tiktok:_meloman_ia:7715832723398479112": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 5963
+    "2026-12-06": 5963,
+    "2026-12-07": 10700
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -755,40 +818,44 @@
    "sound": "оригинальный звук",
    "song": "Разбитая любовь",
    "artists": "Yulianna Karaulova",
-   "views": 5963,
-   "likes": 539,
-   "shares": 18,
-   "saves": 100,
-   "comments": 2,
+   "views": 10700,
+   "likes": 971,
+   "shares": 25,
+   "saves": 192,
+   "comments": 4,
    "created": "2026-12-05",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7715832723398479112",
-   "sound_url": "https://www.tiktok.com/music/x-7710359605473250056"
+   "sound_url": "https://www.tiktok.com/music/x-7710359605473250056",
+   "v48": 10700
   },
   "tiktok:_meloman_ia:7715700889222237448": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 5367
+    "2026-12-06": 5367,
+    "2026-12-07": 6082
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
    "id": "7715700889222237448",
    "sound_id": "7715700969082325761",
-   "sound": "",
-   "song": "",
-   "artists": "",
-   "views": 5367,
-   "likes": 242,
-   "shares": 7,
-   "saves": 28,
+   "sound": "оригинальный звук",
+   "song": "Повело",
+   "artists": "ANNA ASTI",
+   "views": 6082,
+   "likes": 262,
+   "shares": 8,
+   "saves": 32,
    "comments": 1,
    "created": "2026-12-05",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7715700889222237448",
-   "sound_url": "https://www.tiktok.com/music/x-7715700969082325761"
+   "sound_url": "https://www.tiktok.com/music/x-7715700969082325761",
+   "v48": 6082
   },
   "tiktok:_meloman_ia:7715481608052329735": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 33200
+    "2026-12-06": 33200,
+    "2026-12-07": 39800
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -797,19 +864,21 @@
    "sound": "оригинальный звук",
    "song": "Подари мне дед мороз",
    "artists": "Anan Music",
-   "views": 33200,
-   "likes": 1788,
-   "shares": 122,
-   "saves": 248,
-   "comments": 8,
+   "views": 39800,
+   "likes": 2125,
+   "shares": 138,
+   "saves": 283,
+   "comments": 9,
    "created": "2026-12-04",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7715481608052329735",
-   "sound_url": "https://www.tiktok.com/music/x-7590403265183992587"
+   "sound_url": "https://www.tiktok.com/music/x-7590403265183992587",
+   "v48": 33200
   },
   "tiktok:_meloman_ia:7715032225615482119": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 5490
+    "2026-12-06": 5490,
+    "2026-12-07": 5634
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -818,19 +887,21 @@
    "sound": "оригинальный звук",
    "song": "",
    "artists": "",
-   "views": 5490,
-   "likes": 370,
+   "views": 5634,
+   "likes": 372,
    "shares": 13,
    "saves": 73,
    "comments": 3,
    "created": "2026-12-03",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7715032225615482119",
-   "sound_url": "https://www.tiktok.com/music/x-7715032280325983028"
+   "sound_url": "https://www.tiktok.com/music/x-7715032280325983028",
+   "v48": 5490
   },
   "tiktok:_meloman_ia:7714984626950835474": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 10900
+    "2026-12-06": 10900,
+    "2026-12-07": 11100
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -839,19 +910,21 @@
    "sound": "АБЗАЛОВ САЛАВАТ",
    "song": "Батарейка",
    "artists": "Minaji",
-   "views": 10900,
-   "likes": 648,
-   "shares": 22,
-   "saves": 124,
+   "views": 11100,
+   "likes": 656,
+   "shares": 23,
+   "saves": 123,
    "comments": 1,
    "created": "2026-12-03",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714984626950835474",
-   "sound_url": "https://www.tiktok.com/music/x-7474839179643947782"
+   "sound_url": "https://www.tiktok.com/music/x-7474839179643947782",
+   "v48": 10900
   },
   "tiktok:_meloman_ia:7714979054729940232": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 184600
+    "2026-12-06": 184600,
+    "2026-12-07": 211100
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -860,19 +933,21 @@
    "sound": "оригинальный звук",
    "song": "Подари мне дед мороз",
    "artists": "Anan Music",
-   "views": 184600,
-   "likes": 9577,
-   "shares": 746,
-   "saves": 1675,
-   "comments": 35,
+   "views": 211100,
+   "likes": 10700,
+   "shares": 845,
+   "saves": 1873,
+   "comments": 41,
    "created": "2026-12-03",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714979054729940232",
-   "sound_url": "https://www.tiktok.com/music/x-7590403265183992587"
+   "sound_url": "https://www.tiktok.com/music/x-7590403265183992587",
+   "v48": 184600
   },
   "tiktok:_meloman_ia:7714716955139149063": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 26300
+    "2026-12-06": 26300,
+    "2026-12-07": 26400
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -881,19 +956,21 @@
    "sound": "оригинальный звук",
    "song": "С козырей зашел",
    "artists": "Инна Вальтер",
-   "views": 26300,
-   "likes": 1695,
+   "views": 26400,
+   "likes": 1697,
    "shares": 101,
    "saves": 349,
    "comments": 10,
    "created": "2026-12-02",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714716955139149063",
-   "sound_url": "https://www.tiktok.com/music/x-7693139116565334790"
+   "sound_url": "https://www.tiktok.com/music/x-7693139116565334790",
+   "v48": null
   },
   "tiktok:_meloman_ia:7714685492834454802": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1041
+    "2026-12-06": 1041,
+    "2026-12-07": 1041
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -909,12 +986,14 @@
    "comments": 1,
    "created": "2026-12-02",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714685492834454802",
-   "sound_url": "https://www.tiktok.com/music/x-7712107777335101441"
+   "sound_url": "https://www.tiktok.com/music/x-7712107777335101441",
+   "v48": null
   },
   "tiktok:_meloman_ia:7714603407629143314": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 6823
+    "2026-12-06": 6823,
+    "2026-12-07": 6823
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -930,12 +1009,14 @@
    "comments": 2,
    "created": "2026-12-02",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714603407629143314",
-   "sound_url": "https://www.tiktok.com/music/x-7658987191401597727"
+   "sound_url": "https://www.tiktok.com/music/x-7658987191401597727",
+   "v48": null
   },
   "tiktok:_meloman_ia:7714462634623487240": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 25100
+    "2026-12-06": 25100,
+    "2026-12-07": 25100
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -951,12 +1032,14 @@
    "comments": 6,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714462634623487240",
-   "sound_url": "https://www.tiktok.com/music/x-7714401872127347463"
+   "sound_url": "https://www.tiktok.com/music/x-7714401872127347463",
+   "v48": null
   },
   "tiktok:_meloman_ia:7714274779296959752": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 17098
+    "2026-12-06": 17098,
+    "2026-12-07": 17098
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -972,12 +1055,14 @@
    "comments": 7,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714274779296959752",
-   "sound_url": "https://www.tiktok.com/music/x-7714274854064655122"
+   "sound_url": "https://www.tiktok.com/music/x-7714274854064655122",
+   "v48": null
   },
   "tiktok:_meloman_ia:7714221778607852807": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 28600
+    "2026-12-06": 28600,
+    "2026-12-07": 28600
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -993,12 +1078,14 @@
    "comments": 9,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714221778607852807",
-   "sound_url": "https://www.tiktok.com/music/x-7046426829524093697"
+   "sound_url": "https://www.tiktok.com/music/x-7046426829524093697",
+   "v48": null
   },
   "tiktok:_meloman_ia:7714204302679592210": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 18500
+    "2026-12-06": 18500,
+    "2026-12-07": 18500
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1014,12 +1101,14 @@
    "comments": 6,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714204302679592210",
-   "sound_url": "https://www.tiktok.com/music/x-7704620635217005319"
+   "sound_url": "https://www.tiktok.com/music/x-7704620635217005319",
+   "v48": null
   },
   "tiktok:_meloman_ia:7714199166116826375": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 20600
+    "2026-12-06": 20600,
+    "2026-12-07": 20600
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1035,12 +1124,14 @@
    "comments": 6,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7714199166116826375",
-   "sound_url": "https://www.tiktok.com/music/x-7575481761087081227"
+   "sound_url": "https://www.tiktok.com/music/x-7575481761087081227",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713944117637664007": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 9105
+    "2026-12-06": 9105,
+    "2026-12-07": 9105
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1056,12 +1147,14 @@
    "comments": 4,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713944117637664007",
-   "sound_url": "https://www.tiktok.com/music/x-7702138108450048789"
+   "sound_url": "https://www.tiktok.com/music/x-7702138108450048789",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713856193923403026": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1787
+    "2026-12-06": 1787,
+    "2026-12-07": 1787
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1077,12 +1170,14 @@
    "comments": 2,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713856193923403026",
-   "sound_url": "https://www.tiktok.com/music/x-7713856257460194054"
+   "sound_url": "https://www.tiktok.com/music/x-7713856257460194054",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713610875633945862": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 36400
+    "2026-12-06": 36400,
+    "2026-12-07": 36400
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1098,12 +1193,14 @@
    "comments": 14,
    "created": "2026-11-29",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713610875633945862",
-   "sound_url": "https://www.tiktok.com/music/x-7713610924926274356"
+   "sound_url": "https://www.tiktok.com/music/x-7713610924926274356",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713562348975410440": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 11100
+    "2026-12-06": 11100,
+    "2026-12-07": 11100
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1119,12 +1216,14 @@
    "comments": 3,
    "created": "2026-11-29",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713562348975410440",
-   "sound_url": "https://www.tiktok.com/music/x-7707110550400157697"
+   "sound_url": "https://www.tiktok.com/music/x-7707110550400157697",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713537062187699457": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 14900
+    "2026-12-06": 14900,
+    "2026-12-07": 14900
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1140,12 +1239,14 @@
    "comments": 2,
    "created": "2026-11-29",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713537062187699457",
-   "sound_url": "https://www.tiktok.com/music/x-7706646282663660294"
+   "sound_url": "https://www.tiktok.com/music/x-7706646282663660294",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713489171582602497": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1103
+    "2026-12-06": 1103,
+    "2026-12-07": 1103
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1161,12 +1262,14 @@
    "comments": 2,
    "created": "2026-11-29",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713489171582602497",
-   "sound_url": "https://www.tiktok.com/music/x-7713489220962175745"
+   "sound_url": "https://www.tiktok.com/music/x-7713489220962175745",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713483427105852680": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 10700
+    "2026-12-06": 10700,
+    "2026-12-07": 10700
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1182,12 +1285,14 @@
    "comments": 4,
    "created": "2026-11-29",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713483427105852680",
-   "sound_url": "https://www.tiktok.com/music/x-7681155586586643201"
+   "sound_url": "https://www.tiktok.com/music/x-7681155586586643201",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713464973749488903": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2224
+    "2026-12-06": 2224,
+    "2026-12-07": 2224
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1203,12 +1308,14 @@
    "comments": 1,
    "created": "2026-11-29",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713464973749488903",
-   "sound_url": "https://www.tiktok.com/music/x-7711149563553270561"
+   "sound_url": "https://www.tiktok.com/music/x-7711149563553270561",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713191993660443911": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 14400
+    "2026-12-06": 14400,
+    "2026-12-07": 14400
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1224,12 +1331,14 @@
    "comments": 1,
    "created": "2026-11-28",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713191993660443911",
-   "sound_url": "https://www.tiktok.com/music/x-7707987465236499218"
+   "sound_url": "https://www.tiktok.com/music/x-7707987465236499218",
+   "v48": null
   },
   "tiktok:_meloman_ia:7713187414772043014": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 8513
+    "2026-12-06": 8513,
+    "2026-12-07": 8513
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1245,12 +1354,14 @@
    "comments": 1,
    "created": "2026-11-28",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7713187414772043014",
-   "sound_url": "https://www.tiktok.com/music/x-7704620635217005319"
+   "sound_url": "https://www.tiktok.com/music/x-7704620635217005319",
+   "v48": null
   },
   "tiktok:_meloman_ia:7712879397715365127": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1361
+    "2026-12-06": 1361,
+    "2026-12-07": 1361
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1266,12 +1377,14 @@
    "comments": 0,
    "created": "2026-11-27",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7712879397715365127",
-   "sound_url": "https://www.tiktok.com/music/x-7709873966422166292"
+   "sound_url": "https://www.tiktok.com/music/x-7709873966422166292",
+   "v48": null
   },
   "tiktok:_meloman_ia:7712550129261169927": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 41600
+    "2026-12-06": 41600,
+    "2026-12-07": 41600
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1287,12 +1400,14 @@
    "comments": 20,
    "created": "2026-11-26",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7712550129261169927",
-   "sound_url": "https://www.tiktok.com/music/x-7699867561953495828"
+   "sound_url": "https://www.tiktok.com/music/x-7699867561953495828",
+   "v48": null
   },
   "tiktok:_meloman_ia:7712430326735310088": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2524
+    "2026-12-06": 2524,
+    "2026-12-07": 2524
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1308,12 +1423,14 @@
    "comments": 2,
    "created": "2026-11-26",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7712430326735310088",
-   "sound_url": "https://www.tiktok.com/music/x-7712430374311201556"
+   "sound_url": "https://www.tiktok.com/music/x-7712430374311201556",
+   "v48": null
   },
   "tiktok:_meloman_ia:7712109293079760135": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 38800
+    "2026-12-06": 38800,
+    "2026-12-07": 38800
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1329,12 +1446,14 @@
    "comments": 13,
    "created": "2026-11-25",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7712109293079760135",
-   "sound_url": "https://www.tiktok.com/music/x-7679743660900649749"
+   "sound_url": "https://www.tiktok.com/music/x-7679743660900649749",
+   "v48": null
   },
   "tiktok:_meloman_ia:7712078862326238471": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 53500
+    "2026-12-06": 53500,
+    "2026-12-07": 53500
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1350,12 +1469,14 @@
    "comments": 14,
    "created": "2026-11-25",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7712078862326238471",
-   "sound_url": "https://www.tiktok.com/music/x-7443881545802140471"
+   "sound_url": "https://www.tiktok.com/music/x-7443881545802140471",
+   "v48": null
   },
   "tiktok:_meloman_ia:7712026389356072200": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 9010
+    "2026-12-06": 9010,
+    "2026-12-07": 9010
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1371,12 +1492,14 @@
    "comments": 4,
    "created": "2026-11-25",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7712026389356072200",
-   "sound_url": "https://www.tiktok.com/music/x-7591819333611784981"
+   "sound_url": "https://www.tiktok.com/music/x-7591819333611784981",
+   "v48": null
   },
   "tiktok:_meloman_ia:7711816163205876999": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 7880
+    "2026-12-06": 7880,
+    "2026-12-07": 7880
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1392,12 +1515,14 @@
    "comments": 2,
    "created": "2026-11-24",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7711816163205876999",
-   "sound_url": "https://www.tiktok.com/music/x-7711816241837771541"
+   "sound_url": "https://www.tiktok.com/music/x-7711816241837771541",
+   "v48": null
   },
   "tiktok:_meloman_ia:7711655592057769224": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 133200
+    "2026-12-06": 133200,
+    "2026-12-07": 133200
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1413,12 +1538,14 @@
    "comments": 55,
    "created": "2026-11-24",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7711655592057769224",
-   "sound_url": "https://www.tiktok.com/music/x-7046426829524093697"
+   "sound_url": "https://www.tiktok.com/music/x-7046426829524093697",
+   "v48": null
   },
   "tiktok:_meloman_ia:7711639238248369416": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 18200
+    "2026-12-06": 18200,
+    "2026-12-07": 18200
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1434,12 +1561,14 @@
    "comments": 15,
    "created": "2026-11-24",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7711639238248369416",
-   "sound_url": "https://www.tiktok.com/music/x-7598817789022161682"
+   "sound_url": "https://www.tiktok.com/music/x-7598817789022161682",
+   "v48": null
   },
   "tiktok:_meloman_ia:7711329972295683335": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 3364
+    "2026-12-06": 3364,
+    "2026-12-07": 3364
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1455,12 +1584,14 @@
    "comments": 1,
    "created": "2026-11-23",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7711329972295683335",
-   "sound_url": "https://www.tiktok.com/music/x-7711330049073875720"
+   "sound_url": "https://www.tiktok.com/music/x-7711330049073875720",
+   "v48": null
   },
   "tiktok:_meloman_ia:7711308417582779666": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 10200
+    "2026-12-06": 10200,
+    "2026-12-07": 10200
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1476,12 +1607,14 @@
    "comments": 3,
    "created": "2026-11-23",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7711308417582779666",
-   "sound_url": "https://www.tiktok.com/music/x-7710359605473250056"
+   "sound_url": "https://www.tiktok.com/music/x-7710359605473250056",
+   "v48": null
   },
   "tiktok:_meloman_ia:7711295388950613266": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 14000
+    "2026-12-06": 14000,
+    "2026-12-07": 14000
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1497,12 +1630,14 @@
    "comments": 7,
    "created": "2026-11-23",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7711295388950613266",
-   "sound_url": "https://www.tiktok.com/music/x-7697954174042508048"
+   "sound_url": "https://www.tiktok.com/music/x-7697954174042508048",
+   "v48": null
   },
   "tiktok:_meloman_ia:7711248519511690548": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 13400
+    "2026-12-06": 13400,
+    "2026-12-07": 13400
    },
    "net": "tiktok",
    "acc": "_meloman_ia",
@@ -1518,7 +1653,8 @@
    "comments": 4,
    "created": "2026-11-23",
    "url": "https://www.tiktok.com/@_meloman_ia/video/7711248519511690548",
-   "sound_url": "https://www.tiktok.com/music/x-7711248584703740724"
+   "sound_url": "https://www.tiktok.com/music/x-7711248584703740724",
+   "v48": null
   },
   "tiktok:_meloman_ia:7711033803476585735": {
    "first_seen": "2026-12-06",
@@ -1628,28 +1764,31 @@
   "tiktok:yamia.music:7715742241926532359": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 7926
+    "2026-12-06": 7926,
+    "2026-12-07": 10500
    },
    "net": "tiktok",
    "acc": "yamia.music",
    "id": "7715742241926532359",
    "sound_id": "7715512567694773012",
-   "sound": "original sound - yamia.music",
+   "sound": "оригинальный звук",
    "song": "",
    "artists": "",
-   "views": 7926,
-   "likes": 573,
-   "shares": 51,
-   "saves": 157,
-   "comments": 9,
+   "views": 10500,
+   "likes": 783,
+   "shares": 68,
+   "saves": 219,
+   "comments": 12,
    "created": "2026-12-05",
    "url": "https://www.tiktok.com/@yamia.music/video/7715742241926532359",
-   "sound_url": "https://www.tiktok.com/music/x-7715512567694773012"
+   "sound_url": "https://www.tiktok.com/music/x-7715512567694773012",
+   "v48": 10500
   },
   "tiktok:yamia.music:7715720032256281864": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 20700
+    "2026-12-06": 20700,
+    "2026-12-07": 31700
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1658,19 +1797,21 @@
    "sound": "оригинальный звук",
    "song": "",
    "artists": "",
-   "views": 20700,
-   "likes": 1583,
-   "shares": 138,
-   "saves": 308,
-   "comments": 22,
+   "views": 31700,
+   "likes": 2277,
+   "shares": 221,
+   "saves": 467,
+   "comments": 30,
    "created": "2026-12-05",
    "url": "https://www.tiktok.com/@yamia.music/video/7715720032256281864",
-   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497",
+   "v48": 31700
   },
   "tiktok:yamia.music:7715698890304933127": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 2068
+    "2026-12-06": 2068,
+    "2026-12-07": 2088
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1679,40 +1820,44 @@
    "sound": "Atello X атаманка",
    "song": "Атаманка",
    "artists": "Atello X",
-   "views": 2068,
-   "likes": 241,
+   "views": 2088,
+   "likes": 242,
    "shares": 10,
    "saves": 23,
    "comments": 3,
    "created": "2026-12-05",
    "url": "https://www.tiktok.com/@yamia.music/video/7715698890304933127",
-   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052"
+   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052",
+   "v48": 2088
   },
   "tiktok:yamia.music:7715512417723108615": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 12500
+    "2026-12-06": 12500,
+    "2026-12-07": 18700
    },
    "net": "tiktok",
    "acc": "yamia.music",
    "id": "7715512417723108615",
    "sound_id": "7715512567694773012",
-   "sound": "original sound - yamia.music",
+   "sound": "оригинальный звук",
    "song": "",
    "artists": "",
-   "views": 12500,
-   "likes": 1017,
-   "shares": 94,
-   "saves": 378,
-   "comments": 16,
+   "views": 18700,
+   "likes": 1511,
+   "shares": 177,
+   "saves": 605,
+   "comments": 25,
    "created": "2026-12-04",
    "url": "https://www.tiktok.com/@yamia.music/video/7715512417723108615",
-   "sound_url": "https://www.tiktok.com/music/x-7715512567694773012"
+   "sound_url": "https://www.tiktok.com/music/x-7715512567694773012",
+   "v48": 12500
   },
   "tiktok:yamia.music:7715499677910633736": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 65100
+    "2026-12-06": 65100,
+    "2026-12-07": 93700
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1721,19 +1866,21 @@
    "sound": "original sound - zanna2403",
    "song": "По чёрной полосе",
    "artists": "Zanna",
-   "views": 65100,
-   "likes": 4367,
-   "shares": 219,
-   "saves": 731,
-   "comments": 19,
+   "views": 93700,
+   "likes": 6288,
+   "shares": 275,
+   "saves": 1095,
+   "comments": 29,
    "created": "2026-12-04",
    "url": "https://www.tiktok.com/@yamia.music/video/7715499677910633736",
-   "sound_url": "https://www.tiktok.com/music/x-7685013713977281300"
+   "sound_url": "https://www.tiktok.com/music/x-7685013713977281300",
+   "v48": 65100
   },
   "tiktok:yamia.music:7715469482717678855": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 3030
+    "2026-12-06": 3030,
+    "2026-12-07": 3405
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1742,19 +1889,21 @@
    "sound": "Atello X атаманка",
    "song": "Атаманка",
    "artists": "Atello X",
-   "views": 3030,
-   "likes": 280,
-   "shares": 12,
-   "saves": 46,
+   "views": 3405,
+   "likes": 308,
+   "shares": 14,
+   "saves": 53,
    "comments": 4,
    "created": "2026-12-04",
    "url": "https://www.tiktok.com/@yamia.music/video/7715469482717678855",
-   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052"
+   "sound_url": "https://www.tiktok.com/music/x-7690951970654604052",
+   "v48": 3030
   },
   "tiktok:yamia.music:7715261236304186632": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 116300
+    "2026-12-06": 116300,
+    "2026-12-07": 118700
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1763,19 +1912,21 @@
    "sound": "оригинальный звук",
    "song": "",
    "artists": "",
-   "views": 116300,
-   "likes": 10100,
-   "shares": 1419,
-   "saves": 1262,
-   "comments": 106,
+   "views": 118700,
+   "likes": 10300,
+   "shares": 1442,
+   "saves": 1279,
+   "comments": 107,
    "created": "2026-12-04",
    "url": "https://www.tiktok.com/@yamia.music/video/7715261236304186632",
-   "sound_url": "https://www.tiktok.com/music/x-7714755110064229127"
+   "sound_url": "https://www.tiktok.com/music/x-7714755110064229127",
+   "v48": 116300
   },
   "tiktok:yamia.music:7715128881665084680": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 57200
+    "2026-12-06": 57200,
+    "2026-12-07": 58100
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1784,19 +1935,21 @@
    "sound": "original sound - daggadov",
    "song": "",
    "artists": "",
-   "views": 57200,
-   "likes": 6873,
-   "shares": 918,
-   "saves": 768,
-   "comments": 30,
+   "views": 58100,
+   "likes": 6975,
+   "shares": 951,
+   "saves": 777,
+   "comments": 31,
    "created": "2026-12-03",
    "url": "https://www.tiktok.com/@yamia.music/video/7715128881665084680",
-   "sound_url": "https://www.tiktok.com/music/x-7580783187078105868"
+   "sound_url": "https://www.tiktok.com/music/x-7580783187078105868",
+   "v48": 57200
   },
   "tiktok:yamia.music:7714674981560421650": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 8620
+    "2026-12-06": 8620,
+    "2026-12-07": 8620
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1812,12 +1965,14 @@
    "comments": 8,
    "created": "2026-12-02",
    "url": "https://www.tiktok.com/@yamia.music/video/7714674981560421650",
-   "sound_url": "https://www.tiktok.com/music/x-7713509628093025031"
+   "sound_url": "https://www.tiktok.com/music/x-7713509628093025031",
+   "v48": null
   },
   "tiktok:yamia.music:7714615949009194246": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 16599
+    "2026-12-06": 16599,
+    "2026-12-07": 16599
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1833,12 +1988,14 @@
    "comments": 11,
    "created": "2026-12-02",
    "url": "https://www.tiktok.com/@yamia.music/video/7714615949009194246",
-   "sound_url": "https://www.tiktok.com/music/x-7710955412354321160"
+   "sound_url": "https://www.tiktok.com/music/x-7710955412354321160",
+   "v48": null
   },
   "tiktok:yamia.music:7714069941187644690": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 17700
+    "2026-12-06": 17700,
+    "2026-12-07": 17700
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1854,12 +2011,14 @@
    "comments": 10,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@yamia.music/video/7714069941187644690",
-   "sound_url": "https://www.tiktok.com/music/x-7712567550818667284"
+   "sound_url": "https://www.tiktok.com/music/x-7712567550818667284",
+   "v48": null
   },
   "tiktok:yamia.music:7713992242905533714": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 87900
+    "2026-12-06": 87900,
+    "2026-12-07": 87900
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1875,12 +2034,14 @@
    "comments": 35,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@yamia.music/video/7713992242905533714",
-   "sound_url": "https://www.tiktok.com/music/x-7701401271697951509"
+   "sound_url": "https://www.tiktok.com/music/x-7701401271697951509",
+   "v48": null
   },
   "tiktok:yamia.music:7713962413644582196": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 3747
+    "2026-12-06": 3747,
+    "2026-12-07": 3747
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1896,12 +2057,14 @@
    "comments": 4,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@yamia.music/video/7713962413644582196",
-   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073"
+   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073",
+   "v48": null
   },
   "tiktok:yamia.music:7713893123440594184": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 4392
+    "2026-12-06": 4392,
+    "2026-12-07": 4392
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1917,12 +2080,14 @@
    "comments": 5,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@yamia.music/video/7713893123440594184",
-   "sound_url": "https://www.tiktok.com/music/x-7712086710033238791"
+   "sound_url": "https://www.tiktok.com/music/x-7712086710033238791",
+   "v48": null
   },
   "tiktok:yamia.music:7712136759097789704": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1127
+    "2026-12-06": 1127,
+    "2026-12-07": 1127
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1938,12 +2103,14 @@
    "comments": 3,
    "created": "2026-11-25",
    "url": "https://www.tiktok.com/@yamia.music/video/7712136759097789704",
-   "sound_url": "https://www.tiktok.com/music/x-7709627017478424628"
+   "sound_url": "https://www.tiktok.com/music/x-7709627017478424628",
+   "v48": null
   },
   "tiktok:yamia.music:7712132322992147730": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 1587
+    "2026-12-06": 1587,
+    "2026-12-07": 1587
    },
    "net": "tiktok",
    "acc": "yamia.music",
@@ -1959,7 +2126,8 @@
    "comments": 3,
    "created": "2026-11-25",
    "url": "https://www.tiktok.com/@yamia.music/video/7712132322992147730",
-   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073"
+   "sound_url": "https://www.tiktok.com/music/x-7702766384895331073",
+   "v48": null
   },
   "tiktok:yamia.music:7710977178741017863": {
    "first_seen": "2026-12-06",
@@ -2006,7 +2174,8 @@
   "tiktok:light.mus1c_:7715504913354312978": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 54900
+    "2026-12-06": 54900,
+    "2026-12-07": 68000
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2015,19 +2184,21 @@
    "sound": "оригинальный звук",
    "song": "В горе и радости",
    "artists": "Yamia",
-   "views": 54900,
-   "likes": 2647,
-   "shares": 1383,
-   "saves": 496,
-   "comments": 12,
+   "views": 68000,
+   "likes": 3280,
+   "shares": 1687,
+   "saves": 600,
+   "comments": 15,
    "created": "2026-12-04",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7715504913354312978",
-   "sound_url": "https://www.tiktok.com/music/x-7699099320783588103"
+   "sound_url": "https://www.tiktok.com/music/x-7699099320783588103",
+   "v48": 54900
   },
   "tiktok:light.mus1c_:7715090379590077703": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 22000
+    "2026-12-06": 22000,
+    "2026-12-07": 22900
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2036,19 +2207,21 @@
    "sound": "оригинальный звук",
    "song": "",
    "artists": "",
-   "views": 22000,
-   "likes": 1294,
-   "shares": 221,
-   "saves": 218,
-   "comments": 22,
+   "views": 22900,
+   "likes": 1330,
+   "shares": 233,
+   "saves": 228,
+   "comments": 23,
    "created": "2026-12-03",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7715090379590077703",
-   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497",
+   "v48": 22000
   },
   "tiktok:light.mus1c_:7714755069920414994": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 488400
+    "2026-12-06": 488400,
+    "2026-12-07": 549200
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2057,19 +2230,21 @@
    "sound": "оригинальный звук",
    "song": "",
    "artists": "",
-   "views": 488400,
-   "likes": 42400,
-   "shares": 5695,
-   "saves": 6643,
-   "comments": 525,
+   "views": 549200,
+   "likes": 46700,
+   "shares": 6344,
+   "saves": 7232,
+   "comments": 576,
    "created": "2026-12-02",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7714755069920414994",
-   "sound_url": "https://www.tiktok.com/music/x-7714755110064229127"
+   "sound_url": "https://www.tiktok.com/music/x-7714755110064229127",
+   "v48": null
   },
   "tiktok:light.mus1c_:7714392596856163592": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 78700
+    "2026-12-06": 78700,
+    "2026-12-07": 80500
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2078,19 +2253,21 @@
    "sound": "YAMIA.До старости вместе.25.08",
    "song": "До старости вместе",
    "artists": "Yamia",
-   "views": 78700,
-   "likes": 3403,
-   "shares": 1318,
-   "saves": 440,
+   "views": 80500,
+   "likes": 3480,
+   "shares": 1346,
+   "saves": 452,
    "comments": 26,
    "created": "2026-12-01",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7714392596856163592",
-   "sound_url": "https://www.tiktok.com/music/x-7675358663594232577"
+   "sound_url": "https://www.tiktok.com/music/x-7675358663594232577",
+   "v48": null
   },
   "tiktok:light.mus1c_:7713916464591408391": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 18300
+    "2026-12-06": 18300,
+    "2026-12-07": 18800
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2099,19 +2276,21 @@
    "sound": "оригинальный звук",
    "song": "Упрямая",
    "artists": "ВАШИНГТОН",
-   "views": 18300,
-   "likes": 1275,
-   "shares": 261,
-   "saves": 220,
+   "views": 18800,
+   "likes": 1302,
+   "shares": 289,
+   "saves": 227,
    "comments": 28,
    "created": "2026-11-30",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7713916464591408391",
-   "sound_url": "https://www.tiktok.com/music/x-7708696939047324468"
+   "sound_url": "https://www.tiktok.com/music/x-7708696939047324468",
+   "v48": null
   },
   "tiktok:light.mus1c_:7713230683807878418": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 35600
+    "2026-12-06": 35600,
+    "2026-12-07": 35700
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2120,19 +2299,21 @@
    "sound": "оригинальный звук",
    "song": "Кайфую",
    "artists": "Krutakova",
-   "views": 35600,
-   "likes": 3383,
+   "views": 35700,
+   "likes": 3385,
    "shares": 373,
-   "saves": 841,
+   "saves": 842,
    "comments": 30,
    "created": "2026-11-28",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7713230683807878418",
-   "sound_url": "https://www.tiktok.com/music/x-7699865726013704966"
+   "sound_url": "https://www.tiktok.com/music/x-7699865726013704966",
+   "v48": null
   },
   "tiktok:light.mus1c_:7712529339455261960": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 70500
+    "2026-12-06": 70500,
+    "2026-12-07": 70600
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2141,19 +2322,21 @@
    "sound": "YAMIA.До старости вместе.25.08",
    "song": "До старости вместе",
    "artists": "Yamia",
-   "views": 70500,
-   "likes": 3660,
-   "shares": 1321,
+   "views": 70600,
+   "likes": 3663,
+   "shares": 1322,
    "saves": 438,
    "comments": 29,
    "created": "2026-11-26",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7712529339455261960",
-   "sound_url": "https://www.tiktok.com/music/x-7675358663594232577"
+   "sound_url": "https://www.tiktok.com/music/x-7675358663594232577",
+   "v48": null
   },
   "tiktok:light.mus1c_:7712130535497207058": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 20600
+    "2026-12-06": 20600,
+    "2026-12-07": 20600
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2169,12 +2352,14 @@
    "comments": 21,
    "created": "2026-11-25",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7712130535497207058",
-   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+   "sound_url": "https://www.tiktok.com/music/x-7710996814186826497",
+   "v48": null
   },
   "tiktok:light.mus1c_:7711429316311026996": {
    "first_seen": "2026-12-06",
    "hist": {
-    "2026-12-06": 107100
+    "2026-12-06": 107100,
+    "2026-12-07": 107200
    },
    "net": "tiktok",
    "acc": "light.mus1c_",
@@ -2183,14 +2368,15 @@
    "sound": "оригинальный звук",
    "song": "Красивая беда",
    "artists": "Krutakov",
-   "views": 107100,
-   "likes": 4556,
-   "shares": 5738,
-   "saves": 956,
+   "views": 107200,
+   "likes": 4559,
+   "shares": 5743,
+   "saves": 954,
    "comments": 56,
    "created": "2026-11-23",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7711429316311026996",
-   "sound_url": "https://www.tiktok.com/music/x-7695772007975242516"
+   "sound_url": "https://www.tiktok.com/music/x-7695772007975242516",
+   "v48": null
   },
   "tiktok:light.mus1c_:7711071462035115270": {
    "first_seen": "2026-12-06",
@@ -2254,6 +2440,1223 @@
    "created": "2026-11-22",
    "url": "https://www.tiktok.com/@light.mus1c_/video/7710996782557220114",
    "sound_url": "https://www.tiktok.com/music/x-7710996814186826497"
+  },
+  "tiktok:musik_vtg:7716168615501860097": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 275
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7716168615501860097",
+   "sound_id": "7715366201785994005",
+   "sound": "оригинальный звук - D.NEVSKY",
+   "song": "RUSSIAN HUSTLE",
+   "artists": "D.NEVSKY",
+   "views": 275,
+   "likes": 46,
+   "shares": 1,
+   "saves": 5,
+   "comments": 1,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7716168615501860097",
+   "sound_url": "https://www.tiktok.com/music/x-7715366201785994005"
+  },
+  "tiktok:musik_vtg:7715468690212293894": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 531
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7715468690212293894",
+   "sound_id": "7714353671336741639",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 531,
+   "likes": 88,
+   "shares": 1,
+   "saves": 11,
+   "comments": 1,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7715468690212293894",
+   "sound_url": "https://www.tiktok.com/music/x-7714353671336741639",
+   "v48": 531
+  },
+  "tiktok:musik_vtg:7715119066582732038": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 467
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7715119066582732038",
+   "sound_id": "7713941156145072910",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 467,
+   "likes": 86,
+   "shares": 1,
+   "saves": 7,
+   "comments": 1,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7715119066582732038",
+   "sound_url": "https://www.tiktok.com/music/x-7713941156145072910",
+   "v48": null
+  },
+  "tiktok:musik_vtg:7715073054656761140": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 272
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7715073054656761140",
+   "sound_id": "7712155256809573141",
+   "sound": "оригинальный звук",
+   "song": "За тонером",
+   "artists": "Riot98 & Mealon",
+   "views": 272,
+   "likes": 50,
+   "shares": 3,
+   "saves": 5,
+   "comments": 1,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7715073054656761140",
+   "sound_url": "https://www.tiktok.com/music/x-7712155256809573141",
+   "v48": null
+  },
+  "tiktok:musik_vtg:7714726887674744070": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 545
+   },
+   "net": "tiktok",
+   "acc": "musik_vtg",
+   "id": "7714726887674744070",
+   "sound_id": "7709411198916151297",
+   "sound": "Fari",
+   "song": "Fari",
+   "artists": "PUTILIN",
+   "views": 545,
+   "likes": 100,
+   "shares": 0,
+   "saves": 14,
+   "comments": 1,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@musik_vtg/video/7714726887674744070",
+   "sound_url": "https://www.tiktok.com/music/x-7709411198916151297",
+   "v48": null
+  },
+  "tiktok:voblago_music:7716232700163591445": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 3102
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7716232700163591445",
+   "sound_id": "7716232733067840257",
+   "sound": "",
+   "song": "",
+   "artists": "",
+   "views": 3102,
+   "likes": 280,
+   "shares": 24,
+   "saves": 78,
+   "comments": 11,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@voblago_music/video/7716232700163591445",
+   "sound_url": "https://www.tiktok.com/music/x-7716232733067840257"
+  },
+  "tiktok:voblago_music:7715871400271170837": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 18700
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7715871400271170837",
+   "sound_id": "7713879441429908244",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 18700,
+   "likes": 1235,
+   "shares": 222,
+   "saves": 340,
+   "comments": 20,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@voblago_music/video/7715871400271170837",
+   "sound_url": "https://www.tiktok.com/music/x-7713879441429908244",
+   "v48": 18700
+  },
+  "tiktok:voblago_music:7715756326088969493": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 32600
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7715756326088969493",
+   "sound_id": "7715756357408705301",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 32600,
+   "likes": 2821,
+   "shares": 763,
+   "saves": 863,
+   "comments": 31,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@voblago_music/video/7715756326088969493",
+   "sound_url": "https://www.tiktok.com/music/x-7715756357408705301",
+   "v48": 32600
+  },
+  "tiktok:voblago_music:7715038146446019861": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 8802
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7715038146446019861",
+   "sound_id": "7714336490743270150",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 8802,
+   "likes": 723,
+   "shares": 55,
+   "saves": 216,
+   "comments": 10,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@voblago_music/video/7715038146446019861",
+   "sound_url": "https://www.tiktok.com/music/x-7714336490743270150",
+   "v48": null
+  },
+  "tiktok:voblago_music:7714336462983941397": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 14100
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7714336462983941397",
+   "sound_id": "7714336490743270150",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 14100,
+   "likes": 1224,
+   "shares": 148,
+   "saves": 373,
+   "comments": 20,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@voblago_music/video/7714336462983941397",
+   "sound_url": "https://www.tiktok.com/music/x-7714336490743270150",
+   "v48": null
+  },
+  "tiktok:voblago_music:7714008701434121493": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 21700
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7714008701434121493",
+   "sound_id": "7713631631885519636",
+   "sound": "оригинальный звук",
+   "song": "Опасная игра",
+   "artists": "Admar Dzhiraev",
+   "views": 21700,
+   "likes": 1788,
+   "shares": 310,
+   "saves": 440,
+   "comments": 78,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@voblago_music/video/7714008701434121493",
+   "sound_url": "https://www.tiktok.com/music/x-7713631631885519636",
+   "v48": null
+  },
+  "tiktok:voblago_music:7713879410444700948": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 77300
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7713879410444700948",
+   "sound_id": "7713879441429908244",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 77300,
+   "likes": 6206,
+   "shares": 1290,
+   "saves": 1828,
+   "comments": 116,
+   "created": "2026-11-30",
+   "url": "https://www.tiktok.com/@voblago_music/video/7713879410444700948",
+   "sound_url": "https://www.tiktok.com/music/x-7713879441429908244",
+   "v48": null
+  },
+  "tiktok:voblago_music:7713631599044070676": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 22500
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7713631599044070676",
+   "sound_id": "7713631631885519636",
+   "sound": "оригинальный звук",
+   "song": "Опасная игра",
+   "artists": "Admar Dzhiraev",
+   "views": 22500,
+   "likes": 2245,
+   "shares": 515,
+   "saves": 582,
+   "comments": 101,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@voblago_music/video/7713631599044070676",
+   "sound_url": "https://www.tiktok.com/music/x-7713631631885519636",
+   "v48": null
+  },
+  "tiktok:voblago_music:7712382670931545396": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 36100
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7712382670931545396",
+   "sound_id": "7710122765684083463",
+   "sound": "оригинальный звук",
+   "song": "Сплошное наказание",
+   "artists": "Admar Dzhiraev",
+   "views": 36100,
+   "likes": 3195,
+   "shares": 581,
+   "saves": 921,
+   "comments": 59,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@voblago_music/video/7712382670931545396",
+   "sound_url": "https://www.tiktok.com/music/x-7710122765684083463",
+   "v48": null
+  },
+  "tiktok:voblago_music:7712044923331104020": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 37175
+   },
+   "net": "tiktok",
+   "acc": "voblago_music",
+   "id": "7712044923331104020",
+   "sound_id": "7710263138603813639",
+   "sound": "оригинальный звук",
+   "song": "Послала-похорошела",
+   "artists": "POBLATU",
+   "views": 37175,
+   "likes": 3721,
+   "shares": 428,
+   "saves": 906,
+   "comments": 128,
+   "created": "2026-11-25",
+   "url": "https://www.tiktok.com/@voblago_music/video/7712044923331104020",
+   "sound_url": "https://www.tiktok.com/music/x-7710263138603813639",
+   "v48": null
+  },
+  "tiktok:_meloman_ia:7716258104383442183": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 3978
+   },
+   "net": "tiktok",
+   "acc": "_meloman_ia",
+   "id": "7716258104383442183",
+   "sound_id": "7716258189973064466",
+   "sound": "",
+   "song": "",
+   "artists": "",
+   "views": 3978,
+   "likes": 292,
+   "shares": 18,
+   "saves": 55,
+   "comments": 5,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@_meloman_ia/video/7716258104383442183",
+   "sound_url": "https://www.tiktok.com/music/x-7716258189973064466"
+  },
+  "tiktok:yamia.music:7716257182395714824": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 3488
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7716257182395714824",
+   "sound_id": "7716217229415156498",
+   "sound": "",
+   "song": "",
+   "artists": "",
+   "views": 3488,
+   "likes": 289,
+   "shares": 71,
+   "saves": 72,
+   "comments": 5,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@yamia.music/video/7716257182395714824",
+   "sound_url": "https://www.tiktok.com/music/x-7716217229415156498"
+  },
+  "tiktok:yamia.music:7716198826800844040": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 10700
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7716198826800844040",
+   "sound_id": "7590403265183992587",
+   "sound": "оригинальный звук",
+   "song": "Подари мне дед мороз",
+   "artists": "Anan Music",
+   "views": 10700,
+   "likes": 893,
+   "shares": 23,
+   "saves": 97,
+   "comments": 6,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@yamia.music/video/7716198826800844040",
+   "sound_url": "https://www.tiktok.com/music/x-7590403265183992587"
+  },
+  "tiktok:yamia.music:7716185161326546184": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 18500
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7716185161326546184",
+   "sound_id": "7714664822083717927",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 18500,
+   "likes": 1229,
+   "shares": 110,
+   "saves": 159,
+   "comments": 13,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@yamia.music/video/7716185161326546184",
+   "sound_url": "https://www.tiktok.com/music/x-7714664822083717927"
+  },
+  "tiktok:yamia.music:7715704617199340808": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 914
+   },
+   "net": "tiktok",
+   "acc": "yamia.music",
+   "id": "7715704617199340808",
+   "sound_id": "7715704702415031046",
+   "sound": "оригинальный звук",
+   "song": "С чистого листа",
+   "artists": "Гудмон",
+   "views": 914,
+   "likes": 75,
+   "shares": 10,
+   "saves": 8,
+   "comments": 3,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@yamia.music/video/7715704617199340808",
+   "sound_url": "https://www.tiktok.com/music/x-7715704702415031046",
+   "v48": 914
+  },
+  "tiktok:light.mus1c_:7716216330042477832": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 16700
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7716216330042477832",
+   "sound_id": "7716217229415156498",
+   "sound": "",
+   "song": "",
+   "artists": "",
+   "views": 16700,
+   "likes": 1082,
+   "shares": 375,
+   "saves": 374,
+   "comments": 20,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7716216330042477832",
+   "sound_url": "https://www.tiktok.com/music/x-7716217229415156498"
+  },
+  "tiktok:light.mus1c_:7716207595031186695": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 3211
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7716207595031186695",
+   "sound_id": "7716207632947645202",
+   "sound": "",
+   "song": "",
+   "artists": "",
+   "views": 3211,
+   "likes": 246,
+   "shares": 37,
+   "saves": 44,
+   "comments": 3,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7716207595031186695",
+   "sound_url": "https://www.tiktok.com/music/x-7716207632947645202"
+  },
+  "tiktok:light.mus1c_:7716174534105222418": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 20700
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7716174534105222418",
+   "sound_id": "7714755110064229127",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 20700,
+   "likes": 1563,
+   "shares": 245,
+   "saves": 183,
+   "comments": 22,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7716174534105222418",
+   "sound_url": "https://www.tiktok.com/music/x-7714755110064229127"
+  },
+  "tiktok:light.mus1c_:7716107300435496210": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 6291
+   },
+   "net": "tiktok",
+   "acc": "light.mus1c_",
+   "id": "7716107300435496210",
+   "sound_id": "7703427992468457478",
+   "sound": "Проблемная",
+   "song": "Проблемная",
+   "artists": "SHOTOV",
+   "views": 6291,
+   "likes": 349,
+   "shares": 96,
+   "saves": 66,
+   "comments": 10,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@light.mus1c_/video/7716107300435496210",
+   "sound_url": "https://www.tiktok.com/music/x-7703427992468457478"
+  },
+  "tiktok:muzykaua3:7716207693131795745": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 1611
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7716207693131795745",
+   "sound_id": "7716207710899489575",
+   "sound": "",
+   "song": "",
+   "artists": "",
+   "views": 1611,
+   "likes": 147,
+   "shares": 4,
+   "saves": 10,
+   "comments": 5,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7716207693131795745",
+   "sound_url": "https://www.tiktok.com/music/x-7716207710899489575"
+  },
+  "tiktok:muzykaua3:7715843690371026209": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 13700
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7715843690371026209",
+   "sound_id": "7714799333900487476",
+   "sound": "оригінальний аудіозапис",
+   "song": "",
+   "artists": "",
+   "views": 13700,
+   "likes": 789,
+   "shares": 90,
+   "saves": 221,
+   "comments": 27,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7715843690371026209",
+   "sound_url": "https://www.tiktok.com/music/x-7714799333900487476",
+   "v48": 13700
+  },
+  "tiktok:muzykaua3:7715534093517081889": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 30200
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7715534093517081889",
+   "sound_id": "7715534118850775847",
+   "sound": "original sound - muzykaua3",
+   "song": "Абракадабра",
+   "artists": "ToFik DJ",
+   "views": 30200,
+   "likes": 1862,
+   "shares": 67,
+   "saves": 142,
+   "comments": 32,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7715534093517081889",
+   "sound_url": "https://www.tiktok.com/music/x-7715534118850775847",
+   "v48": 30200
+  },
+  "tiktok:muzykaua3:7715124256304057639": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 9605
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7715124256304057639",
+   "sound_id": "7714799333900487476",
+   "sound": "оригінальний аудіозапис",
+   "song": "",
+   "artists": "",
+   "views": 9605,
+   "likes": 547,
+   "shares": 112,
+   "saves": 155,
+   "comments": 26,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7715124256304057639",
+   "sound_url": "https://www.tiktok.com/music/x-7714799333900487476",
+   "v48": null
+  },
+  "tiktok:muzykaua3:7714751474474962215": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 4021
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7714751474474962215",
+   "sound_id": "7714751499818273575",
+   "sound": "original sound - muzykaua3",
+   "song": "",
+   "artists": "",
+   "views": 4021,
+   "likes": 142,
+   "shares": 4,
+   "saves": 16,
+   "comments": 6,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7714751474474962215",
+   "sound_url": "https://www.tiktok.com/music/x-7714751499818273575",
+   "v48": null
+  },
+  "tiktok:muzykaua3:7714334108394065185": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 1596
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7714334108394065185",
+   "sound_id": "7714334132788726567",
+   "sound": "original sound - muzykaua3",
+   "song": "Грози",
+   "artists": "ToFik DJ",
+   "views": 1596,
+   "likes": 77,
+   "shares": 5,
+   "saves": 12,
+   "comments": 8,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7714334108394065185",
+   "sound_url": "https://www.tiktok.com/music/x-7714334132788726567",
+   "v48": null
+  },
+  "tiktok:muzykaua3:7713618752511790375": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 1971
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7713618752511790375",
+   "sound_id": "7713618791955008295",
+   "sound": "original sound - muzykaua3",
+   "song": "",
+   "artists": "",
+   "views": 1971,
+   "likes": 103,
+   "shares": 1,
+   "saves": 15,
+   "comments": 2,
+   "created": "2026-11-29",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7713618752511790375",
+   "sound_url": "https://www.tiktok.com/music/x-7713618791955008295",
+   "v48": null
+  },
+  "tiktok:muzykaua3:7713252736988433697": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 2087
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7713252736988433697",
+   "sound_id": "7712143913259256597",
+   "sound": "original sound - tofikproduction",
+   "song": "",
+   "artists": "",
+   "views": 2087,
+   "likes": 110,
+   "shares": 4,
+   "saves": 14,
+   "comments": 5,
+   "created": "2026-11-28",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7713252736988433697",
+   "sound_url": "https://www.tiktok.com/music/x-7712143913259256597",
+   "v48": null
+  },
+  "tiktok:muzykaua3:7712884544013094177": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 582900
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7712884544013094177",
+   "sound_id": "7712884568520723239",
+   "sound": "оригінальний аудіозапис",
+   "song": "Абракадабра",
+   "artists": "ToFik DJ",
+   "views": 582900,
+   "likes": 26200,
+   "shares": 1086,
+   "saves": 2492,
+   "comments": 442,
+   "created": "2026-11-27",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7712884544013094177",
+   "sound_url": "https://www.tiktok.com/music/x-7712884568520723239",
+   "v48": null
+  },
+  "tiktok:muzykaua3:7712503285877361953": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 4340
+   },
+   "net": "tiktok",
+   "acc": "muzykaua3",
+   "id": "7712503285877361953",
+   "sound_id": "7712143913259256597",
+   "sound": "original sound - tofikproduction",
+   "song": "",
+   "artists": "",
+   "views": 4340,
+   "likes": 207,
+   "shares": 8,
+   "saves": 44,
+   "comments": 10,
+   "created": "2026-11-26",
+   "url": "https://www.tiktok.com/@muzykaua3/video/7712503285877361953",
+   "sound_url": "https://www.tiktok.com/music/x-7712143913259256597",
+   "v48": null
+  },
+  "tiktok:muza_top1:7716227595506846997": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 12600
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7716227595506846997",
+   "sound_id": "7714623711362059009",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 12600,
+   "likes": 714,
+   "shares": 49,
+   "saves": 85,
+   "comments": 4,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@muza_top1/video/7716227595506846997",
+   "sound_url": "https://www.tiktok.com/music/x-7714623711362059009"
+  },
+  "tiktok:muza_top1:7716108772984343814": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 26700
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7716108772984343814",
+   "sound_id": "7685013713977281300",
+   "sound": "original sound - zanna2403",
+   "song": "По чёрной полосе",
+   "artists": "Zanna",
+   "views": 26700,
+   "likes": 1703,
+   "shares": 53,
+   "saves": 200,
+   "comments": 6,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@muza_top1/video/7716108772984343814",
+   "sound_url": "https://www.tiktok.com/music/x-7685013713977281300"
+  },
+  "tiktok:muza_top1:7715841345343982868": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 67100
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7715841345343982868",
+   "sound_id": "7714623711362059009",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 67100,
+   "likes": 3198,
+   "shares": 294,
+   "saves": 408,
+   "comments": 26,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@muza_top1/video/7715841345343982868",
+   "sound_url": "https://www.tiktok.com/music/x-7714623711362059009",
+   "v48": 67100
+  },
+  "tiktok:muza_top1:7715725470045588756": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 2550
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7715725470045588756",
+   "sound_id": "7704659341781650196",
+   "sound": "оригинальный звук",
+   "song": "Платье цвета вина",
+   "artists": "Andery Toronto",
+   "views": 2550,
+   "likes": 234,
+   "shares": 3,
+   "saves": 17,
+   "comments": 0,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@muza_top1/video/7715725470045588756",
+   "sound_url": "https://www.tiktok.com/music/x-7704659341781650196",
+   "v48": 2550
+  },
+  "tiktok:muza_top1:7715423532624153877": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 88300
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7715423532624153877",
+   "sound_id": "7714623711362059009",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 88300,
+   "likes": 4010,
+   "shares": 421,
+   "saves": 629,
+   "comments": 26,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@muza_top1/video/7715423532624153877",
+   "sound_url": "https://www.tiktok.com/music/x-7714623711362059009",
+   "v48": 88300
+  },
+  "tiktok:muza_top1:7715361154930937140": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 9419
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7715361154930937140",
+   "sound_id": "7706408585111522069",
+   "sound": "оригинальный звук",
+   "song": "ВСТАВАЙ",
+   "artists": "Ольга Олечка",
+   "views": 9419,
+   "likes": 495,
+   "shares": 28,
+   "saves": 96,
+   "comments": 3,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@muza_top1/video/7715361154930937140",
+   "sound_url": "https://www.tiktok.com/music/x-7706408585111522069",
+   "v48": 9419
+  },
+  "tiktok:muza_top1:7715066976955010324": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 261800
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7715066976955010324",
+   "sound_id": "7714623711362059009",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 261800,
+   "likes": 12300,
+   "shares": 1845,
+   "saves": 2682,
+   "comments": 85,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@muza_top1/video/7715066976955010324",
+   "sound_url": "https://www.tiktok.com/music/x-7714623711362059009",
+   "v48": null
+  },
+  "tiktok:muza_top1:7715024317917990164": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 9471
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7715024317917990164",
+   "sound_id": "7706280331145464594",
+   "sound": "original sound - borisovna083",
+   "song": "ВСТАВАЙ",
+   "artists": "Ольга Олечка",
+   "views": 9471,
+   "likes": 457,
+   "shares": 41,
+   "saves": 73,
+   "comments": 4,
+   "created": "2026-12-03",
+   "url": "https://www.tiktok.com/@muza_top1/video/7715024317917990164",
+   "sound_url": "https://www.tiktok.com/music/x-7706280331145464594",
+   "v48": null
+  },
+  "tiktok:muza_top1:7714694418510449972": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 336500
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7714694418510449972",
+   "sound_id": "7714623711362059009",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 336500,
+   "likes": 20500,
+   "shares": 3517,
+   "saves": 5878,
+   "comments": 178,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@muza_top1/video/7714694418510449972",
+   "sound_url": "https://www.tiktok.com/music/x-7714623711362059009",
+   "v48": null
+  },
+  "tiktok:muza_top1:7714616364434165013": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 45207
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7714616364434165013",
+   "sound_id": "7713155088729623318",
+   "sound": "оригинальный звук",
+   "song": "Снежинки",
+   "artists": "MVRSO",
+   "views": 45207,
+   "likes": 2840,
+   "shares": 954,
+   "saves": 738,
+   "comments": 36,
+   "created": "2026-12-02",
+   "url": "https://www.tiktok.com/@muza_top1/video/7714616364434165013",
+   "sound_url": "https://www.tiktok.com/music/x-7713155088729623318",
+   "v48": null
+  },
+  "tiktok:muza_top1:7714380805983816980": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 16951
+   },
+   "net": "tiktok",
+   "acc": "muza_top1",
+   "id": "7714380805983816980",
+   "sound_id": "7706888889977948948",
+   "sound": "оригинальный звук",
+   "song": "Любит, но болит",
+   "artists": "ELLVION & AWARDA",
+   "views": 16951,
+   "likes": 1546,
+   "shares": 282,
+   "saves": 273,
+   "comments": 12,
+   "created": "2026-12-01",
+   "url": "https://www.tiktok.com/@muza_top1/video/7714380805983816980",
+   "sound_url": "https://www.tiktok.com/music/x-7706888889977948948",
+   "v48": null
+  },
+  "tiktok:tvoiamusica:7716227698191781159": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 1905
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7716227698191781159",
+   "sound_id": "7715546348506041110",
+   "sound": "оригинальный звук",
+   "song": "Pulling Me In",
+   "artists": "Panda Dub",
+   "views": 1905,
+   "likes": 152,
+   "shares": 29,
+   "saves": 24,
+   "comments": 14,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7716227698191781159",
+   "sound_url": "https://www.tiktok.com/music/x-7715546348506041110"
+  },
+  "tiktok:tvoiamusica:7716092681092451623": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 9145
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7716092681092451623",
+   "sound_id": "7715546348506041110",
+   "sound": "оригинальный звук",
+   "song": "Pulling Me In",
+   "artists": "Panda Dub",
+   "views": 9145,
+   "likes": 660,
+   "shares": 107,
+   "saves": 147,
+   "comments": 51,
+   "created": "2026-12-06",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7716092681092451623",
+   "sound_url": "https://www.tiktok.com/music/x-7715546348506041110"
+  },
+  "tiktok:tvoiamusica:7715915039974231335": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 848
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715915039974231335",
+   "sound_id": "7715089511109249814",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 848,
+   "likes": 68,
+   "shares": 6,
+   "saves": 13,
+   "comments": 1,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715915039974231335",
+   "sound_url": "https://www.tiktok.com/music/x-7715089511109249814",
+   "v48": 848
+  },
+  "tiktok:tvoiamusica:7715914971795803431": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 486
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715914971795803431",
+   "sound_id": "7715089511109249814",
+   "sound": "оригинальный звук",
+   "song": "",
+   "artists": "",
+   "views": 486,
+   "likes": 41,
+   "shares": 2,
+   "saves": 7,
+   "comments": 1,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715914971795803431",
+   "sound_url": "https://www.tiktok.com/music/x-7715089511109249814",
+   "v48": 486
+  },
+  "tiktok:tvoiamusica:7715913808656534817": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 499
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715913808656534817",
+   "sound_id": "7712811982488308502",
+   "sound": "оригинальный звук",
+   "song": "ВРЕДНАЯ",
+   "artists": "снова Ева",
+   "views": 499,
+   "likes": 50,
+   "shares": 5,
+   "saves": 9,
+   "comments": 1,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715913808656534817",
+   "sound_url": "https://www.tiktok.com/music/x-7712811982488308502",
+   "v48": 499
+  },
+  "tiktok:tvoiamusica:7715913042705337633": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 494
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715913042705337633",
+   "sound_id": "7712811982488308502",
+   "sound": "оригинальный звук",
+   "song": "ВРЕДНАЯ",
+   "artists": "снова Ева",
+   "views": 494,
+   "likes": 35,
+   "shares": 1,
+   "saves": 1,
+   "comments": 1,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715913042705337633",
+   "sound_url": "https://www.tiktok.com/music/x-7712811982488308502",
+   "v48": 494
+  },
+  "tiktok:tvoiamusica:7715909921979551015": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 541
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715909921979551015",
+   "sound_id": "7715546348506041110",
+   "sound": "оригинальный звук",
+   "song": "Pulling Me In",
+   "artists": "Panda Dub",
+   "views": 541,
+   "likes": 51,
+   "shares": 4,
+   "saves": 9,
+   "comments": 4,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715909921979551015",
+   "sound_url": "https://www.tiktok.com/music/x-7715546348506041110",
+   "v48": 541
+  },
+  "tiktok:tvoiamusica:7715829548809571617": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 489
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715829548809571617",
+   "sound_id": "7715829581202230049",
+   "sound": "original sound - tvoiamusica",
+   "song": "",
+   "artists": "",
+   "views": 489,
+   "likes": 44,
+   "shares": 3,
+   "saves": 6,
+   "comments": 4,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715829548809571617",
+   "sound_url": "https://www.tiktok.com/music/x-7715829581202230049",
+   "v48": 489
+  },
+  "tiktok:tvoiamusica:7715811325024177447": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 633
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715811325024177447",
+   "sound_id": "7715811340794858279",
+   "sound": "original sound - tvoiamusica",
+   "song": "",
+   "artists": "",
+   "views": 633,
+   "likes": 68,
+   "shares": 9,
+   "saves": 16,
+   "comments": 4,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715811325024177447",
+   "sound_url": "https://www.tiktok.com/music/x-7715811340794858279",
+   "v48": 633
+  },
+  "tiktok:tvoiamusica:7715794529604881703": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 567
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715794529604881703",
+   "sound_id": "7715794539222469409",
+   "sound": "original sound - tvoiamusica",
+   "song": "",
+   "artists": "",
+   "views": 567,
+   "likes": 68,
+   "shares": 4,
+   "saves": 18,
+   "comments": 3,
+   "created": "2026-12-05",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715794529604881703",
+   "sound_url": "https://www.tiktok.com/music/x-7715794539222469409",
+   "v48": 567
+  },
+  "tiktok:tvoiamusica:7715497373190884641": {
+   "first_seen": "2026-12-07",
+   "hist": {
+    "2026-12-07": 1065
+   },
+   "net": "tiktok",
+   "acc": "tvoiamusica",
+   "id": "7715497373190884641",
+   "sound_id": "7715497385673132839",
+   "sound": "original sound - tvoiamusica",
+   "song": "",
+   "artists": "",
+   "views": 1065,
+   "likes": 119,
+   "shares": 15,
+   "saves": 21,
+   "comments": 10,
+   "created": "2026-12-04",
+   "url": "https://www.tiktok.com/@tvoiamusica/video/7715497373190884641",
+   "sound_url": "https://www.tiktok.com/music/x-7715497385673132839",
+   "v48": 1065
   }
  },
  "alerted": [
@@ -2264,7 +3667,13 @@
   "tiktok:yamia.music:7715499677910633736",
   "tiktok:yamia.music:7715128881665084680",
   "tiktok:_meloman_ia:7713610875633945862",
-  "tiktok:_meloman_ia:7715481608052329735"
+  "tiktok:_meloman_ia:7715481608052329735",
+  "tiktok:tvoiamusica:7716092681092451623",
+  "tiktok:muza_top1:7714694418510449972",
+  "tiktok:muzykaua3:7715534093517081889",
+  "tiktok:muza_top1:7715066976955010324",
+  "tiktok:voblago_music:7713879410444700948",
+  "tiktok:muzykaua3:7715843690371026209"
  ],
  "seeded": true,
  "charts": {
@@ -2371,6 +3780,6 @@
    }
   ]
  },
- "day": "2026-12-06",
- "left": 1482
+ "day": "2026-12-07",
+ "left": 1474
 }

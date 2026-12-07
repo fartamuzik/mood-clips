@@ -379,7 +379,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-11-29",
  "reminded_at": "2026-11-29T14:37:40.425227+00:00",
- "accounts_checked": "2026-12-07T03:23:42.785044+00:00",
+ "accounts_checked": "2026-12-07T05:00:25.659221+00:00",
  "alerts": {},
  "swept": "2026-12-07T00:18:34.751269+00:00",
  "slots": [
@@ -444,6 +444,34 @@
    "attempts": 0,
    "tried": [],
    "built_at": "2026-12-06T06:30:49.527694+00:00"
+  },
+  {
+   "project": "vsepodryat",
+   "day": "2026-12-08",
+   "tracks": [
+    "t373014207",
+    "t373014196",
+    "t373014195"
+   ],
+   "status": "retry",
+   "attempts": 1,
+   "tried": [],
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "next_try": "2026-12-07T05:16:31.068470+00:00"
+  },
+  {
+   "project": "wvlgari",
+   "day": "2026-12-08",
+   "tracks": [
+    "t373014204",
+    "t373014208",
+    "t373014209"
+   ],
+   "status": "retry",
+   "attempts": 1,
+   "tried": [],
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "next_try": "2026-12-07T05:16:58.289238+00:00"
   }
  ],
  "wake_at": "2026-12-07T05:00:00+00:00",
