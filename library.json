@@ -1087,7 +1087,17 @@
    "part": "Припев",
    "day": "2026-12-07",
    "at": "2026-12-07T10:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 11,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 7048,
+   "skip": 33.3,
+   "dur": 30,
+   "published": "2026-12-07T07:03:23.000Z"
   },
   "6b1500e048618cecbf2f599d": {
    "project": "vsepodryat",
@@ -1096,7 +1106,17 @@
    "part": "Припев",
    "day": "2026-12-07",
    "at": "2026-12-07T15:00:00+03:00",
-   "opening": "сразу"
+   "opening": "сразу",
+   "views": 128,
+   "reach": 118,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 5322,
+   "skip": 73.7,
+   "dur": 29,
+   "published": "2026-12-07T12:04:15.000Z"
   },
   "6b1501176e3b4d195c583541": {
    "project": "vsepodryat",
@@ -1105,7 +1125,17 @@
    "part": "Припев",
    "day": "2026-12-07",
    "at": "2026-12-07T20:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 118,
+   "reach": 109,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 4534,
+   "skip": 63.6,
+   "dur": 30,
+   "published": "2026-12-07T17:02:22.000Z"
   },
   "6b15015c9a19051d22c39302": {
    "project": "wvlgari",
@@ -1114,7 +1144,17 @@
    "part": "Припев",
    "day": "2026-12-07",
    "at": "2026-12-07T10:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 0,
+   "skip": 0,
+   "dur": 22,
+   "published": "2026-12-07T07:03:46.000Z"
   },
   "6b150195303258821bedc9a2": {
    "project": "wvlgari",
@@ -1123,7 +1163,17 @@
    "part": "Припев",
    "day": "2026-12-07",
    "at": "2026-12-07T15:00:00+03:00",
-   "opening": "сразу"
+   "opening": "сразу",
+   "views": 2,
+   "reach": 1,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 440,
+   "skip": 100,
+   "dur": 28,
+   "published": "2026-12-07T12:03:12.000Z"
   },
   "6b1501eefb6c9f39ceaabeae": {
    "project": "wvlgari",
@@ -1132,7 +1182,17 @@
    "part": "Припев",
    "day": "2026-12-07",
    "at": "2026-12-07T20:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 73,
+   "reach": 54,
+   "likes": 0,
+   "comments": 0,
+   "shares": 2,
+   "saves": 1,
+   "watch": 7380,
+   "skip": 55.4,
+   "dur": 30,
+   "published": "2026-12-07T17:04:54.000Z"
   },
   "6b16423d7251886cae0c6c4b": {
    "project": "vsepodryat",
@@ -1189,5 +1249,5 @@
    "opening": "сразу"
   }
  },
- "stats_synced": "2026-12-07T07:20:25.323039+00:00"
+ "stats_synced": "2026-12-08T04:03:25.679861+00:00"
 }
