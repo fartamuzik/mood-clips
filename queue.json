@@ -1,27 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-07-2",
-   "project": "vsepodryat",
-   "hook": "Голубоглазая",
-   "file_id": "BAACAgIAAxkDAAIFs2sWrgea3CO-tnaSaOl4sPXJIDElAALNsAACJRaxSIVgGVZTgO14PQQ",
-   "msg_id": null,
-   "created": "2026-12-06T06:27:43.815249+00:00",
-   "cta": "Слушай в наушниках",
-   "part": "Припев",
-   "opening": "сразу",
-   "cover_ms": 450,
-   "media_url": "https://media.zernio.com/temp/1796538590805_f96880c7f4934c5b_clip2.mp4",
-   "instagram_post": "6b1500e048618cecbf2f599d",
-   "instagram_at": "2026-12-07T15:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-07",
-   "tt_via": "telegram",
-   "track": "t373014205",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-07-3",
    "project": "vsepodryat",
    "hook": "Ты не понял, кем она была",
@@ -45,27 +24,6 @@
    "track": "t373014206",
    "tiktok_done": true,
    "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-07-2",
-   "project": "wvlgari",
-   "hook": "Плачь и не звони —",
-   "file_id": "BAACAgIAAxkDAAIFtmsWrg8enXCb9TZ2bz7ppKM5yaOYAALQsAACJRaxSMa4LpQqjkEJPQQ",
-   "msg_id": null,
-   "created": "2026-12-06T06:30:49.527694+00:00",
-   "cta": "Слушай в наушниках",
-   "part": "Припев",
-   "opening": "сразу",
-   "cover_ms": 450,
-   "media_url": "https://media.zernio.com/temp/1796538772383_971d80b2418b247d_clip2.mp4",
-   "instagram_post": "6b150195303258821bedc9a2",
-   "instagram_at": "2026-12-07T15:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-07",
-   "tt_via": "telegram",
-   "track": "t373014209",
-   "ig_checked": true,
-   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-07-3",
@@ -135,7 +93,8 @@
     "id": 844021735,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-08-2.mp4"
    },
-   "track": "t373014196"
+   "track": "t373014196",
+   "ig_checked": true
   },
   {
    "id": "a-vsepodryat-2026-12-08-3",
@@ -204,7 +163,8 @@
     "id": 844030966,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-08-2.mp4"
    },
-   "track": "t373014208"
+   "track": "t373014208",
+   "ig_checked": true
   },
   {
    "id": "a-wvlgari-2026-12-08-3",
@@ -373,7 +333,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-07",
  "reminded_at": "2026-12-07T13:00:39.769944+00:00",
- "accounts_checked": "2026-12-08T10:35:26.414365+00:00",
+ "accounts_checked": "2026-12-08T12:20:26.561818+00:00",
  "alerts": {},
  "swept": "2026-12-07T20:21:40.087051+00:00",
  "slots": [
@@ -494,7 +454,7 @@
    "built_at": "2026-12-08T05:03:54.479815+00:00"
   }
  ],
- "wake_at": "2026-12-08T12:20:00+00:00",
+ "wake_at": "2026-12-08T13:00:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -525,10 +485,10 @@
   },
   "2026-12-08": {
    "vsepodryat": {
-    "ig_ok": 1
+    "ig_ok": 2
    },
    "wvlgari": {
-    "ig_ok": 1
+    "ig_ok": 2
    }
   }
  },
