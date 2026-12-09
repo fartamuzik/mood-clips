@@ -49,6 +49,7 @@ import plan
 import pinbg
 import publish
 import radar
+import vk
 import storage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -92,7 +93,7 @@ HELP = (
     "📡 Радар: пришли ссылки на чужие профили TikTok/Instagram — бот следит, что у них заходит, "
     "пишет о взлётах и по воскресеньям присылает отчёт. /radar — список и отчёт.\n\n"
     "/plan — что выйдет сегодня и завтра, /library — библиотека треков, /stats — статистика Instagram, "
-    "/bg — сколько фонов, /clearbg валгари — удалить фоны аккаунта"
+    "/bg — сколько фонов, /clearbg валгари — удалить фоны аккаунта, /vk — подключить ВКонтакте"
 )
 
 
@@ -2651,6 +2652,8 @@ def command(it):
         say(it.chat, overview(cfg, utcnow()) if autopilot(cfg) else plan.overview(plan.load(), cfg, utcnow()))
     elif cmd in ("/radar", "/радар"):
         radar_command(it, parts[1:], cfg)
+    elif cmd in ("/vk", "/вк"):
+        vk_start(it)
     elif cmd in ("/library", "/библиотека", "/lib"):
         say(it.chat, library_text(cfg)[:4000])
     elif cmd in ("/clearday",) and len(parts) > 1:
@@ -2667,6 +2670,129 @@ def command(it):
             % (n, plural(n, "клип", "клипа", "клипов")))
     else:
         say(it.chat, HELP)
+
+
+# ------------------------------------------------------------- ВКонтакте: подключение
+
+def vk_client(cfg):
+    return str((cfg.get("vk") or {}).get("client_id") or "")
+
+
+def vk_start(it):
+    """/vk — ссылка для входа в ВК."""
+    cfg = settings()
+    cid = vk_client(cfg)
+    if not cid:
+        say(it.chat, "Не задан номер приложения VK ID: в settings.json нужен блок \"vk\": {\"client_id\": …}.")
+        return
+    q = plan.load()
+    state = vk.new_state()
+    q["vk_auth"] = {"state": state, "at": utcnow().isoformat()}
+    plan.save(q)
+    try:
+        tg("sendMessage", {"chat_id": it.chat, "disable_web_page_preview": True, "text": (
+            "🔗 Подключаем ВКонтакте\n\n"
+            "1) Открой ссылку и войди в ВК тем аккаунтом, который админ в сообществах «Все подряд» и WVLGARI. "
+            "Нажми «Разрешить».\n"
+            "2) Откроется почти пустая страница ВК (может быть предупреждение «не копируйте адрес» — "
+            "это про чужие сайты, бот твой). Скопируй адрес этой страницы целиком — он начинается с "
+            "https://oauth.vk.com/blank.html?code= — и пришли его сюда в течение 10 минут.\n\n" + vk.link(cid, state))})
+    except TgError as e:
+        log("! /vk: %s" % e)
+
+
+def vk_finish(it):
+    """Пришёл адрес blank.html?code=… — обменять на токены, проверить права и сообщества."""
+    cfg = settings()
+    q = plan.load()
+    now = utcnow()
+    try:                                   # в сообщении одноразовый код — убираем его из чата
+        tg("deleteMessage", {"chat_id": it.chat, "message_id": it.msg.get("message_id")})
+    except TgError:
+        pass
+    data = vk.parse_redirect(it.text)
+    pend = q.get("vk_auth") or {}
+    if not data:
+        say(it.chat, "Не нашёл в ссылке код. Пришли адрес страницы целиком — он начинается с "
+                     "https://oauth.vk.com/blank.html?code=")
+        return
+    if not pend or data.get("state") != pend.get("state"):
+        say(it.chat, "Эта ссылка от старого входа. Отправь /vk и войди по новой ссылке.")
+        return
+    cid = vk_client(cfg)
+    try:
+        j = vk.exchange(cid, data["code"], data["state"], data.get("device_id", ""))
+    except vk.VkError as e:
+        say(it.chat, "⚠️ ВКонтакте не подключился: %s\nПопробуй ещё раз: /vk" % e)
+        return
+    token = j["access_token"]
+    rec = {"t": vk.store(j, data.get("device_id", "")), "user_id": j.get("user_id"),
+           "scope": sorted(set((j.get("scope") or "").replace(",", " ").split())),
+           "since": now.isoformat(), "refreshed": now.isoformat()}
+    lines = ["✅ ВКонтакте подключён."]
+    try:                                   # сразу проверяем, что вход продлевается
+        token, rec["t"], _ = vk.refresh(cid, rec["t"])
+    except vk.VkError as e:
+        lines.append("⚠️ Вход не продлевается: %s. Через час он перестанет работать — напиши Claude." % e)
+    groups, gerr = [], ""
+    try:
+        groups = vk.admin_groups(token)
+    except vk.VkError as e:
+        gerr = str(e)
+    match = vk.match_groups(groups, plan.projects(cfg))
+    rec["groups"] = {k: {"id": g["id"], "name": g["name"]} for k, g in match.items()}
+    for k, pc in plan.projects(cfg).items():
+        g = rec["groups"].get(k)
+        if not g:
+            lines.append("▪️ %s → сообщество не нашёл (ты в нём администратор?)" % (pc.get("name") or k))
+            continue
+        try:
+            vk.api("video.get", token, owner_id=-g["id"], count=1)
+            ok = "видео загружать можно ✅"
+        except vk.VkError as e:
+            ok = "⚠️ к видео доступа нет (%s)" % e
+            g["no_video"] = True
+        lines.append("▪️ %s → «%s» (vk.com/club%d): %s" % (pc.get("name") or k, g["name"], g["id"], ok))
+    if gerr:
+        lines.append("⚠️ Не получил список сообществ: %s" % gerr)
+    elif len(match) < len(plan.projects(cfg)) and groups:
+        lines.append("Сообщества, где ты админ: " + ", ".join("«%s»" % g["name"] for g in groups[:10]))
+    if rec["scope"]:
+        missing = [s for s in ("video", "wall", "groups") if s not in rec["scope"]]
+        if missing:
+            lines.append("⚠️ ВК не дал права: %s." % ", ".join(missing))
+    q["vk"] = rec
+    q.pop("vk_auth", None)
+    plan.save(q, now)
+    lines.append("Дальше Claude включит публикацию клипов.")
+    say(it.chat, "\n".join(lines))
+
+
+def vk_keepalive(now=None):
+    """Раз в сутки продлевает вход в ВК (токен входа меняется при каждом продлении)."""
+    q = plan.load()
+    rec = q.get("vk")
+    if not rec or rec.get("broken"):
+        return
+    now = now or utcnow()
+    try:
+        last = dt.datetime.fromisoformat(rec.get("refreshed") or rec["since"])
+    except Exception:
+        last = now - dt.timedelta(days=2)
+    if now - last < dt.timedelta(hours=20):
+        return
+    try:
+        _, rec["t"], _ = vk.refresh(vk_client(settings()), rec["t"])
+        rec["refreshed"] = now.isoformat()
+    except vk.VkError as e:
+        log("! ВК: %s" % e)
+        if e.code or "TG_TOKEN" in str(e):         # ВК отказал (а не просто не ответил)
+            rec["broken"] = now.isoformat()
+            if q.get("chat"):
+                say(q["chat"], "⚠️ ВКонтакте отключился: %s\nПодключи заново: /vk" % e)
+        else:
+            return
+    plan.save(q, now)
 
 
 # ------------------------------------------------------------- main loop
@@ -2758,6 +2884,9 @@ def process(mode):
             do_job(it, lyrics, count, cfg, stt, phrase, autopost=(only or []) if flag else None)
             confirm(it.uid)
         elif it.kind == "text" and TT_DONE_RE.match(it.text) and tt_text_done(it):
+            confirm(it.uid)
+        elif it.kind == "text" and "blank.html" in it.text and "code" in it.text:
+            vk_finish(it)
             confirm(it.uid)
         elif it.kind == "text" and pinbg.links(it.text):
             pin_add(it, pinbg.links(it.text))
@@ -2958,7 +3087,7 @@ def main(argv):
         traceback.print_exc()
         has_jobs = False
     if mode == "poll":
-        for step in (accounts_check, check_instagram, radar_check, remind, tt_nag, sweep):
+        for step in (accounts_check, check_instagram, radar_check, remind, tt_nag, vk_keepalive, sweep):
             try:
                 step()
             except Exception:
