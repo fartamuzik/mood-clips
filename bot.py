@@ -71,8 +71,9 @@ HELP = (
     "Трек попадёт в библиотеку аккаунта (до 8 треков, девятый вытесняет самый старый). "
     "Каждый день выходят 3 клипа с разных треков по очереди, новинки — первыми, фоны каждый раз новые. "
     "Дней без клипов не будет.\n"
-    "2) Instagram выходит сам. Для TikTok вечером пришлю видео с готовыми подписями — "
-    "сохрани → TikTok «+» → вставь подпись → «Опубликовать».\n"
+    "2) Instagram выходит сам. Для TikTok вечером пришлю видео с готовыми подписями и временем — "
+    "поставь их в TikTok Studio через «Запланировать» на завтра и нажми ✅ под подборкой (или напиши «готово»). "
+    "Пока не отметишь — напоминаю каждый час, ночью молчу.\n"
     "3) Видео (не трек) — это фон. У каждого аккаунта свои фоны, до 20, идут по кругу. "
     "Подпись к видео — аккаунт (валгари); несколько подряд можно без подписи — бот спросит один раз. /bg — сколько фонов.\n"
     "4) Удобнее всего так: трек, а следом одно сообщение — весь текст песни (можно прямо из Suno, "
@@ -1439,6 +1440,8 @@ def do_pick(it):
         return pick_pin(it, data)
     if data[0] == "ly":
         return pick_lyrics(it, data)
+    if data[0] == "tt":
+        return tt_pick(it, data)
     lib = library.load()
     cfg = settings()
     now = utcnow()
@@ -1893,6 +1896,8 @@ def remind(now=None):
     if res is None:
         return
     today, items = res
+    today_d = dt.date.fromisoformat(today)
+    target = tt_target(cfg, today_d)                  # на какой день ставить видео в TikTok
     chat = q.get("chat")
     ps = plan.projects(cfg)
     multi = bool(cfg.get("projects")) and len(ps) > 1
@@ -1915,49 +1920,60 @@ def remind(now=None):
             lines.append("▪️ %s — %d %s для TikTok" % (esc(name), len(tt), plural(len(tt), "видео", "видео", "видео")))
         if ig_manual:
             lines.append("▪️ %s — ещё %d для Instagram (сам он не принял)" % (esc(name), len(ig_manual)))
-        hints = tiktok_hints(cfg, len(tt))
+        hints = tiktok_hints(cfg, len(tt), target, today_d)
         for k, x in enumerate(tt):
             videos.append((name, "TikTok", x, plan.caption(x.get("hook"), pc, "tiktok", x["id"], x.get("cta")),
-                           hints[k] if k < len(hints) else ""))
+                           hints[k] if k < len(hints) else "", key))
         for x in ig_manual:
             videos.append((name, "Instagram", x, plan.caption(x.get("hook"), pc, "instagram", x["id"], x.get("cta")),
-                           ""))
+                           "", key))
     weekly = plan.today_local(cfg, now).weekday() == int(cfg.get("report_weekday", 6))
+    tt_sent = []                                      # аккаунты, чьи видео для TikTok дошли
     if chat and (videos or weekly):
         parts = ["🌙 %s" % plan.day_label(dt.date.fromisoformat(today))]
         if videos:
             parts.append("\n".join(lines))
             if tiktok_hints(cfg, 1):
                 parts.append("Загрузи в TikTok Studio (или tiktok.com → Загрузить) → вставь подпись (нажми на неё — "
-                             "скопируется) → «Запланировать» на время под видео. Так ролики выйдут сами, по одному.")
+                             "скопируется) → «Запланировать» на %sвремя под видео. Так ролики выйдут сами, по одному. "
+                             "Поставишь — нажми ✅ внизу (или напиши «готово»), иначе буду напоминать."
+                             % (("%s, " % tt_when(target, today_d)) if target != today_d else ""))
             else:
                 parts.append("Сохрани видео → TikTok «+» → вставь подпись (нажми на неё — скопируется) → «Опубликовать».")
+        old = tt_pending_line(cfg, q, now)
+        if old:
+            parts.append(old)
         if stale:
             parts.append("(Ещё %d видео для TikTok за прошлые дни не дошли — бот не запускался. Их не присылаю, "
                          "чтобы не копилось; в Instagram они вышли.)" % len(stale))
         if weekly:
             parts.append(week_report(q, cfg, now))
         text = "\n\n".join(parts)
+        head = None
         try:
-            tg("sendMessage", {"chat_id": chat, "text": text[:4000], "parse_mode": "HTML",
-                               "disable_web_page_preview": True})
+            head = tg("sendMessage", {"chat_id": chat, "text": text[:4000], "parse_mode": "HTML",
+                                      "disable_web_page_preview": True}).get("message_id")
         except TgError as e:
             log("! сводка: %s" % e)
             say(chat, re.sub(r"</?(code|b)>", "", text)[:4000])
         if weekly:
             radar_weekly(chat, cfg, now)
-        for name, net, x, cap_text, hint in videos:
+        for name, net, x, cap_text, hint, key in videos:
             cap = "%s<code>%s</code>%s" % (("<b>%s · %s</b>\n" % (esc(name), net)) if multi else "", esc(cap_text),
                                            ("\n⏰ " + hint) if hint else "")
             if send_clip(chat, x, cap[:1024]):
                 if net == "TikTok":
                     x["tiktok_done"] = True
                     stat(q, x, "tt")
+                    if key not in tt_sent:
+                        tt_sent.append(key)
                 else:
                     x["ig_done"] = True
                 if x.get("ig_checked") or not x.get("instagram_post") or x.get("ig_failed"):
                     if not x.get("ig_pending"):
                         drop_asset(x)
+        if tt_sent and tiktok_hints(cfg, 1):
+            tt_open(cfg, q, chat, today, target, tt_sent, head, now)
     for x in todo:
         if x.get("tiktok_day") == today:
             x["tiktok_done"] = True
@@ -1968,15 +1984,300 @@ def remind(now=None):
     plan.save(q, now)
 
 
-def tiktok_hints(cfg, n):
-    """Во сколько ставить видео в TikTok (отложенная публикация): «поставь на 17:00 МСК»."""
+def tiktok_hints(cfg, n, target=None, today=None):
+    """Во сколько ставить видео в TikTok (отложенная публикация): «поставь на завтра, 10.12 в 17:00 МСК»."""
     times = [t for t in (cfg.get("tiktok_post_times") or []) if t]
     if not times or n <= 0:
         return []
     label = plan.tz_label(cfg)
+    when = ""
+    if target is not None and target != today:
+        when = "%s в " % tt_when(target, today)
+    return ["поставь на %s%s %s" % (when, times[k % len(times)], label) for k in range(n)]
+
+
+# ------------------------------------------------------------- TikTok: напоминать, пока не отметит
+
+TT_DONE_RE = re.compile(r"^\s*(готово|готов[ао]?|поставил[аи]?|запланировал[аи]?|выложил[аи]?|сделал[аи]?|done)"
+                        r"\s*[.!✅👍]*\s*$", re.I)
+
+
+def tt_target(cfg, today):
+    """На какой день ставить видео: по умолчанию на завтра — тогда на это есть целые сутки."""
+    return today + dt.timedelta(days=1) if str(cfg.get("tiktok_post_day", "next")).lower() != "same" else today
+
+
+def tt_when(target, today=None):
+    if today is not None and target == today:
+        return "сегодня"
+    if today is not None and target == today + dt.timedelta(days=1):
+        return "завтра, %s" % target.strftime("%d.%m")
+    return target.strftime("%d.%m")
+
+
+def tt_slots(cfg, target):
+    """Времена публикаций TikTok на день target (в часовом поясе подсказок, МСК)."""
+    tz = plan.ig_tz(cfg)
     out = []
-    for k in range(n):
-        out.append("поставь на %s %s" % (times[k % len(times)], label))
+    for t in (cfg.get("tiktok_post_times") or []):
+        if t:
+            h, m = plan.hm(t, "17:00")
+            out.append(dt.datetime(target.year, target.month, target.day, h, m, tzinfo=tz))
+    return sorted(out) or [dt.datetime(target.year, target.month, target.day, 21, 0, tzinfo=tz)]
+
+
+def tt_deadline(cfg, target):
+    """После этого напоминать бессмысленно: день публикаций прошёл."""
+    return max(tt_slots(cfg, target)[-1] + dt.timedelta(hours=1),
+               dt.datetime(target.year, target.month, target.day, 23, 30, tzinfo=plan.ig_tz(cfg)))
+
+
+def tt_nag_every(cfg):
+    try:
+        return dt.timedelta(minutes=max(15, int(cfg.get("tiktok_nag_minutes", 60))))
+    except Exception:
+        return dt.timedelta(minutes=60)
+
+
+def tt_snooze(cfg):
+    try:
+        return dt.timedelta(hours=max(1, float(cfg.get("tiktok_snooze_hours", 3))))
+    except Exception:
+        return dt.timedelta(hours=3)
+
+
+def tt_quiet_end(cfg, at):
+    """Если момент at попадает в «тихие часы» (по умолчанию 23:00–09:00 по твоему времени) — их конец, иначе None."""
+    spec = str(cfg.get("tiktok_quiet", "23:00-09:00") or "")
+    if "-" not in spec:
+        return None
+    a, b = [dt.time(*plan.hm(s.strip(), "00:00")) for s in spec.split("-", 1)]
+    loc = at.astimezone(plan.my_tz(cfg))
+    t = loc.time()
+    inside = (a <= t or t < b) if a > b else (a <= t < b)
+    if not inside:
+        return None
+    end = loc.replace(hour=b.hour, minute=b.minute, second=0, microsecond=0)
+    if end <= loc:
+        end += dt.timedelta(days=1)
+    return end.astimezone(dt.timezone.utc)
+
+
+def tt_keyboard(cfg, w):
+    rows = [[{"text": "✅ %s" % pname(cfg, k), "callback_data": ("tt|%s|%s" % (w["id"], k))[:64]}
+             for k in w["projects"]]]
+    rows.append([{"text": "⏰ Напомни через %d ч" % round(tt_snooze(cfg).total_seconds() / 3600),
+                  "callback_data": "tt|%s|snooze" % w["id"]}])
+    return {"inline_keyboard": rows}
+
+
+def tt_names(cfg, w):
+    return ", ".join(pname(cfg, k) for k in w["projects"])
+
+
+def tt_first_left(cfg, w, now):
+    """«первое — в 17:00 МСК, через 5 ч» или «время 17:00 МСК уже прошло — …»."""
+    target = dt.date.fromisoformat(w["day"])
+    slots = tt_slots(cfg, target)
+    label = plan.tz_label(cfg)
+    ahead = [s for s in slots if s > now + dt.timedelta(minutes=15)]
+    if not ahead:
+        return "все времена на этот день уже прошли — поставь на ближайшее свободное время"
+    first = ahead[0]
+    hours = (first - now).total_seconds() / 3600
+    left = ("через %d ч" % round(hours)) if hours >= 1 else ("через %d мин" % max(15, round(hours * 60)))
+    if first == slots[0]:
+        return "первое — в %s %s, %s" % (first.strftime("%H:%M"), label, left)
+    return "%s %s уже прошло — ставь начиная с %s %s (%s)" % (slots[0].strftime("%H:%M"), label,
+                                                             first.strftime("%H:%M"), label, left)
+
+
+def tt_open(cfg, q, chat, src_day, target, keys, head, now):
+    """После подборки: кнопки «✅ поставил» и ожидание отметки."""
+    w = {"id": src_day, "day": target.isoformat(), "projects": list(keys), "head": head, "btn": None,
+         "nag_msg": None, "nags": 0, "next": (now + tt_nag_every(cfg)).isoformat()}
+    waits = [x for x in q.get("tt_wait") or [] if x["id"] != src_day]
+    text = ("👆 Поставь эти видео в TikTok Studio на %s (время — под каждым видео) и отметь здесь. "
+            "Пока не отметишь — буду напоминать." % tt_when(target, dt.date.fromisoformat(src_day)))
+    try:
+        w["btn"] = tg("sendMessage", {"chat_id": chat, "text": text, "reply_markup": tt_keyboard(cfg, w)}).get("message_id")
+    except TgError as e:
+        log("! кнопки TikTok: %s" % e)
+    waits.append(w)
+    q["tt_wait"] = waits
+
+
+def upfirst(text):
+    return text[:1].upper() + text[1:]
+
+
+def tt_pending_line(cfg, q, now):
+    """Строка в вечернюю подборку: прошлые видео ещё не отмечены."""
+    out = []
+    today = plan.today_local(cfg, now)
+    for w in q.get("tt_wait") or []:
+        if w["projects"]:
+            out.append("⚠️ Ещё не отмечены видео на %s: %s — %s." % (
+                tt_when(dt.date.fromisoformat(w["day"]), today), esc(tt_names(cfg, w)), tt_first_left(cfg, w, now)))
+    return "\n".join(out)
+
+
+def tt_mark(q, src_day, key, field):
+    st = q.setdefault("stats", {}).setdefault(src_day, {}).setdefault(key, {})
+    st[field] = 1
+
+
+def tt_edit(chat, mid, text, kb=None):
+    if not mid:
+        return
+    p = {"chat_id": chat, "message_id": mid, "text": text}
+    if kb:
+        p["reply_markup"] = kb
+    try:
+        tg("editMessageText", p)
+    except TgError as e:
+        if "not modified" not in str(e):
+            log("! правка сообщения TikTok: %s" % e)
+
+
+def tt_close(cfg, chat, w, text):
+    """Ожидание закрыто: кнопки убрать, напоминание заменить итогом."""
+    tt_edit(chat, w.get("btn"), text)
+    if w.get("nag_msg") and w.get("nag_msg") != w.get("btn"):
+        tt_edit(chat, w.get("nag_msg"), text)
+
+
+def tt_confirm(cfg, q, w, key, chat):
+    """Отметка «поставил» по одному аккаунту (key) или по всем (None). -> текст ответа."""
+    keys = [k for k in w["projects"] if key is None or k == key]
+    for k in keys:
+        w["projects"].remove(k)
+        tt_mark(q, w["id"], k, "tt_ok")
+    today = plan.today_local(cfg, utcnow())
+    when = tt_when(dt.date.fromisoformat(w["day"]), today)
+    if not w["projects"]:
+        q["tt_wait"] = [x for x in q.get("tt_wait") or [] if x is not w]
+        tt_close(cfg, chat, w, "✅ TikTok на %s поставлен. Спасибо!" % when)
+        return "✅ Отметил: TikTok на %s поставлен" % when
+    text = "✅ %s — отмечено. Осталось: %s." % (", ".join(pname(cfg, k) for k in keys), tt_names(cfg, w))
+    tt_edit(chat, w.get("btn"), text, tt_keyboard(cfg, w))
+    if w.get("nag_msg") and w.get("nag_msg") != w.get("btn"):
+        tt_edit(chat, w.get("nag_msg"), text, tt_keyboard(cfg, w))
+    return text
+
+
+def tt_pick(it, data):
+    """Кнопки под подборкой TikTok: «✅ аккаунт» и «⏰ напомни позже»."""
+    cfg = settings()
+    q = plan.load()
+    now = utcnow()
+    wid = data[1] if len(data) > 1 else ""
+    what = data[2] if len(data) > 2 else ""
+    w = next((x for x in q.get("tt_wait") or [] if x["id"] == wid), None)
+    if not w:
+        answer_cb(it, "Уже отмечено ✓")
+        try:
+            tg("editMessageReplyMarkup", {"chat_id": it.chat, "message_id": it.msg.get("message_id"),
+                                          "reply_markup": {"inline_keyboard": []}})
+        except TgError:
+            pass
+        return
+    if what == "snooze":
+        at = now + tt_snooze(cfg)
+        at = tt_quiet_end(cfg, at) or at
+        w["next"] = at.isoformat()
+        plan.save(q, now)
+        answer_cb(it, "Напомню в %s" % at.astimezone(plan.my_tz(cfg)).strftime("%H:%M"))
+        tt_edit(it.chat, it.msg.get("message_id"), "⏰ Хорошо, напомню в %s. Видео для TikTok на %s: %s." % (
+            at.astimezone(plan.my_tz(cfg)).strftime("%H:%M"),
+            tt_when(dt.date.fromisoformat(w["day"]), plan.today_local(cfg, now)), tt_names(cfg, w)),
+            tt_keyboard(cfg, w))
+        return
+    if what not in w["projects"]:
+        answer_cb(it, "Уже отмечено ✓")
+        return
+    answer_cb(it, tt_confirm(cfg, q, w, what, it.chat))
+    plan.save(q, now)
+
+
+def tt_text_done(it):
+    """Сообщение «готово» — отметить все ждущие подборки. -> True, если было что отмечать."""
+    cfg = settings()
+    q = plan.load()
+    waits = [w for w in q.get("tt_wait") or [] if w["projects"]]
+    if not waits:
+        return False
+    answers = [tt_confirm(cfg, q, w, None, it.chat) for w in list(waits)]
+    plan.save(q, utcnow())
+    say(it.chat, "\n".join(answers))
+    return True
+
+
+def tt_nag(now=None):
+    """Раз в час (кроме тихих часов) напоминает про неотмеченные видео для TikTok.
+    Когда день публикаций прошёл — закрывает ожидание и считает день пропущенным."""
+    q = plan.load()
+    waits = q.get("tt_wait") or []
+    if not waits:
+        return
+    cfg = settings()
+    now = now or utcnow()
+    chat = q.get("chat")
+    today = plan.today_local(cfg, now)
+    changed = False
+    for w in list(waits):
+        target = dt.date.fromisoformat(w["day"])
+        if not w["projects"]:
+            waits.remove(w)
+            changed = True
+            continue
+        if now >= tt_deadline(cfg, target):
+            waits.remove(w)
+            changed = True
+            for k in w["projects"]:
+                tt_mark(q, w["id"], k, "tt_miss")
+            text = "⌛ Видео для TikTok на %s так и не отмечены (%s) — день в TikTok пропущен. Учту в отчёте." % (
+                target.strftime("%d.%m"), tt_names(cfg, w))
+            tt_close(cfg, chat, w, text)
+            continue
+        if now < dt.datetime.fromisoformat(w["next"]):
+            continue
+        quiet = tt_quiet_end(cfg, now)
+        if quiet:
+            w["next"] = quiet.isoformat()
+            changed = True
+            continue
+        text = "⏰ Видео для TikTok на %s ещё не поставлены: %s. %s.\nПодборка выше ↑ — поставь в TikTok Studio и нажми ✅." % (
+            tt_when(target, today), tt_names(cfg, w), upfirst(tt_first_left(cfg, w, now)))
+        if chat:
+            if w.get("nag_msg"):
+                try:
+                    tg("deleteMessage", {"chat_id": chat, "message_id": w["nag_msg"]})
+                except TgError:
+                    pass
+            p = {"chat_id": chat, "text": text, "reply_markup": tt_keyboard(cfg, w)}
+            if w.get("head"):
+                p["reply_parameters"] = {"message_id": w["head"], "allow_sending_without_reply": True}
+            try:
+                w["nag_msg"] = tg("sendMessage", p).get("message_id")
+            except TgError as e:
+                log("! напоминание TikTok: %s" % e)
+        w["nags"] = w.get("nags", 0) + 1
+        w["next"] = (now + tt_nag_every(cfg)).isoformat()
+        changed = True
+    if changed:
+        q["tt_wait"] = waits
+        plan.save(q, now)
+
+
+def tt_wake(cfg, q):
+    """Когда будильнику разбудить бота ради напоминаний TikTok."""
+    out = []
+    for w in q.get("tt_wait") or []:
+        try:
+            out.append(min(dt.datetime.fromisoformat(w["next"]), tt_deadline(cfg, dt.date.fromisoformat(w["day"]))))
+        except Exception:
+            pass
     return out
 
 
@@ -2031,19 +2332,23 @@ def week_report(q, cfg, now):
     days = [(today - dt.timedelta(days=i)).isoformat() for i in range(7)]
     lines = ["📊 <b>Неделя</b>"]
     for key, pc in plan.projects(cfg).items():
-        ok = fail = tt = 0
+        ok = fail = tt = tt_ok = tt_miss = 0
         for d in days:
             st = (q.get("stats", {}).get(d) or {}).get(key) or {}
             ok += st.get("ig_ok", 0)
             fail += st.get("ig_fail", 0)
             tt += st.get("tt", 0)
+            tt_ok += st.get("tt_ok", 0)
+            tt_miss += st.get("tt_miss", 0)
+        tt_line = ("TikTok поставлено %d из %d дней%s" % (tt_ok, tt_ok + tt_miss, " ⚠️" if tt_miss else " ✅")) \
+            if tt_ok + tt_miss else "TikTok отправил %d" % tt
         ls = library.stats(lib, key)
         aid, state = ig_account(cfg, key)
         ig = ("Instagram %d ✅%s" % (ok, (" · не вышло %d" % fail) if fail else "")) if state in ("ok", "unknown") \
             else ("Instagram ⚠️ нужно переподключить" if state == "broken" else "Instagram не подключён")
         fresh = ("новинок в очереди %d" % ls["fresh"]) if ls["fresh"] else "новинок нет — крутятся по кругу"
-        lines.append("▪️ %s: %s · TikTok отправил %d\n   Библиотека: %d %s, %s" % (
-            esc(pc.get("name") or key), ig, tt, ls["total"], plural(ls["total"], "трек", "трека", "треков"), fresh))
+        lines.append("▪️ %s: %s · %s\n   Библиотека: %d %s, %s" % (
+            esc(pc.get("name") or key), ig, tt_line, ls["total"], plural(ls["total"], "трек", "трека", "треков"), fresh))
         rep_ = insights.report(lib, key, pc.get("name") or key, now, days=7)
         if rep_:
             lines.append("   " + rep_.replace("\n", "\n   "))
@@ -2452,6 +2757,8 @@ def process(mode):
             log("трек от %s, клипов: %d" % (it.user or it.user_id, count))
             do_job(it, lyrics, count, cfg, stt, phrase, autopost=(only or []) if flag else None)
             confirm(it.uid)
+        elif it.kind == "text" and TT_DONE_RE.match(it.text) and tt_text_done(it):
+            confirm(it.uid)
         elif it.kind == "text" and pinbg.links(it.text):
             pin_add(it, pinbg.links(it.text))
             confirm(it.uid)
@@ -2626,6 +2933,7 @@ def set_wake(now=None):
             at = dt.datetime.fromisoformat(x["instagram_at"]) + dt.timedelta(minutes=20)
             if at > now - dt.timedelta(hours=4):
                 cands.append(max(at, soon))
+    cands.extend(tt_wake(cfg, q))
     try:
         r_at = radar_due_at(cfg, now)
         if r_at:
@@ -2650,7 +2958,7 @@ def main(argv):
         traceback.print_exc()
         has_jobs = False
     if mode == "poll":
-        for step in (accounts_check, check_instagram, radar_check, remind, sweep):
+        for step in (accounts_check, check_instagram, radar_check, remind, tt_nag, sweep):
             try:
                 step()
             except Exception:

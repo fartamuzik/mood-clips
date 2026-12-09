@@ -29,6 +29,10 @@
     "19:00",
     "21:00"
   ],
+  "tiktok_post_day": "next",
+  "tiktok_nag_minutes": 60,
+  "tiktok_snooze_hours": 3,
+  "tiktok_quiet": "23:00-09:00",
   "instagram_timezone": "Europe/Moscow",
   "instagram_times": [
     "10:00",
