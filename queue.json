@@ -270,6 +270,142 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-12-3.mp4"
    },
    "track": "t373014204"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-13-1",
+   "project": "vsepodryat",
+   "hook": "Какая разница ну что ты дразнишься?",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-12T05:01:25.063168+00:00",
+   "cta": "Слушай в наушниках",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 20,
+   "media_url": "https://media.zernio.com/temp/1797051741937_8b0fa268af17720f_clip1.mp4",
+   "instagram_post": "6b1cd55fba0e1b357b76866a",
+   "instagram_at": "2026-12-13T10:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-13",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 868668725,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-13-1.mp4"
+   },
+   "track": "t373014221"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-13-2",
+   "project": "vsepodryat",
+   "hook": "Ты не понял, кем она была",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-12T05:01:25.063168+00:00",
+   "cta": "Это про нас с тобой",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 60,
+   "media_url": "https://media.zernio.com/temp/1797051764711_c30521373757d400_clip2.mp4",
+   "instagram_post": "6b1cd5761eab98b38b74767c",
+   "instagram_at": "2026-12-13T15:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-13",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 868669679,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-13-2.mp4"
+   },
+   "track": "t373014197"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-13-3",
+   "project": "vsepodryat",
+   "hook": "Голубоглазая",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-12T05:01:25.063168+00:00",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 1240,
+   "media_url": "https://media.zernio.com/temp/1797051788808_a621cd54ac9ef714_clip3.mp4",
+   "instagram_post": "6b1cd58eb1da1f440d815585",
+   "instagram_at": "2026-12-13T20:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-13",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 868670885,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-13-3.mp4"
+   },
+   "track": "t373014205"
+  },
+  {
+   "id": "a-wvlgari-2026-12-13-1",
+   "project": "wvlgari",
+   "hook": "Приходи ко мне хотя бы во сне",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-12T05:03:11.865972+00:00",
+   "cta": "Слушай в наушниках",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 2650,
+   "media_url": "https://media.zernio.com/temp/1797051831353_60b5330b8348ed67_clip1.mp4",
+   "instagram_post": "6b1cd5b9ba0e1b357b76875e",
+   "instagram_at": "2026-12-13T10:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-13",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 868672833,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-13-1.mp4"
+   },
+   "track": "t373014202"
+  },
+  {
+   "id": "a-wvlgari-2026-12-13-2",
+   "project": "wvlgari",
+   "hook": "Побудь ещё, родная, до утра",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-12T05:03:11.865972+00:00",
+   "cta": "Это про нас с тобой",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 450,
+   "media_url": "https://media.zernio.com/temp/1797051851170_a33ea7c628d5ea5c_clip2.mp4",
+   "instagram_post": "6b1cd5cd1eab98b38b74780c",
+   "instagram_at": "2026-12-13T15:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-13",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 868673667,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-13-2.mp4"
+   },
+   "track": "t373014204"
+  },
+  {
+   "id": "a-wvlgari-2026-12-13-3",
+   "project": "wvlgari",
+   "hook": "Свети другим",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-12T05:03:11.865972+00:00",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 3030,
+   "media_url": "https://media.zernio.com/temp/1797051870141_0d4af82471962012_clip3.mp4",
+   "instagram_post": "6b1cd5e0b1da1f440d815643",
+   "instagram_at": "2026-12-13T20:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-13",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 868674551,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-13-3.mp4"
+   },
+   "track": "t373014208"
   }
  ],
  "tracks": [],
@@ -474,9 +610,35 @@
    "attempts": 0,
    "tried": [],
    "built_at": "2026-12-11T05:03:15.360587+00:00"
+  },
+  {
+   "project": "vsepodryat",
+   "day": "2026-12-13",
+   "tracks": [
+    "t373014221",
+    "t373014197",
+    "t373014205"
+   ],
+   "status": "built",
+   "attempts": 0,
+   "tried": [],
+   "built_at": "2026-12-12T05:01:25.063168+00:00"
+  },
+  {
+   "project": "wvlgari",
+   "day": "2026-12-13",
+   "tracks": [
+    "t373014202",
+    "t373014204",
+    "t373014208"
+   ],
+   "status": "built",
+   "attempts": 0,
+   "tried": [],
+   "built_at": "2026-12-12T05:03:11.865972+00:00"
   }
  ],
- "wake_at": "2026-12-12T05:00:00+00:00",
+ "wake_at": "2026-12-12T05:02:27+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
