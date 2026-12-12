@@ -1,27 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-11-1",
-   "project": "vsepodryat",
-   "hook": "Ты не понял, кем она была",
-   "file_id": "BAACAgIAAxkDAAIF5Wsb8-8CDVPqdo1BpUyU5SyTVLneAALwqQAC13fgSK8quqYl_nziPQQ",
-   "msg_id": null,
-   "created": "2026-12-10T05:01:37.057150+00:00",
-   "cta": "Какая строчка про тебя?",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 210,
-   "media_url": "https://media.zernio.com/temp/1796878935786_4fc1b4a2a5ca2975_clip1.mp4",
-   "instagram_post": "6b1a3258bb03b34508e7c59b",
-   "instagram_at": "2026-12-11T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-11",
-   "tt_via": "telegram",
-   "track": "t373014206",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-11-2",
    "project": "vsepodryat",
    "hook": "Недотрога моя, недотрога",
@@ -66,27 +45,6 @@
    "track": "t373014205",
    "tiktok_done": true,
    "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-11-1",
-   "project": "wvlgari",
-   "hook": "Плачь и не звони —",
-   "file_id": "BAACAgIAAxkDAAIF6Gsb8_mRmm5W94lZbaEbsevKzmKPAAL0qQAC13fgSOkmQSTtEai4PQQ",
-   "msg_id": null,
-   "created": "2026-12-10T05:03:04.050754+00:00",
-   "cta": "Какая строчка про тебя?",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 1660,
-   "media_url": "https://media.zernio.com/temp/1796879018133_3ad48392f8d8a5c5_clip1.mp4",
-   "instagram_post": "6b1a32ab253a131d308309fb",
-   "instagram_at": "2026-12-11T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-11",
-   "tt_via": "telegram",
-   "track": "t373014209",
-   "ig_checked": true,
-   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-11-2",
@@ -413,7 +371,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-11",
  "reminded_at": "2026-12-11T13:00:28.047189+00:00",
- "accounts_checked": "2026-12-12T06:10:33.470932+00:00",
+ "accounts_checked": "2026-12-12T07:11:26.562032+00:00",
  "alerts": {},
  "swept": "2026-12-12T04:02:28.989035+00:00",
  "slots": [
@@ -638,7 +596,7 @@
    "built_at": "2026-12-12T05:03:11.865972+00:00"
   }
  ],
- "wake_at": "2026-12-12T07:10:34+00:00",
+ "wake_at": "2026-12-12T07:21:28+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -727,19 +685,19 @@
    ],
    "head": 1508,
    "btn": 1515,
-   "nag_msg": 1523,
-   "nags": 7,
-   "next": "2026-12-12T07:10:34.304673+00:00"
+   "nag_msg": 1524,
+   "nags": 8,
+   "next": "2026-12-12T08:11:27.157898+00:00"
   }
  ],
  "vk": {
-  "t": "TfpoMq8tWSfpxq1PlACS-dhMyHCmQOJdYA1b6kwfPbMB4Mg2gRbmkTa7UDYTSbTqRdvmocYfhQTLCLHbj2xI-KaZt5FIKVmkkCvD7c6DPw_Ipvdfrt7TwbsANdP-LjkUystBNbQN5EQXihrnRGUZVeOhPfE4irgHG0F-_w8Duyt49jNUiW95hkwYmle222W8sC31Ebw7CRmXIhIrktX1po5NDmIL7y__23YcUkxA--6cJBvZjFYjArBPoP7L9d5KCKDIZaPpmnyRe4xeocu1KT_T2Hcc_DyYqYqtu7waDX5PjYLUpfmqDfRAhV_HTwgIx3elPjlEcLGiNpZN_TQJe-TCcXSGXVn4l019Nd8Iqov2zcWXJ-iNnjnYLk98qTxDM2Dhp-O9rFEpX_UZwbYpcRHGkR566b9bTbkZVH2XOHkVyGMOXP3zfUwVuENLqeIfYs_ANQq9d24LqeW7d9uSdSkIxJe8mPoYCYNtja7oEE1dr0JqwGRrEyyk99HXsg-sUsKOFAlZ3H8zJzFmMg",
+  "t": "Di0pDgjYf4WfYuBiwjOW2AeSFMYeVDoj-C0WlnXoUSIuEOu8v-k4IVsUihY_U4uNhjfGUF8UGJ-jNjzPcFq9pGGYbn4lVbWn_yTMGltmZ3YsbVGVenqMmTzyCiF57OWbSgDjK0s5TdIZWGFuIDCkTe-koW5sjxfAn3SBeIfNSLCQSOQanTsEq8BP5-88EHgfZWPoKfE2YmYMkgYv6hLC2CI9QZ5g1HA1yvTwaUeGWMR690km7uL_6xLiKm8au73MyX6KhDN3lqbr-_SaZBKCvKuIRmDGJUeOiwMdWfwYZcvVYaIWyrEXbHnyDdiCACeLLFuwc69o58IPPmR7fq-ducudGTg6PdKaiKMll-bLPa9pRMrRiDSdtcgM4jLG68AjYzxIJ_gqLBw2sHnrVbQy88z_zzompMQGcY_CNsSuoW7jH2sXQdBRuo6t4qCixTK_CwPLzbxdJb1ZZH86HssHa-terXxCOFwHrG3pSmmeM_iNcl-7kYZsjCV6kQKWOPvmM-Ht3TON0XgsFHKSzQ",
   "user_id": 456808190,
   "scope": [
    "vkid.personal_info"
   ],
   "since": "2026-12-09T17:34:27.059414+00:00",
-  "refreshed": "2026-12-11T10:36:34.758756+00:00",
+  "refreshed": "2026-12-12T07:11:28.139936+00:00",
   "groups": {}
  }
 }
