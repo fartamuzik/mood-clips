@@ -578,7 +578,8 @@
   "2026-12-12": {
    "vsepodryat": {
     "ig_ok": 3,
-    "tt": 3
+    "tt": 3,
+    "tt_ok": 1
    },
    "wvlgari": {
     "ig_ok": 3,
@@ -596,7 +597,6 @@
    "id": "2026-12-12",
    "day": "2026-12-13",
    "projects": [
-    "vsepodryat",
     "wvlgari"
    ],
    "head": 1530,
