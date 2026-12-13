@@ -275,7 +275,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-12",
  "reminded_at": "2026-12-12T13:00:31.294952+00:00",
- "accounts_checked": "2026-12-13T03:01:26.054384+00:00",
+ "accounts_checked": "2026-12-13T04:02:33.990138+00:00",
  "alerts": {},
  "swept": "2026-12-13T02:00:32.580983+00:00",
  "slots": [
@@ -500,7 +500,7 @@
    "built_at": "2026-12-12T05:03:11.865972+00:00"
   }
  ],
- "wake_at": "2026-12-13T04:01:26+00:00",
+ "wake_at": "2026-12-13T05:00:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -601,19 +601,19 @@
    ],
    "head": 1530,
    "btn": 1537,
-   "nag_msg": 1542,
-   "nags": 4,
-   "next": "2026-12-13T04:01:26.967906+00:00"
+   "nag_msg": 1543,
+   "nags": 5,
+   "next": "2026-12-13T05:02:34.565093+00:00"
   }
  ],
  "vk": {
-  "t": "Di0pDgjYf4WfYuBiwjOW2AeSFMYeVDoj-C0WlnXoUSIuEOu8v-k4IVsUihY_U4uNhjfGUF8UGJ-jNjzPcFq9pGGYbn4lVbWn_yTMGltmZ3YsbVGVenqMmTzyCiF57OWbSgDjK0s5TdIZWGFuIDCkTe-koW5sjxfAn3SBeIfNSLCQSOQanTsEq8BP5-88EHgfZWPoKfE2YmYMkgYv6hLC2CI9QZ5g1HA1yvTwaUeGWMR690km7uL_6xLiKm8au73MyX6KhDN3lqbr-_SaZBKCvKuIRmDGJUeOiwMdWfwYZcvVYaIWyrEXbHnyDdiCACeLLFuwc69o58IPPmR7fq-ducudGTg6PdKaiKMll-bLPa9pRMrRiDSdtcgM4jLG68AjYzxIJ_gqLBw2sHnrVbQy88z_zzompMQGcY_CNsSuoW7jH2sXQdBRuo6t4qCixTK_CwPLzbxdJb1ZZH86HssHa-terXxCOFwHrG3pSmmeM_iNcl-7kYZsjCV6kQKWOPvmM-Ht3TON0XgsFHKSzQ",
+  "t": "F2EPyURetUIrl09gHcBv5v-SX6q2nZ2aYZLZ5myGeYXUwbL51IGgMQbEczTMz6T3a0TyEczyNtZW6vymRmbs1_qgWf4avddBCeT7U6U81odmOfrnwpdkUVnUcfSx3OW92buP0ACUXBJH-tE66OX7OtbA45wdbetKg4rEHljThrhuBZbZPZpzU6bkRBQ0MEgWwW8mQuuVL7nDmPuUskb2VvhcHFhGERdDCqIPUaQSmgAqVh7bwivLxMe0q0U-PXJUQbhf4YkZGUelqLTqeg-KdzeyBunlmCZzfM_m6le1U1tG_SFagmdwDImeMRKwpVShbCyrzno1biZt641kk68xf6uH38dkC2-29-FQLAASrngwKFLkkWDz1yvaAxRlcmjoBpv1XrD4TqV5-rGfKFoL3xGSeGnV_TCoicD_rWzHjeFHivOBBwTCP8Pl0LnQA-jMTFKTIj9rZ3dU_3VMGeLLrgUnEMnhJZmqQEoowXTmErpA1D52MbCx-3SSMqQxjgQSwcVQuntWGcG5IZI_Vw",
   "user_id": 456808190,
   "scope": [
    "vkid.personal_info"
   ],
   "since": "2026-12-09T17:34:27.059414+00:00",
-  "refreshed": "2026-12-12T07:11:28.139936+00:00",
+  "refreshed": "2026-12-13T04:02:35.166913+00:00",
   "groups": {}
  }
 }
