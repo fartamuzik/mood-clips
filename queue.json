@@ -573,7 +573,7 @@
    "built_at": "2026-12-13T05:19:16.782792+00:00"
   }
  ],
- "wake_at": "2026-12-13T14:00:25+00:00",
+ "wake_at": "2026-12-13T17:20:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -668,7 +668,8 @@
    },
    "wvlgari": {
     "ig_ok": 2,
-    "tt": 3
+    "tt": 3,
+    "tt_ok": 1
    }
   }
  },
@@ -677,20 +678,7 @@
   "project": "vsepodryat",
   "until": "2026-12-06T06:50:19.381642+00:00"
  },
- "tt_wait": [
-  {
-   "id": "2026-12-13",
-   "day": "2026-12-14",
-   "projects": [
-    "wvlgari"
-   ],
-   "head": 1545,
-   "btn": 1553,
-   "nag_msg": null,
-   "nags": 0,
-   "next": "2026-12-13T14:00:25.456966+00:00"
-  }
- ],
+ "tt_wait": [],
  "vk": {
   "t": "F2EPyURetUIrl09gHcBv5v-SX6q2nZ2aYZLZ5myGeYXUwbL51IGgMQbEczTMz6T3a0TyEczyNtZW6vymRmbs1_qgWf4avddBCeT7U6U81odmOfrnwpdkUVnUcfSx3OW92buP0ACUXBJH-tE66OX7OtbA45wdbetKg4rEHljThrhuBZbZPZpzU6bkRBQ0MEgWwW8mQuuVL7nDmPuUskb2VvhcHFhGERdDCqIPUaQSmgAqVh7bwivLxMe0q0U-PXJUQbhf4YkZGUelqLTqeg-KdzeyBunlmCZzfM_m6le1U1tG_SFagmdwDImeMRKwpVShbCyrzno1biZt641kk68xf6uH38dkC2-29-FQLAASrngwKFLkkWDz1yvaAxRlcmjoBpv1XrD4TqV5-rGfKFoL3xGSeGnV_TCoicD_rWzHjeFHivOBBwTCP8Pl0LnQA-jMTFKTIj9rZ3dU_3VMGeLLrgUnEMnhJZmqQEoowXTmErpA1D52MbCx-3SSMqQxjgQSwcVQuntWGcG5IZI_Vw",
   "user_id": 456808190,
