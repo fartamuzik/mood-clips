@@ -381,6 +381,29 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-16-3.mp4"
    },
    "track": "t373014252"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-16-3",
+   "project": "vsepodryat",
+   "hook": "Какая разница ну что ты дразнишься?",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-15T05:19:49.609924+00:00",
+   "cta": "Кому посвятишь этот трек?",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 20,
+   "media_url": "https://media.zernio.com/temp/1797312036658_9b6cbf4649f1a519_clip3.mp4",
+   "instagram_post": "6b20ce267855f4988a085331",
+   "instagram_at": "2026-12-16T20:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-16",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 883443807,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-16-3.mp4"
+   },
+   "track": "t373014221"
   }
  ],
  "tracks": [],
@@ -673,11 +696,11 @@
     "t373014246",
     "t373014221"
    ],
-   "status": "retry",
+   "status": "built",
    "attempts": 1,
    "tried": [],
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
-   "next_try": "2026-12-15T05:17:02.145425+00:00"
+   "next_try": "2026-12-15T05:17:02.145425+00:00",
+   "built_at": "2026-12-15T05:19:49.609924+00:00"
   },
   {
    "project": "wvlgari",
@@ -693,7 +716,7 @@
    "built_at": "2026-12-15T05:04:10.189833+00:00"
   }
  ],
- "wake_at": "2026-12-15T05:00:00+00:00",
+ "wake_at": "2026-12-15T06:09:28+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
