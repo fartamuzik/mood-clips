@@ -27,8 +27,8 @@
    ],
    "note_id": 1375,
    "score": {
-    "posts": 6,
-    "views": 117.0,
+    "posts": 7,
+    "views": 129.4,
     "w": 2.0
    },
    "timing": {
@@ -207,9 +207,9 @@
    ],
    "note_id": 1377,
    "score": {
-    "posts": 4,
-    "views": 27.2,
-    "w": 0.71
+    "posts": 5,
+    "views": 21.8,
+    "w": 0.61
    },
    "timing": {
     "lines": [
@@ -311,9 +311,9 @@
    ],
    "note_id": 1378,
    "score": {
-    "posts": 3,
-    "views": 88.3,
-    "w": 0.82
+    "posts": 4,
+    "views": 97.5,
+    "w": 0.76
    },
    "timing": {
     "lines": [
@@ -410,7 +410,7 @@
    "score": {
     "posts": 2,
     "views": 128.5,
-    "w": 1.19
+    "w": 1.0
    },
    "timing": {
     "lines": [
@@ -513,8 +513,8 @@
    "note_id": 1380,
    "score": {
     "posts": 3,
-    "views": 127.3,
-    "w": 1.18
+    "views": 127.7,
+    "w": 1.0
    },
    "timing": {
     "lines": [
@@ -582,8 +582,8 @@
    ],
    "note_id": 1381,
    "score": {
-    "posts": 4,
-    "views": 0.5,
+    "posts": 5,
+    "views": 0.4,
     "w": 0.5
    },
    "timing": {
@@ -679,7 +679,7 @@
    "score": {
     "posts": 5,
     "views": 50.0,
-    "w": 1.29
+    "w": 1.39
    },
    "timing": {
     "lines": [
@@ -1180,7 +1180,12 @@
      "фраз в голосе: 3 (строк 8)"
     ]
    },
-   "timing_v": 1
+   "timing_v": 1,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014246",
@@ -1282,7 +1287,12 @@
      "фраз в голосе: 4 (строк 8)"
     ]
    },
-   "timing_v": 1
+   "timing_v": 1,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014248",
@@ -1388,7 +1398,12 @@
      "фраз в голосе: 8 (строк 8)"
     ]
    },
-   "timing_v": 1
+   "timing_v": 1,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014250",
@@ -1490,7 +1505,12 @@
      "фраз в голосе: 11 (строк 8)"
     ]
    },
-   "timing_v": 1
+   "timing_v": 1,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   },
   {
    "id": "t373014252",
@@ -1596,7 +1616,12 @@
      "фраз в голосе: 4 (строк 8)"
     ]
    },
-   "timing_v": 1
+   "timing_v": 1,
+   "score": {
+    "posts": 0,
+    "views": null,
+    "w": 1.0
+   }
   }
  ],
  "posts": {
@@ -1608,14 +1633,14 @@
    "day": "2026-12-07",
    "at": "2026-12-07T10:00:00+03:00",
    "opening": "как раньше",
-   "views": 14,
+   "views": 15,
    "reach": 6,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "watch": 7704,
-   "skip": 66.7,
+   "watch": 6896,
+   "skip": 71.4,
    "dur": 30,
    "published": "2026-12-07T07:03:23.000Z"
   },
@@ -1836,14 +1861,14 @@
    "day": "2026-12-09",
    "at": "2026-12-09T10:00:00+03:00",
    "opening": "как раньше",
-   "views": 163,
+   "views": 164,
    "reach": 133,
    "likes": 12,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "watch": 7225,
-   "skip": 47.9,
+   "watch": 7180,
+   "skip": 48.3,
    "dur": 30,
    "published": "2026-12-09T07:03:16.000Z"
   },
@@ -2102,14 +2127,14 @@
    "day": "2026-12-11",
    "at": "2026-12-11T20:00:00+03:00",
    "opening": "как раньше",
-   "views": 13,
-   "reach": 6,
+   "views": 16,
+   "reach": 7,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "watch": 10656,
-   "skip": 66.7,
+   "watch": 9856,
+   "skip": 57.1,
    "dur": 30,
    "published": "2026-12-11T17:05:25.000Z"
   },
@@ -2160,7 +2185,7 @@
    "at": "2026-12-11T20:00:00+03:00",
    "opening": "как раньше",
    "views": 131,
-   "reach": 121,
+   "reach": 122,
    "likes": 4,
    "comments": 0,
    "shares": 3,
@@ -2184,7 +2209,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "watch": 7041,
+   "watch": 6370,
    "skip": 57.1,
    "dur": 29,
    "published": "2026-12-12T07:03:47.000Z"
@@ -2197,14 +2222,14 @@
    "day": "2026-12-12",
    "at": "2026-12-12T15:00:00+03:00",
    "opening": "как раньше",
-   "views": 120,
-   "reach": 112,
+   "views": 121,
+   "reach": 113,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "watch": 3773,
-   "skip": 66.7,
+   "watch": 3733,
+   "skip": 67,
    "dur": 21,
    "published": "2026-12-12T12:04:31.000Z"
   },
@@ -2216,14 +2241,14 @@
    "day": "2026-12-12",
    "at": "2026-12-12T20:00:00+03:00",
    "opening": "сразу",
-   "views": 151,
-   "reach": 121,
+   "views": 152,
+   "reach": 123,
    "likes": 7,
    "comments": 0,
    "shares": 2,
    "saves": 2,
-   "watch": 5913,
-   "skip": 61.2,
+   "watch": 5805,
+   "skip": 62.3,
    "dur": 22,
    "published": "2026-12-12T17:06:03.000Z"
   },
@@ -2241,7 +2266,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "watch": 3764,
+   "watch": 3799,
    "skip": 66.4,
    "dur": 28,
    "published": "2026-12-12T07:04:20.000Z"
@@ -2298,7 +2323,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "watch": 46645,
+   "watch": 42127,
    "skip": 25,
    "dur": 20,
    "published": "2026-12-13T07:01:53.000Z"
@@ -2311,14 +2336,14 @@
    "day": "2026-12-13",
    "at": "2026-12-13T15:00:00+03:00",
    "opening": "сразу",
-   "views": 175,
-   "reach": 134,
-   "likes": 12,
+   "views": 216,
+   "reach": 167,
+   "likes": 13,
    "comments": 0,
    "shares": 2,
    "saves": 4,
-   "watch": 8959,
-   "skip": 58.4,
+   "watch": 8468,
+   "skip": 59.8,
    "dur": 30,
    "published": "2026-12-13T12:03:54.000Z"
   },
@@ -2330,14 +2355,14 @@
    "day": "2026-12-13",
    "at": "2026-12-13T20:00:00+03:00",
    "opening": "как раньше",
-   "views": 120,
-   "reach": 110,
+   "views": 122,
+   "reach": 113,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "watch": 4486,
-   "skip": 63.7,
+   "watch": 4471,
+   "skip": 64,
    "dur": null,
    "published": "2026-12-13T17:07:20.000Z"
   },
@@ -2349,14 +2374,14 @@
    "day": "2026-12-13",
    "at": "2026-12-13T10:00:00+03:00",
    "opening": "как раньше",
-   "views": 122,
-   "reach": 114,
+   "views": 123,
+   "reach": 116,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "watch": 6631,
-   "skip": 75.9,
+   "watch": 6739,
+   "skip": 76.1,
    "dur": 30,
    "published": "2026-12-13T07:02:45.000Z"
   },
@@ -2406,14 +2431,14 @@
    "day": "2026-12-14",
    "at": "2026-12-14T10:00:00+03:00",
    "opening": "сразу",
-   "views": 1,
-   "reach": 0,
-   "likes": 1,
+   "views": 161,
+   "reach": 129,
+   "likes": 13,
    "comments": 0,
    "shares": 0,
-   "saves": 0,
-   "watch": 0,
-   "skip": 0,
+   "saves": 5,
+   "watch": 7776,
+   "skip": 48.8,
    "dur": 28,
    "published": "2026-12-14T07:02:39.000Z"
   },
@@ -2424,7 +2449,17 @@
    "part": "Припев",
    "day": "2026-12-14",
    "at": "2026-12-14T15:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 139,
+   "reach": 119,
+   "likes": 8,
+   "comments": 0,
+   "shares": 0,
+   "saves": 3,
+   "watch": 5955,
+   "skip": 62.7,
+   "dur": 21,
+   "published": "2026-12-14T12:03:09.000Z"
   },
   "6b1e271649a62a099a6d5079": {
    "project": "vsepodryat",
@@ -2433,7 +2468,17 @@
    "part": "Припев",
    "day": "2026-12-14",
    "at": "2026-12-14T20:00:00+03:00",
-   "opening": "сразу"
+   "opening": "сразу",
+   "views": 10,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 19057,
+   "skip": 50,
+   "dur": 29,
+   "published": "2026-12-14T17:02:54.000Z"
   },
   "6b1e2af72c2a4889d6ba83f9": {
    "project": "wvlgari",
@@ -2443,14 +2488,14 @@
    "day": "2026-12-14",
    "at": "2026-12-14T10:00:00+03:00",
    "opening": "сразу",
-   "views": 1,
-   "reach": 0,
-   "likes": 0,
+   "views": 203,
+   "reach": 188,
+   "likes": 10,
    "comments": 0,
-   "shares": 0,
-   "saves": 0,
-   "watch": 0,
-   "skip": 0,
+   "shares": 2,
+   "saves": 2,
+   "watch": 4635,
+   "skip": 56.9,
    "dur": 27,
    "published": "2026-12-14T07:02:38.000Z"
   },
@@ -2461,7 +2506,17 @@
    "part": "Припев",
    "day": "2026-12-14",
    "at": "2026-12-14T15:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 26,
+   "reach": 20,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 2625,
+   "skip": 66.7,
+   "dur": 30,
+   "published": "2026-12-14T12:01:16.000Z"
   },
   "6b1e2b2009589fdaaa80d8f9": {
    "project": "wvlgari",
@@ -2470,7 +2525,17 @@
    "part": "Припев",
    "day": "2026-12-14",
    "at": "2026-12-14T20:00:00+03:00",
-   "opening": "сразу"
+   "opening": "сразу",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 0,
+   "skip": 0,
+   "dur": 23,
+   "published": "2026-12-14T17:02:01.000Z"
   },
   "6b1f7897a04840941fd2a2a2": {
    "project": "vsepodryat",
@@ -2581,5 +2646,5 @@
    "opening": "сразу"
   }
  },
- "stats_synced": "2026-12-14T10:21:28.549260+00:00"
+ "stats_synced": "2026-12-15T07:20:28.927184+00:00"
 }
