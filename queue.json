@@ -54,7 +54,7 @@
    "id": "a-vsepodryat-2026-12-16-1",
    "project": "vsepodryat",
    "hook": "Ты кайфовая как Бали",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGVWsii3xes8t-jCHo84bA3O34hSOvAAIOqgACyqcRSfT73z5pLUixPQQ",
    "msg_id": null,
    "created": "2026-12-15T05:02:02.145425+00:00",
    "cta": "Сохрани на вечер, когда накроет",
@@ -67,18 +67,15 @@
    "ig_via": "zernio",
    "tiktok_day": "2026-12-16",
    "tt_via": "telegram",
-   "asset": {
-    "id": 883385065,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-16-1.mp4"
-   },
    "track": "t373014244",
-   "ig_checked": true
+   "ig_checked": true,
+   "tiktok_done": true
   },
   {
    "id": "a-vsepodryat-2026-12-16-2",
    "project": "vsepodryat",
    "hook": "Не смотри на меня не смотри",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGVmsii4KEqP4KSt6TEmMOh9y5cw7oAAIPqgACyqcRSYnDdWlh1KTxPQQ",
    "msg_id": null,
    "created": "2026-12-15T05:02:02.145425+00:00",
    "cta": "Какая строчка про тебя?",
@@ -91,18 +88,15 @@
    "ig_via": "zernio",
    "tiktok_day": "2026-12-16",
    "tt_via": "telegram",
-   "asset": {
-    "id": 883388265,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-16-2.mp4"
-   },
    "track": "t373014246",
-   "ig_checked": true
+   "ig_checked": true,
+   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-16-1",
    "project": "wvlgari",
    "hook": "Не отпускаю не отпускаю е",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGWGsii4zk6uJeRMaHCzXdVs3LRK3CAAIRqgACyqcRSWZhn9W1bpW7PQQ",
    "msg_id": null,
    "created": "2026-12-15T05:04:10.189833+00:00",
    "cta": "Сохрани на вечер, когда накроет",
@@ -115,18 +109,15 @@
    "ig_via": "zernio",
    "tiktok_day": "2026-12-16",
    "tt_via": "telegram",
-   "asset": {
-    "id": 883393237,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-16-1.mp4"
-   },
    "track": "t373014248",
-   "ig_checked": true
+   "ig_checked": true,
+   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-16-2",
    "project": "wvlgari",
    "hook": "Забираешь всё когда уходишь е",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGWWsii5R8UimEytM2lfUJKiz5mV99AAISqgACyqcRSUOtXpUJFfHJPQQ",
    "msg_id": null,
    "created": "2026-12-15T05:04:10.189833+00:00",
    "cta": "Какая строчка про тебя?",
@@ -139,18 +130,15 @@
    "ig_via": "zernio",
    "tiktok_day": "2026-12-16",
    "tt_via": "telegram",
-   "asset": {
-    "id": 883397132,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-16-2.mp4"
-   },
    "track": "t373014250",
-   "ig_checked": true
+   "ig_checked": true,
+   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-16-3",
    "project": "wvlgari",
    "hook": "У-у ты моё обезболивающее",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGWmsii5n1puIryvFVljtNRT0Q_9_jAAITqgACyqcRSYVpHvmKyLE1PQQ",
    "msg_id": null,
    "created": "2026-12-15T05:04:10.189833+00:00",
    "cta": "Кому посвятишь этот трек?",
@@ -167,13 +155,14 @@
     "id": 883401443,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-16-3.mp4"
    },
-   "track": "t373014252"
+   "track": "t373014252",
+   "tiktok_done": true
   },
   {
    "id": "a-vsepodryat-2026-12-16-3",
    "project": "vsepodryat",
    "hook": "Какая разница ну что ты дразнишься?",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGV2sii4YAAQY9K1CR1fl0YYJPSq7GpQACEKoAAsqnEUkqA4OhkNLjlT0E",
    "msg_id": null,
    "created": "2026-12-15T05:19:49.609924+00:00",
    "cta": "Кому посвятишь этот трек?",
@@ -190,7 +179,8 @@
     "id": 883443807,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-16-3.mp4"
    },
-   "track": "t373014221"
+   "track": "t373014221",
+   "tiktok_done": true
   },
   {
    "id": "a-vsepodryat-2026-12-17-1",
@@ -332,8 +322,8 @@
  "tracks": [],
  "chat": 899857391,
  "short_alert": "2026-12-05",
- "reminded": "2026-12-15",
- "reminded_at": "2026-12-15T13:04:29.362263+00:00",
+ "reminded": "2026-12-16",
+ "reminded_at": "2026-12-16T13:00:38.892734+00:00",
  "accounts_checked": "2026-12-16T12:16:26.193998+00:00",
  "alerts": {},
  "swept": "2026-12-15T17:20:28.567198+00:00",
@@ -665,7 +655,7 @@
    "built_at": "2026-12-16T05:03:13.765380+00:00"
   }
  ],
- "wake_at": "2026-12-16T13:00:00+00:00",
+ "wake_at": "2026-12-16T13:16:27+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -788,10 +778,12 @@
   },
   "2026-12-16": {
    "vsepodryat": {
-    "ig_ok": 2
+    "ig_ok": 2,
+    "tt": 3
    },
    "wvlgari": {
-    "ig_ok": 2
+    "ig_ok": 2,
+    "tt": 3
    }
   }
  },
@@ -813,6 +805,19 @@
    "nag_msg": 1619,
    "nags": 13,
    "next": "2026-12-16T13:16:27.745103+00:00"
+  },
+  {
+   "id": "2026-12-16",
+   "day": "2026-12-17",
+   "projects": [
+    "vsepodryat",
+    "wvlgari"
+   ],
+   "head": 1620,
+   "btn": 1627,
+   "nag_msg": null,
+   "nags": 0,
+   "next": "2026-12-16T14:00:38.892734+00:00"
   }
  ],
  "vk": {
