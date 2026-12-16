@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-15-3",
-   "project": "vsepodryat",
-   "hook": "Ты не понял, кем она была",
-   "file_id": null,
-   "msg_id": null,
-   "created": "2026-12-14T05:01:48.353710+00:00",
-   "cta": "Сохрани на вечер, когда накроет",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 210,
-   "media_url": "https://media.zernio.com/temp/1797224695613_5cfce4400d273522_clip3.mp4",
-   "instagram_post": "6b1f78fb03a28721c16577dc",
-   "instagram_at": "2026-12-15T20:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-15",
-   "tt_via": "telegram",
-   "asset": {
-    "id": 877915283,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-15-3.mp4"
-   },
-   "track": "t373014206",
-   "tiktok_done": true,
-   "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-15-3",
-   "project": "wvlgari",
-   "hook": "Свети другим",
-   "file_id": "BAACAgIAAxkDAAIGRGshOvcXAQ5OIc0SBDHCjpFqCzxhAALzsAAC3q0ISYilH16zEDdePQQ",
-   "msg_id": null,
-   "created": "2026-12-14T05:05:00.871973+00:00",
-   "cta": "Сохрани на вечер, когда накроет",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 3030,
-   "media_url": "https://media.zernio.com/temp/1797224803839_c75b7a725bb7d205_clip3.mp4",
-   "instagram_post": "6b1f7964e177adb744223054",
-   "instagram_at": "2026-12-15T20:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-15",
-   "tt_via": "telegram",
-   "asset": {
-    "id": 877920624,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-15-3.mp4"
-   },
-   "track": "t373014208",
-   "tiktok_done": true,
-   "ig_checked": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-16-1",
    "project": "vsepodryat",
    "hook": "Ты кайфовая как Бали",
@@ -655,7 +605,7 @@
    "built_at": "2026-12-16T05:03:13.765380+00:00"
   }
  ],
- "wake_at": "2026-12-16T17:20:00+00:00",
+ "wake_at": "2026-12-16T17:24:59+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -821,13 +771,13 @@
   }
  ],
  "vk": {
-  "t": "432tRBD7ZH2r5jFp7b0Xd7wPi92Yddh4yAFtCAHXdURfNv47p0x4c8YPWMWlH8d8v0PvIrQjuBO7eVhEVtGJkObNvHg0mPPnPbNi1EuhtvYYa3JjpekyV9R7Nzx6CKMI3FVzV3wP02E1WctsnvbNiI9KSD80WOx5fVFDaty_lFsoqaE_CW6qFEvuMjw-n98Qh6rIwkM26y5EFuKJbyPW43jeRf-K2nVMtvz2A48tbH1G9makuyAZpDMhGQ2ZsckRYfNZt_znU31PROaspFys4SudKG-h4GYwRmcGdc5aCPlu9Ot6UIM2SsZQX8s_COJSB_xagwoDDc3zhyxPViP1D7amblJnp9u71ACcshiaCwzM5SBBDLjZyUBWJkkIXtCxYgZjbhQgb8JyVudwPI0RRW0hAY9mIBZtVz5CjJ2bcA8XK2ErEF24G3wenqAIZUE4HNBhD4w2q-XJwVa477B5OP2Ut6ZQBnx2AdTeEs-GbcmEcK6eUYb3mrD5xtOpbwO1tcc12BaFj5sOpH-EWA",
+  "t": "tCbBYGnp3ugyKBL6PSch9i-DKiol1s5RxOWBEF-KDMSlQtpffVhPsFoQPIRfUA5xxkTj9xIQedH20IoRX_EluGMJHVHTqxb-LCVx2HUONtfO0Ioxf3eYMEagWgr5g97JikqaoedRnpVgvKW7oddo-Fv2-NJUn4Iv6Lo7ux_Q3G-rRKjBToIete8ULoVykkjJNugFAhj0trb1Pr1rmLzxcSAPPSSK2o7HS0hm65nrxFSCayKg5AkLAtmux-yV3ad5vJcIgtyjxEZDnAVsTQsDL7Y3L1VSbGoHBseAHKwd9aWUjukLcDNOp1h-Vp2lY9dJwhhAkmOkX6NG4pIsx7Dz3BMy9URcXPTih7WjGdL-pWEMRmdOGhw5a4rRt-6LOwZb_gHBJ2-09W-lpsOfBPDFsM1a4wM-o6A0bjTufir1NeGPuFnWlTVgSu0GLTAUx21a3L0jE4gPxP_V8ZpFmxIiRdiqjavanJGeUZNYgeBjWJHa5YrNPpophacOwTVQDjTIY1FmWpEpuOgpLBA0kg",
   "user_id": 456808190,
   "scope": [
    "vkid.personal_info"
   ],
   "since": "2026-12-09T17:34:27.059414+00:00",
-  "refreshed": "2026-12-15T20:21:37.779617+00:00",
+  "refreshed": "2026-12-16T17:14:58.180673+00:00",
   "groups": {}
  }
 }
