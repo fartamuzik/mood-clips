@@ -106,7 +106,8 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-16-3.mp4"
    },
    "track": "t373014252",
-   "tiktok_done": true
+   "tiktok_done": true,
+   "ig_checked": true
   },
   {
    "id": "a-vsepodryat-2026-12-16-3",
@@ -130,7 +131,8 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-16-3.mp4"
    },
    "track": "t373014221",
-   "tiktok_done": true
+   "tiktok_done": true,
+   "ig_checked": true
   },
   {
    "id": "a-vsepodryat-2026-12-17-1",
@@ -274,7 +276,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-16",
  "reminded_at": "2026-12-16T13:00:38.892734+00:00",
- "accounts_checked": "2026-12-16T16:20:26.290023+00:00",
+ "accounts_checked": "2026-12-16T17:25:31.352974+00:00",
  "alerts": {},
  "swept": "2026-12-16T14:01:28.226048+00:00",
  "slots": [
@@ -605,7 +607,7 @@
    "built_at": "2026-12-16T05:03:13.765380+00:00"
   }
  ],
- "wake_at": "2026-12-16T17:24:59+00:00",
+ "wake_at": "2026-12-16T20:30:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -728,11 +730,11 @@
   },
   "2026-12-16": {
    "vsepodryat": {
-    "ig_ok": 2,
+    "ig_ok": 3,
     "tt": 3
    },
    "wvlgari": {
-    "ig_ok": 2,
+    "ig_ok": 3,
     "tt": 3
    }
   }
