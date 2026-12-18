@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-17-1",
-   "project": "vsepodryat",
-   "hook": "А ты горячая, желанная",
-   "file_id": "BAACAgIAAxkDAAIGbWsj3PTgtI1S-jQLNE_z7_kSvcq5AAJkrQACXgUhSdqlJmzRD0cePQQ",
-   "msg_id": null,
-   "created": "2026-12-16T05:01:55.698321+00:00",
-   "cta": "Кому посвятишь этот трек?",
-   "part": "Припев",
-   "opening": "как раньше",
-   "media_url": "https://media.zernio.com/temp/1797397344985_1dcb803367ce1609_clip1.mp4",
-   "instagram_post": "6b221b6298095f57873906e5",
-   "instagram_at": "2026-12-17T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-17",
-   "tt_via": "telegram",
-   "track": "t373014207",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-17-2",
    "project": "vsepodryat",
    "hook": "Голубоглазая",
@@ -64,27 +44,6 @@
    "track": "t373014236",
    "tiktok_done": true,
    "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-17-1",
-   "project": "wvlgari",
-   "hook": "Приходи ко мне хотя бы во сне",
-   "file_id": "BAACAgIAAxkDAAIGcGsj3PwPMEHb_Vln3Xi0ekN_XZAXAAJnrQACXgUhSVED5Qt8w9_JPQQ",
-   "msg_id": null,
-   "created": "2026-12-16T05:03:13.765380+00:00",
-   "cta": "Кому посвятишь этот трек?",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 2650,
-   "media_url": "https://media.zernio.com/temp/1797397434754_8be5e83052282d53_clip1.mp4",
-   "instagram_post": "6b221bbc75283fcf76ec0706",
-   "instagram_at": "2026-12-17T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-17",
-   "tt_via": "telegram",
-   "track": "t373014202",
-   "ig_checked": true,
-   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-17-2",
@@ -409,9 +368,9 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-17",
  "reminded_at": "2026-12-17T13:00:35.042389+00:00",
- "accounts_checked": "2026-12-18T06:10:32.253572+00:00",
+ "accounts_checked": "2026-12-18T07:11:30.273572+00:00",
  "alerts": {},
- "swept": "2026-12-17T10:12:14.496312+00:00",
+ "swept": "2026-12-18T07:11:32.514602+00:00",
  "slots": [
   {
    "project": "vsepodryat",
@@ -792,7 +751,7 @@
    "built_at": "2026-12-18T05:03:18.139095+00:00"
   }
  ],
- "wake_at": "2026-12-18T07:10:33+00:00",
+ "wake_at": "2026-12-18T07:21:33+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -953,9 +912,9 @@
    ],
    "head": 1644,
    "btn": 1651,
-   "nag_msg": 1662,
-   "nags": 7,
-   "next": "2026-12-18T07:10:33.278314+00:00"
+   "nag_msg": 1663,
+   "nags": 8,
+   "next": "2026-12-18T08:11:31.350179+00:00"
   }
  ],
  "vk": {
