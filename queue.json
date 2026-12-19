@@ -312,6 +312,98 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-20-2.mp4"
    },
    "track": "t373014221"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-20-3",
+   "project": "vsepodryat",
+   "hook": "Ты кайфовая как Бали",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-19T05:20:16.949524+00:00",
+   "cta": "Отправь тому, о ком думаешь",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 450,
+   "media_url": "https://media.zernio.com/temp/1797657674150_c50ca341adb01160_clip3.mp4",
+   "instagram_post": "6b26144b9561539819a5487f",
+   "instagram_at": "2026-12-20T20:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-20",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 904540178,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-20-3.mp4"
+   },
+   "track": "t373014244"
+  },
+  {
+   "id": "a-wvlgari-2026-12-20-1",
+   "project": "wvlgari",
+   "hook": "Не отпускаю не отпускаю е",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-19T05:21:16.815602+00:00",
+   "cta": "Сохрани, если это про тебя",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 450,
+   "media_url": "https://media.zernio.com/temp/1797657726779_17763483041f6104_clip1.mp4",
+   "instagram_post": "6b2614814c815f93f7c89108",
+   "instagram_at": "2026-12-20T10:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-20",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 904542442,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-20-1.mp4"
+   },
+   "track": "t373014248"
+  },
+  {
+   "id": "a-wvlgari-2026-12-20-2",
+   "project": "wvlgari",
+   "hook": "Забираешь всё когда уходишь е",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-19T05:21:16.815602+00:00",
+   "cta": "Отправь тому, кто поймёт",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 1620,
+   "media_url": "https://media.zernio.com/temp/1797657750003_8caf1aebb9a92f8d_clip2.mp4",
+   "instagram_post": "6b261497eb18826daebfbec4",
+   "instagram_at": "2026-12-20T15:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-20",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 904543375,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-20-2.mp4"
+   },
+   "track": "t373014250"
+  },
+  {
+   "id": "a-wvlgari-2026-12-20-3",
+   "project": "wvlgari",
+   "hook": "У-у ты моё обезболивающее",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-19T05:21:16.815602+00:00",
+   "cta": "Отправь тому, о ком думаешь",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 450,
+   "media_url": "https://media.zernio.com/temp/1797657772095_08f56b33c1ed0b16_clip3.mp4",
+   "instagram_post": "6b2614ad402ff8996b45f279",
+   "instagram_at": "2026-12-20T20:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-20",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 904544383,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-20-3.mp4"
+   },
+   "track": "t373014252"
   }
  ],
  "tracks": [],
@@ -709,11 +801,11 @@
     "t373014221",
     "t373014244"
    ],
-   "status": "retry",
+   "status": "built",
    "attempts": 1,
    "tried": [],
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
-   "next_try": "2026-12-19T05:16:39.708623+00:00"
+   "next_try": "2026-12-19T05:16:39.708623+00:00",
+   "built_at": "2026-12-19T05:20:16.949524+00:00"
   },
   {
    "project": "wvlgari",
@@ -723,14 +815,14 @@
     "t373014250",
     "t373014252"
    ],
-   "status": "retry",
+   "status": "built",
    "attempts": 1,
    "tried": [],
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
-   "next_try": "2026-12-19T05:18:17.801909+00:00"
+   "next_try": "2026-12-19T05:18:17.801909+00:00",
+   "built_at": "2026-12-19T05:21:16.815602+00:00"
   }
  ],
- "wake_at": "2026-12-19T05:00:00+00:00",
+ "wake_at": "2026-12-19T07:20:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
