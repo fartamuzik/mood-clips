@@ -54,7 +54,7 @@
    "id": "a-vsepodryat-2026-12-19-1",
    "project": "vsepodryat",
    "hook": "Не смотри на меня не смотри",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGlGsmf_DdFjtJ-qgTdBpNf3T9nUakAAJxqAACESAwSSBPvYItwvAzPQQ",
    "msg_id": null,
    "created": "2026-12-18T05:01:39.346289+00:00",
    "cta": "Это про нас с тобой",
@@ -67,18 +67,15 @@
    "ig_via": "zernio",
    "tiktok_day": "2026-12-19",
    "tt_via": "telegram",
-   "asset": {
-    "id": 899441784,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-19-1.mp4"
-   },
    "track": "t373014246",
-   "ig_checked": true
+   "ig_checked": true,
+   "tiktok_done": true
   },
   {
    "id": "a-vsepodryat-2026-12-19-2",
    "project": "vsepodryat",
    "hook": "А ты горячая, желанная",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGlWsmf_P02pKeJ1EdJCNGt3PdsIZxAAJzqAACESAwSbQ7iF5-nb0fPQQ",
    "msg_id": null,
    "created": "2026-12-18T05:01:39.346289+00:00",
    "part": "Припев",
@@ -89,18 +86,15 @@
    "ig_via": "zernio",
    "tiktok_day": "2026-12-19",
    "tt_via": "telegram",
-   "asset": {
-    "id": 899442814,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-19-2.mp4"
-   },
    "track": "t373014207",
-   "ig_checked": true
+   "ig_checked": true,
+   "tiktok_done": true
   },
   {
    "id": "a-vsepodryat-2026-12-19-3",
    "project": "vsepodryat",
    "hook": "Ты рядом но мимо но мимо но мимо",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGlmsmf_dymmTYD4j0EEBYnlZtSHTDAAJ1qAACESAwSW64mZ3tRhYGPQQ",
    "msg_id": null,
    "created": "2026-12-18T05:01:39.346289+00:00",
    "cta": "Сохрани, если это про тебя",
@@ -116,13 +110,14 @@
     "id": 899444296,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-19-3.mp4"
    },
-   "track": "t373014236"
+   "track": "t373014236",
+   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-19-1",
    "project": "wvlgari",
    "hook": "Приходи ко мне хотя бы во сне",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGl2smf_p0JQABj-6TiJ26bsONZrNuGwACdqgAAhEgMEl_lo4E5kq2Sz0E",
    "msg_id": null,
    "created": "2026-12-18T05:03:18.139095+00:00",
    "cta": "Это про нас с тобой",
@@ -135,18 +130,15 @@
    "ig_via": "zernio",
    "tiktok_day": "2026-12-19",
    "tt_via": "telegram",
-   "asset": {
-    "id": 899447123,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-19-1.mp4"
-   },
    "track": "t373014202",
-   "ig_checked": true
+   "ig_checked": true,
+   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-19-2",
    "project": "wvlgari",
    "hook": "Плачь и не звони —",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGmGsmf_1-ojCFFgAByRXhaPTwFuIghgACd6gAAhEgMEkNn8VB4F6odD0E",
    "msg_id": null,
    "created": "2026-12-18T05:03:18.139095+00:00",
    "part": "Припев",
@@ -158,18 +150,15 @@
    "ig_via": "zernio",
    "tiktok_day": "2026-12-19",
    "tt_via": "telegram",
-   "asset": {
-    "id": 899449081,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-19-2.mp4"
-   },
    "track": "t373014209",
-   "ig_checked": true
+   "ig_checked": true,
+   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-19-3",
    "project": "wvlgari",
    "hook": "Свети другим",
-   "file_id": null,
+   "file_id": "BAACAgIAAxkDAAIGmWsmgAABSixJ0bUzjNFLK4qki_r25QACeKgAAhEgMEm_5s-b0AIyRD0E",
    "msg_id": null,
    "created": "2026-12-18T05:03:18.139095+00:00",
    "cta": "Сохрани, если это про тебя",
@@ -186,7 +175,8 @@
     "id": 899450253,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-19-3.mp4"
    },
-   "track": "t373014208"
+   "track": "t373014208",
+   "tiktok_done": true
   },
   {
    "id": "a-vsepodryat-2026-12-20-1",
@@ -330,8 +320,8 @@
  "tracks": [],
  "chat": 899857391,
  "short_alert": "2026-12-05",
- "reminded": "2026-12-18",
- "reminded_at": "2026-12-18T13:00:38.290456+00:00",
+ "reminded": "2026-12-19",
+ "reminded_at": "2026-12-19T13:00:29.723230+00:00",
  "accounts_checked": "2026-12-19T12:20:30.743592+00:00",
  "alerts": {},
  "swept": "2026-12-19T03:25:34.443551+00:00",
@@ -743,7 +733,7 @@
    "built_at": "2026-12-19T05:21:16.815602+00:00"
   }
  ],
- "wake_at": "2026-12-19T13:00:00+00:00",
+ "wake_at": "2026-12-19T14:00:29+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -904,10 +894,12 @@
   },
   "2026-12-19": {
    "vsepodryat": {
-    "ig_ok": 2
+    "ig_ok": 2,
+    "tt": 3
    },
    "wvlgari": {
-    "ig_ok": 2
+    "ig_ok": 2,
+    "tt": 3
    }
   }
  },
@@ -916,7 +908,21 @@
   "project": "vsepodryat",
   "until": "2026-12-06T06:50:19.381642+00:00"
  },
- "tt_wait": [],
+ "tt_wait": [
+  {
+   "id": "2026-12-19",
+   "day": "2026-12-20",
+   "projects": [
+    "vsepodryat",
+    "wvlgari"
+   ],
+   "head": 1683,
+   "btn": 1690,
+   "nag_msg": null,
+   "nags": 0,
+   "next": "2026-12-19T14:00:29.723230+00:00"
+  }
+ ],
  "vk": {
   "t": "36NYJrOL7im7zR_JFj344txpJICf8z9uGpvVtn6LjPrpUnmtMRmXEKNNmJ04j9coKsJ34N_BHruNEmB091I6cAbxOyAM4B5bN1F_QQ6rOWXCMaR6QGhhAuTQOlQ_Xv5JpARMFBVKhudijCel7oNj7kOQ4mosQddIPhFkgFjPrZVt3E9h_TkgENDpB5y6gEXHLW3lJBX93HYlbU89totmvMuS3iZOekEbEfVP-yC6qPLAVl7_AexzYPBchc1ky7NHrPcOPFS5wdbHk3vxBON6iS21QAstSyk0LjNETOnjXF1PlnBX8aRNFFxXzKAswWk0jKMNm_RJDEEoU1H7XLXFmr_aL15IUs4jVI3O9gyAI_RptMIx6yIE13McZAWqZhqifK2-5mdDaV7lUh1g-NqFYgCF2byj_ES3Lh_SelhNsXMmEM5aL8g9cfrxo4pth9nUL64ZKb_r0iDqhzxcK0XMU_GDq4Midhopy761WFDCbvVdv9cMhJf8YAEwJO8IOSeHtukIhSdvhzgss5-M6A",
   "user_id": 456808190,
