@@ -275,7 +275,7 @@
  "reminded_at": "2026-12-18T13:00:38.290456+00:00",
  "accounts_checked": "2026-12-19T03:01:30.152429+00:00",
  "alerts": {},
- "swept": "2026-12-18T07:11:32.514602+00:00",
+ "swept": "2026-12-19T03:25:34.443551+00:00",
  "slots": [
   {
    "project": "vsepodryat",
@@ -656,7 +656,7 @@
    "built_at": "2026-12-18T05:03:18.139095+00:00"
   }
  ],
- "wake_at": "2026-12-19T04:01:31+00:00",
+ "wake_at": "2026-12-19T05:00:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -806,11 +806,13 @@
   "2026-12-18": {
    "vsepodryat": {
     "ig_ok": 3,
-    "tt": 3
+    "tt": 3,
+    "tt_ok": 1
    },
    "wvlgari": {
     "ig_ok": 3,
-    "tt": 3
+    "tt": 3,
+    "tt_ok": 1
    }
   }
  },
@@ -819,21 +821,7 @@
   "project": "vsepodryat",
   "until": "2026-12-06T06:50:19.381642+00:00"
  },
- "tt_wait": [
-  {
-   "id": "2026-12-18",
-   "day": "2026-12-19",
-   "projects": [
-    "vsepodryat",
-    "wvlgari"
-   ],
-   "head": 1669,
-   "btn": 1676,
-   "nag_msg": 1681,
-   "nags": 4,
-   "next": "2026-12-19T04:01:31.046239+00:00"
-  }
- ],
+ "tt_wait": [],
  "vk": {
   "t": "N1z04uImQEEALw9-Zkj8lKhSx-4ThzInublFci23il-Zi3ploSrU-4nU5KquXOMdlfW64hkA6dapoz7JIT8pJXMeneyXejQzCZb2bBKjnKbdhG-Bfj5wEyKPvuGPJHcNnn_UCewqcSjUcm26CPDXiF7JMrkpq2oYeHOUgKQfu03mp6e80yrIkNzJyOPlnIqwjKr1Qj5HVzZZaSpRJ_9eBHY9npXO3n9yzpPwCWlpAXp17EBRLQjFhkgXLE5r3vNUD_UYceA6yaZudoTbExYioRytHVQYLOI0OLUFq-rU_BAGZ_1naQryMoTDHWWv9bupLbCcZY_yH0Q02ynzYVWXPeA0cPaBE8dethEXzfyIBaMUejAryvEmgFJ0dMXBSliFriM37BknWosF_T9WB23AES5rKS0aJKFvA-mxvvC1Iz5r-vTsmte5iQ66bceUKbiu1QVk0b8NwMkYbRQwzeYAeCOBkkr4B-JrkiNEpdxXd8MZfv4Y7fcfTauT3_nUf4O9vWGr_wAKu2BvKYdnUg",
   "user_id": 456808190,
