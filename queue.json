@@ -1,25 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-19-2",
-   "project": "vsepodryat",
-   "hook": "А ты горячая, желанная",
-   "file_id": "BAACAgIAAxkDAAIGlWsmf_P02pKeJ1EdJCNGt3PdsIZxAAJzqAACESAwSbQ7iF5-nb0fPQQ",
-   "msg_id": null,
-   "created": "2026-12-18T05:01:39.346289+00:00",
-   "part": "Припев",
-   "opening": "сразу",
-   "media_url": "https://media.zernio.com/temp/1797570165885_77db04f31d70b0b4_clip2.mp4",
-   "instagram_post": "6b24be76ca5ec273facd185c",
-   "instagram_at": "2026-12-19T15:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-19",
-   "tt_via": "telegram",
-   "track": "t373014207",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-19-3",
    "project": "vsepodryat",
    "hook": "Ты рядом но мимо но мимо но мимо",
@@ -42,26 +23,6 @@
    "track": "t373014236",
    "tiktok_done": true,
    "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-19-2",
-   "project": "wvlgari",
-   "hook": "Плачь и не звони —",
-   "file_id": "BAACAgIAAxkDAAIGmGsmf_1-ojCFFgAByRXhaPTwFuIghgACd6gAAhEgMEkNn8VB4F6odD0E",
-   "msg_id": null,
-   "created": "2026-12-18T05:03:18.139095+00:00",
-   "part": "Припев",
-   "opening": "сразу",
-   "cover_ms": 450,
-   "media_url": "https://media.zernio.com/temp/1797570276038_01376245a261435b_clip2.mp4",
-   "instagram_post": "6b24bee52aeb8756be406faf",
-   "instagram_at": "2026-12-19T15:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-19",
-   "tt_via": "telegram",
-   "track": "t373014209",
-   "ig_checked": true,
-   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-19-3",
@@ -133,7 +94,8 @@
     "id": 904490730,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-20-2.mp4"
    },
-   "track": "t373014221"
+   "track": "t373014221",
+   "ig_checked": true
   },
   {
    "id": "a-vsepodryat-2026-12-20-3",
@@ -203,7 +165,8 @@
     "id": 904543375,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-20-2.mp4"
    },
-   "track": "t373014250"
+   "track": "t373014250",
+   "ig_checked": true
   },
   {
    "id": "a-wvlgari-2026-12-20-3",
@@ -371,7 +334,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-19",
  "reminded_at": "2026-12-19T13:00:29.723230+00:00",
- "accounts_checked": "2026-12-20T11:15:29.129504+00:00",
+ "accounts_checked": "2026-12-20T12:16:31.362086+00:00",
  "alerts": {},
  "swept": "2026-12-19T23:59:00.680800+00:00",
  "slots": [
@@ -808,7 +771,7 @@
    "built_at": "2026-12-20T05:03:21.645871+00:00"
   }
  ],
- "wake_at": "2026-12-20T12:15:29+00:00",
+ "wake_at": "2026-12-20T13:00:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -979,10 +942,10 @@
   },
   "2026-12-20": {
    "vsepodryat": {
-    "ig_ok": 1
+    "ig_ok": 2
    },
    "wvlgari": {
-    "ig_ok": 1
+    "ig_ok": 2
    }
   }
  },
@@ -1001,9 +964,9 @@
    ],
    "head": 1683,
    "btn": 1690,
-   "nag_msg": 1703,
-   "nags": 12,
-   "next": "2026-12-20T12:15:29.967525+00:00"
+   "nag_msg": 1704,
+   "nags": 13,
+   "next": "2026-12-20T13:16:33.096214+00:00"
   }
  ],
  "vk": {
