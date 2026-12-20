@@ -109,7 +109,8 @@
     "id": 904488458,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-20-1.mp4"
    },
-   "track": "t373014205"
+   "track": "t373014205",
+   "ig_checked": true
   },
   {
    "id": "a-vsepodryat-2026-12-20-2",
@@ -178,7 +179,8 @@
     "id": 904542442,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-20-1.mp4"
    },
-   "track": "t373014248"
+   "track": "t373014248",
+   "ig_checked": true
   },
   {
    "id": "a-wvlgari-2026-12-20-2",
@@ -806,7 +808,7 @@
    "built_at": "2026-12-20T05:03:21.645871+00:00"
   }
  ],
- "wake_at": "2026-12-20T07:21:32+00:00",
+ "wake_at": "2026-12-20T08:11:32+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-05": {
@@ -973,6 +975,14 @@
    "wvlgari": {
     "ig_ok": 3,
     "tt": 3
+   }
+  },
+  "2026-12-20": {
+   "vsepodryat": {
+    "ig_ok": 1
+   },
+   "wvlgari": {
+    "ig_ok": 1
    }
   }
  },
