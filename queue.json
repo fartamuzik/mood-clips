@@ -275,7 +275,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-21",
  "reminded_at": "2026-12-21T13:00:31.916699+00:00",
- "accounts_checked": "2026-12-21T20:16:29.315737+00:00",
+ "accounts_checked": "2026-12-21T23:17:45.564267+00:00",
  "alerts": {},
  "swept": "2026-12-21T20:16:30.296611+00:00",
  "slots": [
@@ -927,13 +927,13 @@
   }
  ],
  "vk": {
-  "t": "Vaurhcpf2lOBaX0VyPyZoLnSVbVyNeM7qgvHeTBPI46_nzu5MC5kykzBZL43WIlicF_w6T8T_mFl1LHVYmLEmea_yAcvJhbJZ7E1zlDNLOio4K0CTQQCkcvqZpFZVHG23wzSqfPJsurpR89UVmioFvIrMrSdxpyx3zcF0MEjpuh3SCons_UWSbG4VmP6mqS5QN1C-hLyKQ6qzSHdxzdz1IS21Ci3VMpchpSAz0JfJ10SLO6iACVvobOfazhqTaWheXHQsw0IfE3hLz-V-PziQ6axoIr7um0jzPRNhc4WeG7L3GKyAZG6bUTMaw8eduFtuFiCPGrdGgmy5aC9BKYgLuVTqhwszP_OdZlJ02zi4BMenBuKCBbdLd_nzKdWu6utsRE5HUN_AQC8jxPzWV6oSuKJbsz67fh7ZBSueDQtUkc2zDrNCRZuBRdmsC4950kvtiG_bbGIvfQCbQ9NktlKv-WPu6GIKK_Y5kygOx9Gi9B3-ssXzrSAAKF1q8O8fc2PjqCjDR8dqU66FEnh3A",
+  "t": "1KOY6voraqjXIaLjtp2YipkUzEeR7f1jXOkTNLZFmbAPPFMoKfOuyPvmmEVUUyv2AC0Gex6KQ50bzfzUOQL4AI7g7GmUcdfgZN2y_l-7aJHv86zawd9LzIhQLeE21hBKmJNagyg_uqTvUvdeB83Wpg614lHq0McIM-k6lWHk7bmTkquqqOnfE5KZXXE1F55U1XE_RTq6uybFUND17axAeYbSlEqzp1EwdFQQWrOybwypXKxswADNqJoX-DPYsWCqgqBH8gW1vh1JcQ4G4XJDcocxi7M7Iwvbpd09RpEdPpzZaKsX4kOgMMtHblkO-STO3AqCN_RKvlTnTkibegkh5Tpk6TIebEoNpF2kqorSWA8CkcpcN8wle5wLqUFiPy17H2w21zqRUiYC2d_TbrRJqhLZlaclovVQ9jNeUzbdQEj2kE9bO0XhFeuECKT3wLc_5XiOb3TsNUduDVo2MdreT29szoViwcWcHOowmGzqkuHReKju3uT0OIs3En2UNDelxh0heNDq2curmr-sTg",
   "user_id": 456808190,
   "scope": [
    "vkid.personal_info"
   ],
   "since": "2026-12-09T17:34:27.059414+00:00",
-  "refreshed": "2026-12-21T01:31:59.181328+00:00",
+  "refreshed": "2026-12-21T23:17:46.532256+00:00",
   "groups": {}
  }
 }
