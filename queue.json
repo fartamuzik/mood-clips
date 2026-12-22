@@ -1,27 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-21-1",
-   "project": "vsepodryat",
-   "hook": "Ты не понял, кем она была",
-   "file_id": "BAACAgIAAxkDAAIGumspIvLnnuN7JcZVtnGr_7mEfvemAAJ6twACCYdRSdlGCXfewJ89PQQ",
-   "msg_id": null,
-   "created": "2026-12-20T05:01:41.295611+00:00",
-   "cta": "Отправь тому, о ком думаешь",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 210,
-   "media_url": "https://media.zernio.com/temp/1797742950168_05763e36b9a3e51e_clip1.mp4",
-   "instagram_post": "6b276167d6a0efba6063ba7e",
-   "instagram_at": "2026-12-21T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-21",
-   "tt_via": "telegram",
-   "track": "t373014206",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-21-2",
    "project": "vsepodryat",
    "hook": "Ты рядом но мимо но мимо но мимо",
@@ -65,27 +44,6 @@
    "track": "t373014246",
    "tiktok_done": true,
    "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-21-1",
-   "project": "wvlgari",
-   "hook": "Побудь ещё, родная, до утра",
-   "file_id": "BAACAgIAAxkDAAIGvWspIvyI1UonkndjIDZG6D55zZ-XAAJ9twACCYdRSa55g_udXKdcPQQ",
-   "msg_id": null,
-   "created": "2026-12-20T05:03:21.645871+00:00",
-   "cta": "Отправь тому, о ком думаешь",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 1440,
-   "media_url": "https://media.zernio.com/temp/1797743039461_2983894be1c6caac_clip1.mp4",
-   "instagram_post": "6b2761c0103ba8041afed887",
-   "instagram_at": "2026-12-21T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-21",
-   "tt_via": "telegram",
-   "track": "t373014204",
-   "ig_checked": true,
-   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-21-2",
@@ -413,7 +371,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-21",
  "reminded_at": "2026-12-21T13:00:31.916699+00:00",
- "accounts_checked": "2026-12-22T06:10:47.190104+00:00",
+ "accounts_checked": "2026-12-22T07:11:30.392023+00:00",
  "alerts": {},
  "swept": "2026-12-21T20:16:30.296611+00:00",
  "slots": [
@@ -866,7 +824,7 @@
    "built_at": "2026-12-22T05:03:49.715282+00:00"
   }
  ],
- "wake_at": "2026-12-22T07:10:48+00:00",
+ "wake_at": "2026-12-22T07:21:35+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-07": {
@@ -1059,9 +1017,9 @@
    ],
    "head": 1721,
    "btn": 1728,
-   "nag_msg": 1736,
-   "nags": 7,
-   "next": "2026-12-22T07:10:48.204751+00:00"
+   "nag_msg": 1737,
+   "nags": 8,
+   "next": "2026-12-22T08:11:34.739713+00:00"
   }
  ],
  "vk": {
