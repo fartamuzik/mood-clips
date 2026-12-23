@@ -269,6 +269,52 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-23-3.mp4"
    },
    "track": "t373014208"
+  },
+  {
+   "id": "a-wvlgari-2026-12-24-1",
+   "project": "wvlgari",
+   "hook": "Приходи ко мне хотя бы во сне",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-23T05:02:15.360063+00:00",
+   "cta": "Слушай в наушниках",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 450,
+   "media_url": "https://media.zernio.com/temp/1798002192762_ddb2666a5f45c23a_clip1.mp4",
+   "instagram_post": "6b2b56123a4afb606bdcf252",
+   "instagram_at": "2026-12-24T10:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-24",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 925888063,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-24-1.mp4"
+   },
+   "track": "t373014202"
+  },
+  {
+   "id": "a-wvlgari-2026-12-24-2",
+   "project": "wvlgari",
+   "hook": "У-у ты моё обезболивающее",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-23T05:02:15.360063+00:00",
+   "cta": "Это про нас с тобой",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 2600,
+   "media_url": "https://media.zernio.com/temp/1798002221815_e9d7bb8609f3efe3_clip2.mp4",
+   "instagram_post": "6b2b562f3a4afb606bdcf2ea",
+   "instagram_at": "2026-12-24T15:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-24",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 925890180,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-24-2.mp4"
+   },
+   "track": "t373014252"
   }
  ],
  "tracks": [],
@@ -276,7 +322,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-22",
  "reminded_at": "2026-12-22T13:00:31.260545+00:00",
- "accounts_checked": "2026-12-23T02:59:37.095625+00:00",
+ "accounts_checked": "2026-12-23T05:00:31.913183+00:00",
  "alerts": {},
  "swept": "2026-12-22T17:20:31.510015+00:00",
  "slots": [
@@ -701,6 +747,34 @@
    "attempts": 0,
    "tried": [],
    "built_at": "2026-12-22T05:03:49.715282+00:00"
+  },
+  {
+   "project": "vsepodryat",
+   "day": "2026-12-24",
+   "tracks": [
+    "t373014236",
+    "t373014244",
+    "t373014221"
+   ],
+   "status": "retry",
+   "attempts": 1,
+   "tried": [],
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "next_try": "2026-12-23T05:16:59.475014+00:00"
+  },
+  {
+   "project": "wvlgari",
+   "day": "2026-12-24",
+   "tracks": [
+    "t373014202",
+    "t373014252",
+    "t373014209"
+   ],
+   "status": "retry",
+   "attempts": 1,
+   "tried": [],
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "next_try": "2026-12-23T05:17:15.360063+00:00"
   }
  ],
  "wake_at": "2026-12-23T05:00:00+00:00",
