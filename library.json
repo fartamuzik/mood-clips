@@ -33,8 +33,8 @@
    ],
    "note_id": 1375,
    "score": {
-    "posts": 12,
-    "views": 127.4,
+    "posts": 13,
+    "views": 117.6,
     "w": 2.0
    },
    "timing": {
@@ -325,7 +325,7 @@
    "note_id": 1378,
    "score": {
     "posts": 7,
-    "views": 109.4,
+    "views": 109.7,
     "w": 0.84
    },
    "timing": {
@@ -426,7 +426,7 @@
    "note_id": 1379,
    "score": {
     "posts": 6,
-    "views": 153.0,
+    "views": 153.7,
     "w": 1.17
    },
    "timing": {
@@ -534,7 +534,7 @@
    "note_id": 1380,
    "score": {
     "posts": 7,
-    "views": 130.6,
+    "views": 130.9,
     "w": 1.0
    },
    "timing": {
@@ -707,9 +707,9 @@
    ],
    "note_id": 1382,
    "score": {
-    "posts": 11,
-    "views": 74.4,
-    "w": 1.27
+    "posts": 12,
+    "views": 68.2,
+    "w": 1.17
    },
    "timing": {
     "lines": [
@@ -856,9 +856,9 @@
    ],
    "note_id": 1507,
    "score": {
-    "posts": 3,
-    "views": 61.3,
-    "w": 0.5
+    "posts": 4,
+    "views": 75.8,
+    "w": 0.58
    },
    "timing": {
     "lines": [
@@ -1051,9 +1051,9 @@
    },
    "timing_v": 1,
    "score": {
-    "posts": 4,
-    "views": 134.5,
-    "w": 1.03
+    "posts": 5,
+    "views": 132.0,
+    "w": 1.01
    }
   },
   {
@@ -1155,7 +1155,7 @@
    "score": {
     "posts": 3,
     "views": 67.3,
-    "w": 0.52
+    "w": 0.51
    }
   },
   {
@@ -1268,9 +1268,9 @@
    },
    "timing_v": 1,
    "score": {
-    "posts": 4,
-    "views": 106.2,
-    "w": 0.81
+    "posts": 5,
+    "views": 113.8,
+    "w": 0.87
    }
   },
   {
@@ -1380,7 +1380,7 @@
    "timing_v": 1,
    "score": {
     "posts": 4,
-    "views": 134.2,
+    "views": 135.0,
     "w": 1.03
    }
   },
@@ -1720,9 +1720,9 @@
    },
    "timing_v": 1,
    "score": {
-    "posts": 3,
-    "views": 39.0,
-    "w": 0.67
+    "posts": 4,
+    "views": 29.2,
+    "w": 0.5
    }
   }
  ],
@@ -2438,14 +2438,14 @@
    "day": "2026-12-13",
    "at": "2026-12-13T15:00:00+03:00",
    "opening": "сразу",
-   "views": 222,
-   "reach": 167,
+   "views": 224,
+   "reach": 168,
    "likes": 14,
    "comments": 0,
-   "shares": 2,
+   "shares": 3,
    "saves": 4,
-   "watch": 8326,
-   "skip": 60.1,
+   "watch": 8444,
+   "skip": 59.8,
    "dur": 30,
    "published": "2026-12-13T12:03:54.000Z"
   },
@@ -3027,14 +3027,14 @@
    "day": "2026-12-18",
    "at": "2026-12-18T20:00:00+03:00",
    "opening": "сразу",
-   "views": 140,
-   "reach": 125,
+   "views": 141,
+   "reach": 126,
    "likes": 4,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "watch": 4218,
-   "skip": 67.7,
+   "watch": 4196,
+   "skip": 67.9,
    "dur": 28,
    "published": "2026-12-18T17:05:14.000Z"
   },
@@ -3122,14 +3122,14 @@
    "day": "2026-12-19",
    "at": "2026-12-19T15:00:00+03:00",
    "opening": "сразу",
-   "views": 130,
-   "reach": 119,
+   "views": 132,
+   "reach": 120,
    "likes": 3,
    "comments": 0,
    "shares": 2,
    "saves": 2,
-   "watch": 4739,
-   "skip": 65.3,
+   "watch": 4876,
+   "skip": 64.7,
    "dur": 21,
    "published": "2026-12-19T12:02:46.000Z"
   },
@@ -3236,14 +3236,14 @@
    "day": "2026-12-20",
    "at": "2026-12-20T15:00:00+03:00",
    "opening": "как раньше",
-   "views": 155,
-   "reach": 132,
+   "views": 159,
+   "reach": 134,
    "likes": 7,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "watch": 6574,
-   "skip": 35.6,
+   "watch": 6806,
+   "skip": 35.8,
    "dur": 19,
    "published": "2026-12-20T12:03:36.000Z"
   },
@@ -3294,7 +3294,7 @@
    "at": "2026-12-20T15:00:00+03:00",
    "opening": "как раньше",
    "views": 118,
-   "reach": 110,
+   "reach": 111,
    "likes": 2,
    "comments": 0,
    "shares": 2,
@@ -3559,14 +3559,14 @@
    "day": "2026-12-23",
    "at": "2026-12-23T10:00:00+03:00",
    "opening": "как раньше",
-   "views": 120,
-   "reach": 114,
+   "views": 122,
+   "reach": 116,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "watch": 4913,
-   "skip": 57.4,
+   "watch": 5049,
+   "skip": 57.3,
    "dur": null,
    "published": "2026-12-23T07:04:29.000Z"
   },
@@ -3578,14 +3578,14 @@
    "day": "2026-12-23",
    "at": "2026-12-23T15:00:00+03:00",
    "opening": "сразу",
-   "views": 163,
-   "reach": 147,
+   "views": 167,
+   "reach": 150,
    "likes": 8,
    "comments": 0,
    "shares": 1,
    "saves": 1,
-   "watch": 5994,
-   "skip": 56.6,
+   "watch": 6242,
+   "skip": 56.8,
    "dur": 30,
    "published": "2026-12-23T12:04:29.000Z"
   },
@@ -3597,14 +3597,14 @@
    "day": "2026-12-23",
    "at": "2026-12-23T20:00:00+03:00",
    "opening": "как раньше",
-   "views": 125,
-   "reach": 112,
-   "likes": 5,
+   "views": 128,
+   "reach": 113,
+   "likes": 6,
    "comments": 0,
    "shares": 1,
    "saves": 1,
-   "watch": 7117,
-   "skip": 44.1,
+   "watch": 7367,
+   "skip": 43.8,
    "dur": 30,
    "published": "2026-12-23T17:06:11.000Z"
   },
@@ -3711,14 +3711,14 @@
    "day": "2026-12-24",
    "at": "2026-12-24T10:00:00+03:00",
    "opening": "сразу",
-   "views": 119,
-   "reach": 110,
+   "views": 122,
+   "reach": 111,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "watch": 5699,
-   "skip": 57.7,
+   "watch": 6138,
+   "skip": 57.1,
    "dur": null,
    "published": "2026-12-24T07:03:30.000Z"
   },
@@ -3730,14 +3730,14 @@
    "day": "2026-12-24",
    "at": "2026-12-24T15:00:00+03:00",
    "opening": "как раньше",
-   "views": 137,
-   "reach": 108,
-   "likes": 8,
+   "views": 143,
+   "reach": 112,
+   "likes": 9,
    "comments": 0,
    "shares": 2,
    "saves": 0,
-   "watch": 8978,
-   "skip": 52.2,
+   "watch": 9422,
+   "skip": 53,
    "dur": 30,
    "published": "2026-12-24T12:10:11.000Z"
   },
@@ -3749,13 +3749,13 @@
    "day": "2026-12-24",
    "at": "2026-12-24T20:00:00+03:00",
    "opening": "сразу",
-   "views": 113,
-   "reach": 100,
+   "views": 115,
+   "reach": 102,
    "likes": 4,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "watch": 4481,
+   "watch": 4456,
    "skip": 51.4,
    "dur": 20,
    "published": "2026-12-24T17:04:16.000Z"
@@ -3786,7 +3786,17 @@
    "part": "Припев",
    "day": "2026-12-25",
    "at": "2026-12-25T10:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 140,
+   "reach": 120,
+   "likes": 3,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "watch": 5729,
+   "skip": 66.4,
+   "dur": 21,
+   "published": "2026-12-25T07:03:24.000Z"
   },
   "6b2ca7965f1c5f747b41dc53": {
    "project": "vsepodryat",
@@ -3795,7 +3805,17 @@
    "part": "Припев",
    "day": "2026-12-25",
    "at": "2026-12-25T15:00:00+03:00",
-   "opening": "сразу"
+   "opening": "сразу",
+   "views": 145,
+   "reach": 125,
+   "likes": 9,
+   "comments": 0,
+   "shares": 2,
+   "saves": 2,
+   "watch": 7395,
+   "skip": 58.9,
+   "dur": 30,
+   "published": "2026-12-25T12:04:36.000Z"
   },
   "6b2ca7afa4cda8b03558601e": {
    "project": "vsepodryat",
@@ -3804,7 +3824,17 @@
    "part": "Припев",
    "day": "2026-12-25",
    "at": "2026-12-25T20:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 146,
+   "reach": 124,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "watch": 8590,
+   "skip": 37.6,
+   "dur": 30,
+   "published": "2026-12-25T17:02:46.000Z"
   },
   "6b2ca7e352c124b34b976eef": {
    "project": "wvlgari",
@@ -3813,7 +3843,17 @@
    "part": "Припев",
    "day": "2026-12-25",
    "at": "2026-12-25T10:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 119,
+   "reach": 106,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 3845,
+   "skip": 61.7,
+   "dur": 24,
+   "published": "2026-12-25T07:04:07.000Z"
   },
   "6b2ca7f9a4cda8b0355860e6": {
    "project": "wvlgari",
@@ -3822,7 +3862,17 @@
    "part": "Припев",
    "day": "2026-12-25",
    "at": "2026-12-25T15:00:00+03:00",
-   "opening": "сразу"
+   "opening": "сразу",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 0,
+   "skip": 0,
+   "dur": 23,
+   "published": "2026-12-25T12:04:22.000Z"
   },
   "6b2ca81e5f1c5f747b41dd45": {
    "project": "wvlgari",
@@ -3831,7 +3881,17 @@
    "part": "Припев",
    "day": "2026-12-25",
    "at": "2026-12-25T20:00:00+03:00",
-   "opening": "как раньше"
+   "opening": "как раньше",
+   "views": 117,
+   "reach": 106,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "watch": 3242,
+   "skip": 77.9,
+   "dur": 29,
+   "published": "2026-12-25T17:04:40.000Z"
   },
   "6b2df8de1167466a56e81e96": {
    "project": "vsepodryat",
@@ -3888,5 +3948,5 @@
    "opening": "сразу"
   }
  },
- "stats_synced": "2026-12-24T23:50:29.767173+00:00"
+ "stats_synced": "2026-12-25T20:12:06.443217+00:00"
 }
