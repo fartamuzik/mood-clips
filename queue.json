@@ -1,27 +1,6 @@
 {
  "items": [
   {
-   "id": "a-wvlgari-2026-12-24-1",
-   "project": "wvlgari",
-   "hook": "Приходи ко мне хотя бы во сне",
-   "file_id": "BAACAgIAAxkDAAIG82stF35ssKCxY4khyyp8RS5L99TUAAKQsgACdzJpSZ9BR5CzpZ6YPQQ",
-   "msg_id": null,
-   "created": "2026-12-23T05:02:15.360063+00:00",
-   "cta": "Слушай в наушниках",
-   "part": "Припев",
-   "opening": "сразу",
-   "cover_ms": 450,
-   "media_url": "https://media.zernio.com/temp/1798002192762_ddb2666a5f45c23a_clip1.mp4",
-   "instagram_post": "6b2b56123a4afb606bdcf252",
-   "instagram_at": "2026-12-24T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-24",
-   "tt_via": "telegram",
-   "track": "t373014202",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-wvlgari-2026-12-24-2",
    "project": "wvlgari",
    "hook": "У-у ты моё обезболивающее",
@@ -39,30 +18,6 @@
    "tiktok_day": "2026-12-24",
    "tt_via": "telegram",
    "track": "t373014252",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
-   "id": "a-vsepodryat-2026-12-24-1",
-   "project": "vsepodryat",
-   "hook": "Ты рядом но мимо но мимо но мимо",
-   "file_id": null,
-   "msg_id": null,
-   "created": "2026-12-23T05:19:34.019544+00:00",
-   "cta": "Слушай в наушниках",
-   "part": "Припев",
-   "opening": "сразу",
-   "media_url": "https://media.zernio.com/temp/1798003220137_880895fbf3780746_clip1.mp4",
-   "instagram_post": "6b2b5a155309ad341a5c2d3d",
-   "instagram_at": "2026-12-24T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-24",
-   "tt_via": "telegram",
-   "asset": {
-    "id": 925957926,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-24-1.mp4"
-   },
-   "track": "t373014236",
    "ig_checked": true,
    "tiktok_done": true
   },
@@ -414,7 +369,7 @@
  "reminded_at": "2026-12-24T13:00:31.701649+00:00",
  "accounts_checked": "2026-12-25T06:10:28.453041+00:00",
  "alerts": {},
- "swept": "2026-12-24T10:15:32.898300+00:00",
+ "swept": "2026-12-25T07:09:30.348663+00:00",
  "slots": [
   {
    "project": "vsepodryat",
