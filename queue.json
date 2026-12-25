@@ -1,48 +1,6 @@
 {
  "items": [
   {
-   "id": "a-wvlgari-2026-12-24-2",
-   "project": "wvlgari",
-   "hook": "У-у ты моё обезболивающее",
-   "file_id": "BAACAgIAAxkDAAIG9GstF4N1ZmOmrM9tSaSxB2jXpINlAAKSsgACdzJpSV8LQbsYPBnkPQQ",
-   "msg_id": null,
-   "created": "2026-12-23T05:02:15.360063+00:00",
-   "cta": "Это про нас с тобой",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 2600,
-   "media_url": "https://media.zernio.com/temp/1798002221815_e9d7bb8609f3efe3_clip2.mp4",
-   "instagram_post": "6b2b562f3a4afb606bdcf2ea",
-   "instagram_at": "2026-12-24T15:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-24",
-   "tt_via": "telegram",
-   "track": "t373014252",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
-   "id": "a-vsepodryat-2026-12-24-2",
-   "project": "vsepodryat",
-   "hook": "Ты кайфовая как Бали",
-   "file_id": "BAACAgIAAxkDAAIG8WstF3iv0EasjPF-v9KBwFNAgGonAAKOsgACdzJpSemfbeRNkkocPQQ",
-   "msg_id": null,
-   "created": "2026-12-23T05:19:34.019544+00:00",
-   "cta": "Это про нас с тобой",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 1670,
-   "media_url": "https://media.zernio.com/temp/1798003248210_5ebedcd715e26388_clip2.mp4",
-   "instagram_post": "6b2b5a315309ad341a5c2dd4",
-   "instagram_at": "2026-12-24T15:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-24",
-   "tt_via": "telegram",
-   "track": "t373014244",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-24-3",
    "project": "vsepodryat",
    "hook": "Какая разница ну что ты дразнишься?",
@@ -133,7 +91,8 @@
     "id": 932453064,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-25-2.mp4"
    },
-   "track": "t373014206"
+   "track": "t373014206",
+   "ig_checked": true
   },
   {
    "id": "a-vsepodryat-2026-12-25-3",
@@ -202,7 +161,8 @@
     "id": 932459539,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-25-2.mp4"
    },
-   "track": "t373014204"
+   "track": "t373014204",
+   "ig_checked": true
   },
   {
    "id": "a-wvlgari-2026-12-25-3",
@@ -822,7 +782,7 @@
    "built_at": "2026-12-25T05:03:23.294659+00:00"
   }
  ],
- "wake_at": "2026-12-25T12:20:00+00:00",
+ "wake_at": "2026-12-25T12:22:30+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-10": {
@@ -1005,10 +965,10 @@
   },
   "2026-12-25": {
    "vsepodryat": {
-    "ig_ok": 1
+    "ig_ok": 2
    },
    "wvlgari": {
-    "ig_ok": 1
+    "ig_ok": 2
    }
   }
  },
