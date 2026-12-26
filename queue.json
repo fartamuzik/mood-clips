@@ -266,6 +266,75 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-26-3.mp4"
    },
    "track": "t373014208"
+  },
+  {
+   "id": "a-wvlgari-2026-12-27-1",
+   "project": "wvlgari",
+   "hook": "Забираешь всё когда уходишь е",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-26T05:01:58.316702+00:00",
+   "cta": "Сохрани на вечер, когда накроет",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 1620,
+   "media_url": "https://media.zernio.com/temp/1798261357357_2bea4f33f44565c5_clip1.mp4",
+   "instagram_post": "6b2f4a6e31678e2d26fba354",
+   "instagram_at": "2026-12-27T10:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-27",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 944555299,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-27-1.mp4"
+   },
+   "track": "t373014250"
+  },
+  {
+   "id": "a-wvlgari-2026-12-27-2",
+   "project": "wvlgari",
+   "hook": "Не отпускаю не отпускаю е",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-26T05:01:58.316702+00:00",
+   "cta": "Какая строчка про тебя?",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 450,
+   "media_url": "https://media.zernio.com/temp/1798261387035_db2f2be9df24e053_clip2.mp4",
+   "instagram_post": "6b2f4a8cb9f23f5a40571a7c",
+   "instagram_at": "2026-12-27T15:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-27",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 944557136,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-27-2.mp4"
+   },
+   "track": "t373014248"
+  },
+  {
+   "id": "a-wvlgari-2026-12-27-3",
+   "project": "wvlgari",
+   "hook": "Приходи ко мне хотя бы во сне",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-26T05:01:58.316702+00:00",
+   "cta": "Кому посвятишь этот трек?",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 2650,
+   "media_url": "https://media.zernio.com/temp/1798261416912_c8af89d807a25a99_clip3.mp4",
+   "instagram_post": "6b2f4aa9cb1912c5d4a55d34",
+   "instagram_at": "2026-12-27T20:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-27",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 944558697,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-27-3.mp4"
+   },
+   "track": "t373014202"
   }
  ],
  "tracks": [],
@@ -698,6 +767,33 @@
    "attempts": 0,
    "tried": [],
    "built_at": "2026-12-25T05:03:23.294659+00:00"
+  },
+  {
+   "project": "vsepodryat",
+   "day": "2026-12-27",
+   "tracks": [
+    "t373014244",
+    "t373014206",
+    "t373014246"
+   ],
+   "status": "retry",
+   "attempts": 1,
+   "tried": [],
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "next_try": "2026-12-26T05:16:40.566323+00:00"
+  },
+  {
+   "project": "wvlgari",
+   "day": "2026-12-27",
+   "tracks": [
+    "t373014250",
+    "t373014248",
+    "t373014202"
+   ],
+   "status": "built",
+   "attempts": 0,
+   "tried": [],
+   "built_at": "2026-12-26T05:01:58.316702+00:00"
   }
  ],
  "wake_at": "2026-12-26T05:00:00+00:00",
