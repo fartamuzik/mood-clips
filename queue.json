@@ -335,6 +335,75 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-27-3.mp4"
    },
    "track": "t373014202"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-27-1",
+   "project": "vsepodryat",
+   "hook": "Ты кайфовая как Бали",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-26T05:19:39.073196+00:00",
+   "cta": "Сохрани на вечер, когда накроет",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 1670,
+   "media_url": "https://media.zernio.com/temp/1798262421636_08ee7f27c94638d2_clip1.mp4",
+   "instagram_post": "6b2f4e96a3d5698e1ffa8f88",
+   "instagram_at": "2026-12-27T10:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-27",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 944622131,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-27-1.mp4"
+   },
+   "track": "t373014244"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-27-2",
+   "project": "vsepodryat",
+   "hook": "Ты не понял, кем она была",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-26T05:19:39.073196+00:00",
+   "cta": "Какая строчка про тебя?",
+   "part": "Припев",
+   "opening": "сразу",
+   "cover_ms": 210,
+   "media_url": "https://media.zernio.com/temp/1798262448297_c3305ee569aca79e_clip2.mp4",
+   "instagram_post": "6b2f4eb195e841990a8f7d01",
+   "instagram_at": "2026-12-27T15:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-27",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 944623520,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-27-2.mp4"
+   },
+   "track": "t373014206"
+  },
+  {
+   "id": "a-vsepodryat-2026-12-27-3",
+   "project": "vsepodryat",
+   "hook": "Не смотри на меня не смотри",
+   "file_id": null,
+   "msg_id": null,
+   "created": "2026-12-26T05:19:39.073196+00:00",
+   "cta": "Кому посвятишь этот трек?",
+   "part": "Припев",
+   "opening": "как раньше",
+   "cover_ms": 2300,
+   "media_url": "https://media.zernio.com/temp/1798262486631_518a43daca9b2b9a_clip3.mp4",
+   "instagram_post": "6b2f4ed885be2cb20f8fefd2",
+   "instagram_at": "2026-12-27T20:00:00+03:00",
+   "ig_via": "zernio",
+   "tiktok_day": "2026-12-27",
+   "tt_via": "telegram",
+   "asset": {
+    "id": 944625250,
+    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-27-3.mp4"
+   },
+   "track": "t373014246"
   }
  ],
  "tracks": [],
@@ -776,11 +845,11 @@
     "t373014206",
     "t373014246"
    ],
-   "status": "retry",
+   "status": "built",
    "attempts": 1,
    "tried": [],
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
-   "next_try": "2026-12-26T05:16:40.566323+00:00"
+   "next_try": "2026-12-26T05:16:40.566323+00:00",
+   "built_at": "2026-12-26T05:19:39.073196+00:00"
   },
   {
    "project": "wvlgari",
@@ -796,7 +865,7 @@
    "built_at": "2026-12-26T05:01:58.316702+00:00"
   }
  ],
- "wake_at": "2026-12-26T05:00:00+00:00",
+ "wake_at": "2026-12-26T06:09:44+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-11": {
