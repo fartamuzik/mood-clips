@@ -276,9 +276,9 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-28",
  "reminded_at": "2026-12-28T13:00:34.241367+00:00",
- "accounts_checked": "2026-12-28T19:16:47.511512+00:00",
+ "accounts_checked": "2026-12-28T20:30:34.253558+00:00",
  "alerts": {},
- "swept": "2026-12-28T00:25:42.034069+00:00",
+ "swept": "2026-12-28T20:30:38.144249+00:00",
  "slots": [
   {
    "project": "vsepodryat",
@@ -730,7 +730,7 @@
    "built_at": "2026-12-28T05:03:43.198644+00:00"
   }
  ],
- "wake_at": "2026-12-28T20:30:00+00:00",
+ "wake_at": "2026-12-29T02:00:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-13": {
@@ -904,11 +904,13 @@
   "2026-12-27": {
    "wvlgari": {
     "ig_ok": 3,
-    "tt": 3
+    "tt": 3,
+    "tt_miss": 1
    },
    "vsepodryat": {
     "ig_ok": 3,
-    "tt": 3
+    "tt": 3,
+    "tt_miss": 1
    }
   },
   "2026-12-28": {
@@ -929,19 +931,6 @@
  },
  "tt_wait": [
   {
-   "id": "2026-12-27",
-   "day": "2026-12-28",
-   "projects": [
-    "vsepodryat",
-    "wvlgari"
-   ],
-   "head": 1850,
-   "btn": 1858,
-   "nag_msg": 1886,
-   "nags": 16,
-   "next": "2026-12-29T02:00:00+00:00"
-  },
-  {
    "id": "2026-12-28",
    "day": "2026-12-29",
    "projects": [
@@ -956,13 +945,13 @@
   }
  ],
  "vk": {
-  "t": "IzA7mRdlhsDN8rOQ08v_1USzTjYdxFNGvzbRdb3y8sgs08Yxes-2oeB4XzjN42RkrreAquRN3kl5IW6u4fkzejnlfwbnEtIibx496LEbjNF7rktvj49UW9DxHNtU8ti-M-wuZISNFBtpowPTzbzRLFjNbfEGEgV8NZiUDw-U7tTSnE7cd7-T4N-fGS2MTENn6-zHFPeH-fZ-1C07NTaG9EG_AkidNc3PWTxBwqNlwf0v-_ysiWi2end_6I4zVrAk0FU0U5paRvZzKocC7Eqhd60OYoyxKQAdrZ3I8bAv3O-4FfSzeA691iQ2ExGbacHx21HtWJDNwSaQIHibeLegKuJiIuvc7bcuOGpBgkmyzezx5-T7arnmAUb3bty5bUD761J8DvZ97Kijs-PCIEw7KWXLXhEuMxCUdpbNgA-JVUjW28_7iK35ksQDlkyLPdaAZ8mL0_GmG9hBrZgWWVkXBYCsykOR8t524FFrhkpVPoLqNW16qgC5RIJwKmsAYb57Q1ezXZljMoJhhH9G0A",
+  "t": "gmL9P1BeGuGkoOQtuiKfBvheJkDXwCJPZnKNqUcQncrMvg5zqWzrBwqADRi3hhYOteHMqi4OrRQoj5d1vFQUi2G2IkhpdwXw-Cx22TTY75XOjyHiaThmebYocPG3VfbnxpnkUe21f-jo5ZBhNVK7q79zOT-u35nnOMx4J3-7owV5K8D_m0AiBRz8pkj-9lFq26XiLTNyuQ8XexiV8kR1CaJKDQb7cTo_h2gKB6TL3kj_zOCvVNLttdKkmvvpdeRo1k-R2teWv5NMqzNBkm0_7xeg-5OREXjsiLZnZ1pOZuc9flUTluvb23TJQBmKuUB7MjZz6KStHlyVOiWGFewQBKIVKslCiKWqa8LU9QbMmQ6Z2yJdHjDVABux9P6duY3sDvkezKIxJCRMEqpKwiMOCY8FEpLUzH14LWRzWt6VhnBjKievMmGAJBsW09Vs17dvt7sOpOualH6vEjiGtwZ443gwI_R27iNyfhjqGlsm6aYQykSwhxwiJVnw30ikVlU2mixiJDivHU-0gzO3tg",
   "user_id": 456808190,
   "scope": [
    "vkid.personal_info"
   ],
   "since": "2026-12-09T17:34:27.059414+00:00",
-  "refreshed": "2026-12-28T00:25:41.236959+00:00",
+  "refreshed": "2026-12-28T20:30:37.146257+00:00",
   "groups": {}
  }
 }
