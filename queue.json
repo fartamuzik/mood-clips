@@ -775,15 +775,16 @@
    "project": "vsepodryat",
    "day": "2026-12-30",
    "tracks": [
-    "t373014238",
     "t373014244",
     "t373014207"
    ],
    "status": "retry",
-   "attempts": 1,
-   "tried": [],
+   "attempts": 2,
+   "tried": [
+    "t373014238"
+   ],
    "error": "<urlopen error [Errno 104] Connection reset by peer>",
-   "next_try": "2026-12-29T05:16:51.025593+00:00"
+   "next_try": "2026-12-29T05:33:42.334449+00:00"
   },
   {
    "project": "wvlgari",
