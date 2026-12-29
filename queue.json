@@ -1,55 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-28-3",
-   "project": "vsepodryat",
-   "hook": "Ты рядом но мимо но мимо но мимо",
-   "file_id": "BAACAgIAAxkDAAIHV2syXXsRNOxizraOFowwNdVV30t2AAJOsQACtRmZSSSadLn06EAKPQQ",
-   "msg_id": null,
-   "created": "2026-12-27T05:01:33.882245+00:00",
-   "cta": "Для тех, кто до сих пор помнит",
-   "part": "Припев",
-   "opening": "сразу",
-   "media_url": "https://media.zernio.com/temp/1798347788112_9bbefb69709fe255_clip3.mp4",
-   "instagram_post": "6b309c0df9929bbafb6e9ed1",
-   "instagram_at": "2026-12-28T20:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-28",
-   "tt_via": "telegram",
-   "asset": {
-    "id": 950413311,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-28-3.mp4"
-   },
-   "track": "t373014236",
-   "tiktok_done": true,
-   "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-28-3",
-   "project": "wvlgari",
-   "hook": "Приходи ко мне хотя бы во сне",
-   "file_id": "BAACAgIAAxkDAAIHWmsyXYPfnr4mLiEPbz3AHkF1LymIAAJRsQACtRmZSTC3PpKdrREbPQQ",
-   "msg_id": null,
-   "created": "2026-12-27T05:03:10.514041+00:00",
-   "cta": "Для тех, кто до сих пор помнит",
-   "part": "Припев",
-   "opening": "сразу",
-   "cover_ms": 450,
-   "media_url": "https://media.zernio.com/temp/1798347896614_a929737f6a850fcb_clip3.mp4",
-   "instagram_post": "6b309c79f9929bbafb6ea07b",
-   "instagram_at": "2026-12-28T20:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-28",
-   "tt_via": "telegram",
-   "asset": {
-    "id": 950420154,
-    "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-28-3.mp4"
-   },
-   "track": "t373014202",
-   "tiktok_done": true,
-   "ig_checked": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-29-1",
    "project": "vsepodryat",
    "hook": "Голубоглазая",
@@ -113,7 +64,8 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2026-12-29-3.mp4"
    },
    "track": "t373014246",
-   "tiktok_done": true
+   "tiktok_done": true,
+   "ig_checked": true
   },
   {
    "id": "a-wvlgari-2026-12-29-1",
@@ -179,7 +131,8 @@
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2026-12-29-3.mp4"
    },
    "track": "t373014204",
-   "tiktok_done": true
+   "tiktok_done": true,
+   "ig_checked": true
   },
   {
    "id": "a-wvlgari-2026-12-30-1",
@@ -323,7 +276,7 @@
  "reminded_at": "2026-12-29T13:00:30.220374+00:00",
  "accounts_checked": "2026-12-29T16:20:32.650349+00:00",
  "alerts": {},
- "swept": "2026-12-28T20:30:38.144249+00:00",
+ "swept": "2026-12-29T17:20:30.455681+00:00",
  "slots": [
   {
    "project": "vsepodryat",
@@ -778,7 +731,7 @@
    "built_at": "2026-12-29T05:02:03.272896+00:00"
   }
  ],
- "wake_at": "2026-12-29T17:20:00+00:00",
+ "wake_at": "2026-12-29T20:30:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-14": {
@@ -961,11 +914,11 @@
   },
   "2026-12-29": {
    "vsepodryat": {
-    "ig_ok": 2,
+    "ig_ok": 3,
     "tt": 3
    },
    "wvlgari": {
-    "ig_ok": 2,
+    "ig_ok": 3,
     "tt": 3
    }
   }
@@ -1004,13 +957,13 @@
   }
  ],
  "vk": {
-  "t": "gmL9P1BeGuGkoOQtuiKfBvheJkDXwCJPZnKNqUcQncrMvg5zqWzrBwqADRi3hhYOteHMqi4OrRQoj5d1vFQUi2G2IkhpdwXw-Cx22TTY75XOjyHiaThmebYocPG3VfbnxpnkUe21f-jo5ZBhNVK7q79zOT-u35nnOMx4J3-7owV5K8D_m0AiBRz8pkj-9lFq26XiLTNyuQ8XexiV8kR1CaJKDQb7cTo_h2gKB6TL3kj_zOCvVNLttdKkmvvpdeRo1k-R2teWv5NMqzNBkm0_7xeg-5OREXjsiLZnZ1pOZuc9flUTluvb23TJQBmKuUB7MjZz6KStHlyVOiWGFewQBKIVKslCiKWqa8LU9QbMmQ6Z2yJdHjDVABux9P6duY3sDvkezKIxJCRMEqpKwiMOCY8FEpLUzH14LWRzWt6VhnBjKievMmGAJBsW09Vs17dvt7sOpOualH6vEjiGtwZ443gwI_R27iNyfhjqGlsm6aYQykSwhxwiJVnw30ikVlU2mixiJDivHU-0gzO3tg",
+  "t": "sWWwB4zUQYhl5X9ZFyZo9sSS99_MD8Wi6Lst6M541cio9qiyaRdnBuHpYkj6oiDwucBW5rtUGnZPoG849_4pS2VPJ-r02YL_25UIj6TYySGmZHktvILan6lPQ1G2AFWvLJ8RD2o7TA0v2Wl6975rSVXA7Oi4iPe62B7GIgTsKDfoMqkR3fFXDTlSYzEJ8G56gM5l6Uakb489Xf2hTYyTVfjWEK-deLe_P93SN0qgMEIYp9Bfp-qe5xxmECxVvT6ffXFoP6bbTsNW5UClrdEVRgNDh9eKLveQBSvZ_KeQLvDE33U5v3cA_30kI70uZgMzeH3VsmJvRBOMvrdmAyybY9s5eYYArA4FjYLbI00VJQTWWxNlnEtvyoW1oO8rYGmxpiV9FpxMd45XfMJyFiMqia9Z1ePdx6E7iGkeO0ifdfPD4m_G2rt5JmO3sT0-dWJrLasVdEnVa3b48SNmpP4poSdhLO_klKlQFk0Hn0haMAy3rYhASx18rB8NP6tkt_CQT98hdbdzxxn3G3GCdw",
   "user_id": 456808190,
   "scope": [
    "vkid.personal_info"
   ],
   "since": "2026-12-09T17:34:27.059414+00:00",
-  "refreshed": "2026-12-28T20:30:37.146257+00:00",
+  "refreshed": "2026-12-29T17:20:29.801393+00:00",
   "groups": {}
  }
 }
