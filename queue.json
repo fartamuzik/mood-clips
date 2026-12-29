@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-28-1",
-   "project": "vsepodryat",
-   "hook": "А ты горячая, желанная",
-   "file_id": "BAACAgIAAxkDAAIHVWsyXXSU448E_oiR1p0HSqflOOc-AAJLsQACtRmZSbhsvn0P0cnIPQQ",
-   "msg_id": null,
-   "created": "2026-12-27T05:01:33.882245+00:00",
-   "cta": "Кому посвятишь этот трек?",
-   "part": "Припев",
-   "opening": "сразу",
-   "media_url": "https://media.zernio.com/temp/1798347739612_fc6456eb83db41dd_clip1.mp4",
-   "instagram_post": "6b309bdc6eb4d6174c1cf536",
-   "instagram_at": "2026-12-28T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-28",
-   "tt_via": "telegram",
-   "track": "t373014207",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-28-2",
    "project": "vsepodryat",
    "hook": "Какая разница ну что ты дразнишься?",
@@ -64,27 +44,6 @@
    "track": "t373014236",
    "tiktok_done": true,
    "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-28-1",
-   "project": "wvlgari",
-   "hook": "Плачь и не звони —",
-   "file_id": "BAACAgIAAxkDAAIHWGsyXX1p7py5GyF96rn6OpNwnIzvAAJPsQACtRmZSSJihgJuVwz5PQQ",
-   "msg_id": null,
-   "created": "2026-12-27T05:03:10.514041+00:00",
-   "cta": "Кому посвятишь этот трек?",
-   "part": "Припев",
-   "opening": "сразу",
-   "cover_ms": 450,
-   "media_url": "https://media.zernio.com/temp/1798347836944_58a2e832a551995b_clip1.mp4",
-   "instagram_post": "6b309c3ebf1905bce84b09ab",
-   "instagram_at": "2026-12-28T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-28",
-   "tt_via": "telegram",
-   "track": "t373014209",
-   "ig_checked": true,
-   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-28-2",
@@ -410,7 +369,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-28",
  "reminded_at": "2026-12-28T13:00:34.241367+00:00",
- "accounts_checked": "2026-12-29T06:10:31.555552+00:00",
+ "accounts_checked": "2026-12-29T07:11:39.199475+00:00",
  "alerts": {},
  "swept": "2026-12-28T20:30:38.144249+00:00",
  "slots": [
@@ -867,7 +826,7 @@
    "built_at": "2026-12-29T05:02:03.272896+00:00"
   }
  ],
- "wake_at": "2026-12-29T07:10:32+00:00",
+ "wake_at": "2026-12-29T07:21:45+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-14": {
@@ -1064,9 +1023,9 @@
    ],
    "head": 1876,
    "btn": 1883,
-   "nag_msg": 1893,
-   "nags": 7,
-   "next": "2026-12-29T07:10:32.777874+00:00"
+   "nag_msg": 1894,
+   "nags": 8,
+   "next": "2026-12-29T08:11:45.025893+00:00"
   }
  ],
  "vk": {
