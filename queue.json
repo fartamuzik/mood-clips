@@ -323,7 +323,7 @@
  "reminded_at": "2026-12-30T13:00:30.874779+00:00",
  "accounts_checked": "2026-12-30T13:17:30.578323+00:00",
  "alerts": {},
- "swept": "2026-12-29T17:20:30.455681+00:00",
+ "swept": "2026-12-30T14:01:31.992028+00:00",
  "slots": [
   {
    "project": "vsepodryat",
@@ -777,7 +777,7 @@
    "built_at": "2026-12-30T05:03:55.333262+00:00"
   }
  ],
- "wake_at": "2026-12-30T14:00:30+00:00",
+ "wake_at": "2026-12-30T14:17:31+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-15": {
@@ -997,19 +997,19 @@
    ],
    "head": 1925,
    "btn": 1932,
-   "nag_msg": null,
-   "nags": 0,
-   "next": "2026-12-30T14:00:30.874779+00:00"
+   "nag_msg": 1934,
+   "nags": 1,
+   "next": "2026-12-30T15:01:31.055740+00:00"
   }
  ],
  "vk": {
-  "t": "sWWwB4zUQYhl5X9ZFyZo9sSS99_MD8Wi6Lst6M541cio9qiyaRdnBuHpYkj6oiDwucBW5rtUGnZPoG849_4pS2VPJ-r02YL_25UIj6TYySGmZHktvILan6lPQ1G2AFWvLJ8RD2o7TA0v2Wl6975rSVXA7Oi4iPe62B7GIgTsKDfoMqkR3fFXDTlSYzEJ8G56gM5l6Uakb489Xf2hTYyTVfjWEK-deLe_P93SN0qgMEIYp9Bfp-qe5xxmECxVvT6ffXFoP6bbTsNW5UClrdEVRgNDh9eKLveQBSvZ_KeQLvDE33U5v3cA_30kI70uZgMzeH3VsmJvRBOMvrdmAyybY9s5eYYArA4FjYLbI00VJQTWWxNlnEtvyoW1oO8rYGmxpiV9FpxMd45XfMJyFiMqia9Z1ePdx6E7iGkeO0ifdfPD4m_G2rt5JmO3sT0-dWJrLasVdEnVa3b48SNmpP4poSdhLO_klKlQFk0Hn0haMAy3rYhASx18rB8NP6tkt_CQT98hdbdzxxn3G3GCdw",
+  "t": "OyzGIJul2HQNT2tD3b8pv2Z2_A3jTDQqVs1xJzJ16PxfWn4VgBcx4XWGcmP4weU8FhQKJI7xtgp-3u1qu9MChDAuhtUbQmYdaHnzbnRgfxpVfNvFzZwplL38kGDxcFttJO4R7BTpXOIVJtlhsSzdqega0h7_yMZ7x-Q0bxeNBkLcwAFApTgiSWFfS_OAaH0NKwgZAc6h4bbJWmEcoRtt5_XUfCkK3vErrIWTSKz09XN29Cf8fTk2qaaRV2yYOYA3sVn_xHJtmBTYey8chTwUx87mRG13PEkWGOoeZWR-dSanRZ852vp4pLlK0xNqKClS8NOgnLQQ4VBDfQ_DKLFL70Pm_pcbLokZE95B6QiDiP04vSqfMGt5M_aDiAF5_rzYFVJr9UqPU8QxPPhbWaLwJo3esWydsaletQWk7le2AkgstEwCGf3IAGgeKKFlrd5wk3HShm2h_N6jgNqm_GYqsXjjlGLEdvUAXzV_B6W5ZP3jWWVxwL1Ryyu3w2IfydpIX-eL1CEh9Bt5o4eL5A",
   "user_id": 456808190,
   "scope": [
    "vkid.personal_info"
   ],
   "since": "2026-12-09T17:34:27.059414+00:00",
-  "refreshed": "2026-12-29T17:20:29.801393+00:00",
+  "refreshed": "2026-12-30T14:01:31.391055+00:00",
   "groups": {}
  }
 }
