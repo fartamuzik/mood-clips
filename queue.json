@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2026-12-31-1",
-   "project": "vsepodryat",
-   "hook": "Какая разница ну что ты дразнишься?",
-   "file_id": "BAACAgIAAxkDAAIHn2s2UgfFDTvj-asp20rVnmTc-V_5AAJgrwAC2RmwSY62syCHDZYAAT0E",
-   "msg_id": null,
-   "created": "2026-12-30T05:01:45.439346+00:00",
-   "cta": "Сохрани, если это про тебя",
-   "part": "Припев",
-   "opening": "как раньше",
-   "media_url": "https://media.zernio.com/temp/1798606955796_cd412408841fcf87_clip1.mp4",
-   "instagram_post": "6b34906e87795ebcaaa62b37",
-   "instagram_at": "2026-12-31T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-31",
-   "tt_via": "telegram",
-   "track": "t373014238",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2026-12-31-2",
    "project": "vsepodryat",
    "hook": "Не смотри на меня не смотри",
@@ -65,27 +45,6 @@
    "track": "t373014206",
    "tiktok_done": true,
    "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2026-12-31-1",
-   "project": "wvlgari",
-   "hook": "Забираешь всё когда уходишь е",
-   "file_id": "BAACAgIAAxkDAAIHoms2UhE4-3wMPzDXkVlLtsqD_mysAAJlrwAC2RmwSclDyszQeGD1PQQ",
-   "msg_id": null,
-   "created": "2026-12-30T05:03:55.333262+00:00",
-   "cta": "Сохрани, если это про тебя",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 1620,
-   "media_url": "https://media.zernio.com/temp/1798607079487_0bcd2266bf2eef88_clip1.mp4",
-   "instagram_post": "6b3490e91b6116ca11f70644",
-   "instagram_at": "2026-12-31T10:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2026-12-31",
-   "tt_via": "telegram",
-   "track": "t373014250",
-   "ig_checked": true,
-   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2026-12-31-2",
@@ -413,9 +372,9 @@
  "short_alert": "2026-12-05",
  "reminded": "2026-12-31",
  "reminded_at": "2026-12-31T13:00:51.204514+00:00",
- "accounts_checked": "2027-01-01T06:12:24.981358+00:00",
+ "accounts_checked": "2027-01-01T07:13:26.449059+00:00",
  "alerts": {},
- "swept": "2026-12-31T10:14:27.526107+00:00",
+ "swept": "2027-01-01T07:13:29.588008+00:00",
  "slots": [
   {
    "project": "vsepodryat",
@@ -868,7 +827,7 @@
    "built_at": "2027-01-01T05:03:24.808318+00:00"
   }
  ],
- "wake_at": "2027-01-01T07:12:25+00:00",
+ "wake_at": "2027-01-01T07:23:30+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-17": {
@@ -1065,19 +1024,19 @@
    ],
    "head": 1950,
    "btn": 1957,
-   "nag_msg": 1970,
-   "nags": 7,
-   "next": "2027-01-01T07:12:25.979177+00:00"
+   "nag_msg": 1971,
+   "nags": 8,
+   "next": "2027-01-01T08:13:27.547344+00:00"
   }
  ],
  "vk": {
-  "t": "M62-KXG54lzIUVUUVefOpjbTj-ghoVc-0R9CBJLOKdDfuprGCyUjLKxpPAln6CbUUdnXGKj1lznHpDP0pm5y74YWoleO88glw5mCn_rne8bOm2z_kIPL67mtThJY5GZhLILvOeD9CZOopIyQQdaRV8iWKKA-TyyjVIxmlKwOfdudh7hvi9s0WXCEH8RocxFi71FWh-gy1MrNKOHaFxcRhZTXXdbT-lTXKUqWXFwPKgy-Ch0B8NvtDcATb2JUHrNidBa-lCmibat2d_ZxHyfqz9dbQttYlOW2heCSNALJrz-BCjBo8USBngcnYJZUyeW0zjIJ676edmVXmULZmqm_1GY4v4GmCvXaToh_d6JTo_atMZx0qlFW18jOK0ckF7uUyHksk9oIXTSo1PH-dtFKzvtqaOnXmRFJaoPQoSX0l_iQb3ValgVI6BwTn7JGI07PzcyiujbYBK90VRkOhSjEDYswXVdKjYPPwYgGJTzE-8sRdWCVmjznVrtjGx-_FpFKEfrFEUEQyjm6xsXmcA",
+  "t": "vQr-7M7c8_kypxATCQArplnCc2qANGADIyt1Ivxvm0QWcf12flS6klPU1q_RKiwkb1KcIJ8YjWdgIfo5HuXeUpuVzTrE3MAc-dlRhEM4pPGeYsPFlGfulWIxaT_kiAoWyvDG_PRsNzql2QQv-DKFNHXvd5GlMk4n-t7j0_f8h1dyRxuoT1ZLis2RKZIZDcyaYZz2XIa5RbHXWBDlC1IF6Jq9yuOrPoO3Wi4vx2pUTPEkbLZOysnhCNYlPW41hMpPMNB1hqZkUh04FjkDVAl80jP2kgeZhqn3l9ADXvgFL0kc2VCCjx5gNp70CXfCrw3kbKGTLOKOWSaVwHYVdg27t4IxJcAUZzQa1PHZpQBfP6uvw9aXo6JqbQrVvjgpHjL3_pexEVdkweylamcYmkXgCzUJP3Ygyyhw9L7bqfJSbf4P4tiHjb4sLDZ2L3s-M-c8FGgwFrj_2Lh6zEN2zjRXo4Wzez-odLfxjBtAx30JJXYKmZri7zc3gc0vSZcVfk1CWa5tevQm1pXFtWAbrg",
   "user_id": 456808190,
   "scope": [
    "vkid.personal_info"
   ],
   "since": "2026-12-09T17:34:27.059414+00:00",
-  "refreshed": "2026-12-31T10:14:26.719741+00:00",
+  "refreshed": "2027-01-01T07:13:28.566679+00:00",
   "groups": {}
  }
 }
