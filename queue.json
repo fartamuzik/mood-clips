@@ -1,27 +1,6 @@
 {
  "items": [
   {
-   "id": "a-vsepodryat-2027-01-01-2",
-   "project": "vsepodryat",
-   "hook": "Ты всем улыбки раздаёшь",
-   "file_id": "BAACAgIAAxkDAAIHu2s3o4JWj-zQfTUaEdVofkoRJ5Q-AAIaswAC2RnASfI3RCKECNj_PQQ",
-   "msg_id": null,
-   "created": "2026-12-31T05:01:40.432146+00:00",
-   "cta": "Сохрани на вечер, когда накроет",
-   "part": "Куплет 1",
-   "opening": "как раньше",
-   "cover_ms": 2460,
-   "media_url": "https://media.zernio.com/temp/1798693378921_63e07609da279ff4_clip2.mp4",
-   "instagram_post": "6b35e20451b3743337c6fcff",
-   "instagram_at": "2027-01-01T15:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2027-01-01",
-   "tt_via": "telegram",
-   "track": "t373014221",
-   "ig_checked": true,
-   "tiktok_done": true
-  },
-  {
    "id": "a-vsepodryat-2027-01-01-3",
    "project": "vsepodryat",
    "hook": "Ты рядом но мимо но мимо но мимо",
@@ -44,27 +23,6 @@
    "track": "t373014236",
    "tiktok_done": true,
    "ig_checked": true
-  },
-  {
-   "id": "a-wvlgari-2027-01-01-2",
-   "project": "wvlgari",
-   "hook": "Плачь и не звони —",
-   "file_id": "BAACAgIAAxkDAAIHvms3o42E1EfY-zQIfsn0ksXdZqnXAAIdswAC2RnASULWlXgIlgHZPQQ",
-   "msg_id": null,
-   "created": "2026-12-31T05:03:32.494113+00:00",
-   "cta": "Сохрани на вечер, когда накроет",
-   "part": "Припев",
-   "opening": "как раньше",
-   "cover_ms": 1660,
-   "media_url": "https://media.zernio.com/temp/1798693494239_fb10369a21d33778_clip2.mp4",
-   "instagram_post": "6b35e27785e67359ed5848c1",
-   "instagram_at": "2027-01-01T15:00:00+03:00",
-   "ig_via": "zernio",
-   "tiktok_day": "2027-01-01",
-   "tt_via": "telegram",
-   "track": "t373014209",
-   "ig_checked": true,
-   "tiktok_done": true
   },
   {
    "id": "a-wvlgari-2027-01-01-3",
@@ -135,7 +93,8 @@
     "id": 981935717,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-vsepodryat-2027-01-02-2.mp4"
    },
-   "track": "t373014246"
+   "track": "t373014246",
+   "ig_checked": true
   },
   {
    "id": "a-vsepodryat-2027-01-02-3",
@@ -205,7 +164,8 @@
     "id": 981941427,
     "url": "https://github.com/fartamuzik/mood-clips/releases/download/media/a-wvlgari-2027-01-02-2.mp4"
    },
-   "track": "t373014248"
+   "track": "t373014248",
+   "ig_checked": true
   },
   {
    "id": "a-wvlgari-2027-01-02-3",
@@ -372,7 +332,7 @@
  "short_alert": "2026-12-05",
  "reminded": "2027-01-01",
  "reminded_at": "2027-01-01T13:00:42.596752+00:00",
- "accounts_checked": "2027-01-02T11:15:25.248375+00:00",
+ "accounts_checked": "2027-01-02T12:16:26.122540+00:00",
  "alerts": {},
  "swept": "2027-01-02T04:02:29.830981+00:00",
  "slots": [
@@ -827,7 +787,7 @@
    "built_at": "2027-01-02T05:03:13.707365+00:00"
   }
  ],
- "wake_at": "2027-01-02T12:15:26+00:00",
+ "wake_at": "2027-01-02T13:00:00+00:00",
  "started": "2026-12-05",
  "stats": {
   "2026-12-18": {
@@ -1010,10 +970,10 @@
   },
   "2027-01-02": {
    "vsepodryat": {
-    "ig_ok": 1
+    "ig_ok": 2
    },
    "wvlgari": {
-    "ig_ok": 1
+    "ig_ok": 2
    }
   }
  },
@@ -1032,9 +992,9 @@
    ],
    "head": 1977,
    "btn": 1984,
-   "nag_msg": 2000,
-   "nags": 12,
-   "next": "2027-01-02T12:15:26.071601+00:00"
+   "nag_msg": 2001,
+   "nags": 13,
+   "next": "2027-01-02T13:16:27.387203+00:00"
   }
  ],
  "vk": {
