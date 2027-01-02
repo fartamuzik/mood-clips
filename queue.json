@@ -276,36 +276,10 @@
  "short_alert": "2026-12-05",
  "reminded": "2027-01-01",
  "reminded_at": "2027-01-01T13:00:42.596752+00:00",
- "accounts_checked": "2027-01-01T20:21:25.348473+00:00",
+ "accounts_checked": "2027-01-02T00:00:25.235212+00:00",
  "alerts": {},
  "swept": "2027-01-01T07:13:29.588008+00:00",
  "slots": [
-  {
-   "project": "vsepodryat",
-   "day": "2026-12-17",
-   "tracks": [
-    "t373014207",
-    "t373014205",
-    "t373014236"
-   ],
-   "status": "built",
-   "attempts": 0,
-   "tried": [],
-   "built_at": "2026-12-16T05:01:55.698321+00:00"
-  },
-  {
-   "project": "wvlgari",
-   "day": "2026-12-17",
-   "tracks": [
-    "t373014202",
-    "t373014209",
-    "t373014204"
-   ],
-   "status": "built",
-   "attempts": 0,
-   "tried": [],
-   "built_at": "2026-12-16T05:03:13.765380+00:00"
-  },
   {
    "project": "vsepodryat",
    "day": "2026-12-18",
@@ -734,18 +708,6 @@
  "wake_at": "2027-01-02T02:00:00+00:00",
  "started": "2026-12-05",
  "stats": {
-  "2026-12-17": {
-   "vsepodryat": {
-    "ig_ok": 3,
-    "tt": 3,
-    "tt_ok": 1
-   },
-   "wvlgari": {
-    "ig_ok": 3,
-    "tt": 3,
-    "tt_ok": 1
-   }
-  },
   "2026-12-18": {
    "vsepodryat": {
     "ig_ok": 3,
